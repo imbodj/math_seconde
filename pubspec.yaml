@@ -1,0 +1,35 @@
+name: math_seconde
+description: Application de mathématiques pour la Seconde S
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  webview_flutter: ^4.10.0
+  auto_size_text: ^3.0.0
+  url_launcher: ^6.2.5
+  share_plus: ^12.0.1
+  cupertino_icons: ^1.0.6
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+  flutter_launcher_icons: ^0.13.1
+
+flutter_icons:
+  android: true
+  ios: true
+  image_path: "assets/logoquiz.png"
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/
+    - assets/mathjax-svg.js
+    - assets/mathjax-full.js
+    - assets/fonts/
