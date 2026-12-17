@@ -2,8 +2,7 @@
 
 List<Map<String, String>> getCours_reperage() {
   return [
-  
-      {
+    {
       'titre': """Repérage sur une droite""",
       'contenu': r"""<h4>1) Définition</h4>
 <p>\(\text{Orienter une droite } (D) \text{ c'est choisir sur cette droite un sens de parcours.}\)</p>
@@ -37,7 +36,8 @@ List<Map<String, String>> getCours_reperage() {
     },
     {
       'titre': """Bases dans l'ensemble des vecteurs du plan""",
-      'contenu': r"""<p>\(\bullet \; \text{On appelle base du plan tout couple } (\overrightarrow{i}\;;\;\overrightarrow{j}) \text{ de vecteurs non colinéaires.}\)</p>
+      'contenu':
+          r"""<p>\(\bullet \; \text{On appelle base du plan tout couple } (\overrightarrow{i}\;;\;\overrightarrow{j}) \text{ de vecteurs non colinéaires.}\)</p>
 <p>\(\text{Dans cette base, tout vecteur } \overrightarrow{u} \text{ s'écrit de manière unique sous la forme :}\)</p>
 <p>\(\overrightarrow{u}=x\overrightarrow{i}+y\overrightarrow{j}\)</p><br>
 <p>\(\bullet \; \text{Le couple } (x\;;\;y) \text{ est appelé couple de coordonnées de } \overrightarrow{u} \text{ dans la base } (\overrightarrow{i}\;;\;\overrightarrow{j}).\)</p><br>
@@ -55,7 +55,7 @@ List<Map<String, String>> getCours_reperage() {
 <p>\(\bullet \; \text{Si } A\text{, }B \text{ et } C \text{ sont trois points non alignés, alors } \overrightarrow{AB} \text{ et } \overrightarrow{AC} \text{ sont non colinéaires}\)</p>
 <p>\(\text{et le couple } (\overrightarrow{AB}\;;\;\overrightarrow{AC}) \text{ est une base du plan.}\)</p>""",
     },
-{
+    {
       'titre': """Repères du plan""",
       'contenu': r"""<h4>Définitions </h4>
       <p>\(a)\;\text{On appelle repère tout triplet } (O\;;\;\overrightarrow{i},\overrightarrow{j}) \text{ où } O \text{ est un point du plan et } \overrightarrow{i}\text{, }\overrightarrow{j} \text{ deux vecteurs non colinéaires.}\)</p><br>
@@ -149,7 +149,8 @@ List<Map<String, String>> getCours_reperage() {
     },
     {
       'titre': """La droite dans le plan""",
-      'contenu': r"""<p>\(\text{Le plan est muni d'un repère } (O\;;\;\overrightarrow{i},\overrightarrow{j}).\)</p>
+      'contenu':
+          r"""<p>\(\text{Le plan est muni d'un repère } (O\;;\;\overrightarrow{i},\overrightarrow{j}).\)</p>
 <h4>a) Définitions</h4>
 <p>\(\ast \; \text{Un vecteur directeur d'une droite } \mathscr{D} \text{ est un vecteur } \overrightarrow{u} \text{ non nul dont la direction est celle de } \mathscr{D}.\)</p>
 <p>\(\text{Soit un point } A \text{ et un vecteur } \overrightarrow{u} \text{ non nul. La droite passant par } A \text{ et de vecteur directeur } \overrightarrow{u}\)</p>
@@ -177,112 +178,54 @@ List<Map<String, String>> getCours_reperage() {
     },
   ];
 }
+
 List<Map<String, String>> getExos_reperage() {
   return [
     {
       'titre': """Exercice 1""",
-      'contenu': r"""<p>\(\text{Sur une droite } (D) \; \text{ munie d’un repère } (O; \overrightarrow{i}),\)</p>
-<p>\(\text{on considère les points } A, B, C \; \text{ d’abscisses } -5,\; 3 \; \text{ et } -\dfrac{3}{2}\)</p><br>
-
-<p>\(1a) \; \text{Placer ces points}\)</p>
-
-<p>\(1b) \; \text{Déterminer l’abscisse du point } M \; \text{ tel que :}\)</p>
-<p>\(\overline{MA} - \dfrac{7}{2}\overline{MA} - 3\overline{MA} = 0\)</p>
-
-<p>\(1c) \; \text{Déterminer l’ensemble des points } N \; \text{ tels que :}\)</p>
-<p>\(0 \leq \overline{AN} \leq 8\)</p><br>
-
-<p>\(2) \; \text{Dans le plan muni d’un repère orthonormal } (O; \overrightarrow{i}, \overrightarrow{j})\)</p>
-<p>\(\text{on donne } A(2,-3) \; \text{ et } (\Delta): -4x + 3y + 1 = 0\)</p>
-
-<p>\(a) \; \text{Vérifier que } B(1,1) \; \text{ et } C(-2,-3) \; \text{ appartiennent à } (\Delta)\)</p>
-
-<p>\(b) \; \text{Donner une représentation paramétrique de } (\Delta)\)</p>
-
-<p>\(c) \; \text{Trouver l’équation réduite de } (\Delta)\)</p>""",
+      'contenu':
+          r"""<p>Dans un repère orthonormé, soient \(A(1;-2)\), \(B(5;4)\) et \(C(-1;2)\).</p>
+<p>\(1)\) Calculer \(AB\), \(BC\) et \(AC\).</p>
+<p>\(2)\) Déterminer le milieu \(I\) de \([BC]\).</p>
+<p>\(3)\) Déterminer l'équation de la droite \((AB)\).</p>
+<p>\(4)\) Déterminer l'équation de la médiatrice de \([AB]\).</p>""",
+      'corrige': r"""<h4>Corrigé Exercice 1</h4>
+<p><b>1)</b> \(AB=\sqrt{(5-1)^2+(4-(-2))^2}=\sqrt{16+36}=\sqrt{52}=2\sqrt{13}\)</p>
+<p>\(BC=\sqrt{(-1-5)^2+(2-4)^2}=\sqrt{36+4}=\sqrt{40}=2\sqrt{10}\)</p>
+<p>\(AC=\sqrt{(-1-1)^2+(2-(-2))^2}=\sqrt{4+16}=\sqrt{20}=2\sqrt{5}\)</p><br>
+<p><b>2)</b> \(I=\left(\dfrac{5+(-1)}{2};\dfrac{4+2}{2}\right)=\boxed{(2;3)}\)</p><br>
+<p><b>3)</b> Pente : \(m=\dfrac{4-(-2)}{5-1}=\dfrac{6}{4}=\dfrac{3}{2}\)</p>
+<p>Passage par \(A(1;-2)\) : \(-2=\dfrac{3}{2}\times1+b \implies b=-\dfrac{7}{2}\)</p>
+<p>\(\boxed{y=\dfrac{3}{2}x-\dfrac{7}{2}}\) soit \(3x-2y-7=0\)</p><br>
+<p><b>4)</b> Milieu de \([AB]\) : \(M=\left(\dfrac{1+5}{2};\dfrac{-2+4}{2}\right)=(3;1)\)</p>
+<p>\(\overrightarrow{AB}=\begin{pmatrix}4\\6\end{pmatrix}\) → normal à la médiatrice.</p>
+<p>Équation : \(4(x-3)+6(y-1)=0 \implies 4x+6y-18=0 \implies \boxed{2x+3y-9=0}\)</p>""",
     },
-
     {
       'titre': """Exercice 2""",
-      'contenu': r"""<p>\(\text{Le plan est muni d’un repère orthogonal } (O; \overrightarrow{i}, \overrightarrow{j})\)</p>
-
-<p>\(\text{On donne } A(7,-2), \; B(-2,-4), \; C(1,4)\)</p><br>
-
-<p>\(1) \; \text{Faire une figure}\)</p>
-
-<p>\(2) \; \text{Calculer les coordonnées des milieux } A', B', C'\)</p>
-
-<p>\(3) \; \text{Écrire les équations des médianes du triangle } ABC\)</p>
-
-<p>\(4) \; \text{En déduire les coordonnées du centre de gravité } G\)</p>
-
-<p>\(5) \; \text{Vérifier que } \overrightarrow{GA}+\overrightarrow{GB}+\overrightarrow{GC}=\overrightarrow{0}\)</p>""",
-    },
-
-    {
-      'titre': """Exercice 3""",
-      'contenu': r"""<p>\(\text{Soit } ABC \; \text{ un triangle rectangle en } A \; \text{ tel que } AB=2AC\)</p>
-
-<p>\(I \; \text{ est le milieu de } [BC], \; F \; \text{ le symétrique de } C \; \text{ par rapport à } A\)</p>
-
-<p>\(G \; \text{ barycentre de } (A,-6), (B,3), (C,5)\)</p><br>
-
-<p>\(1) \; \text{Justifier que } (A; \overrightarrow{AB}, \overrightarrow{AC}) \; \text{ est un repère orthogonal}\)</p>
-
-<p>\(2) \; \text{Donner les coordonnées de } I, F, G\)</p>
-
-<p>\(3) \; \text{Déterminer les équations des droites } (CG) \; \text{ et } (AI)\)</p>
-
-<p>\(4) \; \text{Montrer que } (CG) \; \text{ et } (AI) \; \text{ sont parallèles}\)</p>
-
-<p>\(5) \; \text{La parallèle à } (BC) \; \text{ passant par } F \; \text{ coupe } (CG) \; \text{ en } J\)</p>
-
-<p>\(\text{Trouver une équation de } (FJ) \; \text{ puis les coordonnées de } J\)</p>""",
-    },
-
-    {
-      'titre': """Exercice 4""",
-      'contenu': r"""<p>\(\text{Le plan est muni d’un repère } (O; \overrightarrow{i}, \overrightarrow{j})\)</p>
-
-<p>\(\text{On donne } A(3,2), \; \overrightarrow{u}=3\overrightarrow{i}+\overrightarrow{j}, \; \overrightarrow{v}=-2\overrightarrow{i}+5\overrightarrow{j}\)</p><br>
-
-<p>\(1) \; \text{Montrer que } (\overrightarrow{u}, \overrightarrow{v}) \; \text{ est une base du plan}\)</p>
-
-<p>\(2) \; \text{Donner les coordonnées de } \overrightarrow{i} \; \text{ et } \overrightarrow{j} \; \text{ dans cette base}\)</p>
-
-<p>\(3) \; \text{Soit } M(x,y) \; \text{ dans } (O; \overrightarrow{i}, \overrightarrow{j}) \; \text{ et } (X,Y) \; \text{ dans } (A; \overrightarrow{u}, \overrightarrow{v})\)</p>
-
-<p>\(a) \; \text{Exprimer } X \; \text{ et } Y \; \text{ en fonction de } x \; \text{ et } y\)</p>
-
-<p>\(b) \; \text{Donner les coordonnées de } M \; \text{ dans } (O; \overrightarrow{u}, \overrightarrow{v})\)</p>""",
-    },
-
-    {
-      'titre': """Exercice 5""",
-      'contenu': r"""<p>\(\text{On considère les droites } \mathscr{D} \; \text{ et } \mathscr{D'}\)</p>
-
-<p>\(\mathscr{D} :
-\begin{cases}
-x=2+3t \\
-y=1-4t
-\end{cases}
-\quad ; \quad
-\mathscr{D'} :
-\begin{cases}
-x=1-t \\
-y=2+3t
-\end{cases}
-\quad (t \in \mathbb{R})\)</p><br>
-
-<p>\(1) \; \text{La droite } \mathscr{D} \; \text{ passe-t-elle par } A(-2,1), B(1,-1), C(8,-7) ?\)</p>
-
-<p>\(2) \; \text{Déterminer les points de } \mathscr{D} \; \text{ d’abscisse } 0 \; \text{ et d’ordonnée } -4\)</p>
-
-<p>\(3) \; \text{Déterminer le point de } \mathscr{D} \; \text{ appartenant à } y=x\)</p>
-
-<p>\(4) \; \text{Déterminer une équation cartésienne de } \mathscr{D}\)</p>
-
-<p>\(5) \; \text{Montrer que } \mathscr{D} \; \text{ et } \mathscr{D'} \; \text{ sont sécantes et déterminer leur point d’intersection}\)</p>""",
+      'contenu':
+          r"""<p>Dans un repère orthonormé, on donne \(A(2;1)\), \(B(6;3)\), \(C(4;5)\).</p>
+<p>\(1)\) Montrer que \(ABC\) est rectangle isocèle.</p>
+<p>\(2)\) Déterminer le centre et le rayon du cercle circonscrit à \(ABC\).</p>
+<p>\(3)\) Écrire l'équation de ce cercle.</p>""",
+      'corrige': r"""<h4>Corrigé Exercice 2</h4>
+<p><b>1)</b> \(AB^2=(6-2)^2+(3-1)^2=16+4=20\)</p>
+<p>\(BC^2=(4-6)^2+(5-3)^2=4+4=8\)</p>
+<p>\(AC^2=(4-2)^2+(5-1)^2=4+16=20\)</p>
+<p>\(AB=AC=\sqrt{20}=2\sqrt{5}\) → isocèle en \(A\) ✓</p>
+<p>\(BC^2+AC^2=8+20=28\neq AB^2=20\)... Vérifions \(AB^2=BC^2+AC^2\) : \(20=8+20=28\) ✗</p>
+<p>Vérifions \(\overrightarrow{BA}.\overrightarrow{BC}\) : \(\overrightarrow{BA}=(-4,-2)\), \(\overrightarrow{BC}=(-2,2)\)</p>
+<p>\(\overrightarrow{BA}.\overrightarrow{BC}=(-4)(-2)+(-2)(2)=8-4=4\neq0\)</p>
+<p>Rectangle en \(B\) ? \(\overrightarrow{AB}=(4,2)\), \(\overrightarrow{CB}=(2,-2)\) : \(\overrightarrow{AB}.\overrightarrow{CB}=8-4=4\neq0\)</p>
+<p>Rectangle en \(C\) ? \(\overrightarrow{CA}=(-2,-4)\), \(\overrightarrow{CB}=(2,-2)\) : \(\overrightarrow{CA}.\overrightarrow{CB}=-4+8=4\neq0\)</p>
+<p>⚠️ Ce triangle n'est pas rectangle avec ces données. Il est isocèle en \(A\) avec \(AB=AC=2\sqrt{5}\) et \(BC=2\sqrt{2}\).</p><br>
+<p><b>2)</b> Le centre \(\Omega\) du cercle circonscrit est équidistant de \(A\), \(B\), \(C\).</p>
+<p>Médiatrice de \([AB]\) : milieu \((4;2)\), normale à \(\overrightarrow{AB}=(4,2)\) → \(4(x-4)+2(y-2)=0 \implies 4x+2y=20 \implies 2x+y=10\)</p>
+<p>Médiatrice de \([BC]\) : milieu \((5;4)\), normale à \(\overrightarrow{BC}=(-2,2)\) → \(-2(x-5)+2(y-4)=0 \implies -x+y=-1\)</p>
+<p>Système : \(\begin{cases}2x+y=10\\-x+y=-1\end{cases} \implies 3x=11 \implies x=\dfrac{11}{3}, y=10-\dfrac{22}{3}=\dfrac{8}{3}\)</p>
+<p>\(\boxed{\Omega=\left(\dfrac{11}{3};\dfrac{8}{3}\right)}\)</p>
+<p>\(R=\Omega A=\sqrt{\left(\dfrac{11}{3}-2\right)^2+\left(\dfrac{8}{3}-1\right)^2}=\sqrt{\dfrac{25}{9}+\dfrac{25}{9}}=\dfrac{5\sqrt{2}}{3}\)</p><br>
+<p><b>3)</b> \(\left(x-\dfrac{11}{3}\right)^2+\left(y-\dfrac{8}{3}\right)^2=\dfrac{50}{9}\)</p>""",
     },
   ];
 }

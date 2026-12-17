@@ -2,7 +2,7 @@
 
 List<Map<String, String>> getCours_produitscalaire() {
   return [
-  {
+    {
       'titre': """Définition et propriétés du produit scalaire""",
       'contenu': r"""<h4>1) Définition</h4>
 <p>\(\text{Soient deux vecteurs } \overrightarrow{u} \text{ et } \overrightarrow{v}\text{, et } A\text{, }B\text{, }C \text{ trois points tels que :}\)</p>
@@ -22,7 +22,6 @@ List<Map<String, String>> getCours_produitscalaire() {
 <p>\(\bullet \; (\overrightarrow{u}-\overrightarrow{v})^2=\overrightarrow{u}^2-2\overrightarrow{u}.\overrightarrow{v}+\overrightarrow{v}^2\)</p>
 <p>\(\bullet \; (\overrightarrow{u}-\overrightarrow{v}).(\overrightarrow{u}+\overrightarrow{v})=\overrightarrow{u}^2-\overrightarrow{v}^2\)</p>""",
     },
-  
     {
       'titre': """Norme d'un vecteur""",
       'contenu': r"""<h4>1) Définition</h4>
@@ -68,7 +67,8 @@ List<Map<String, String>> getCours_produitscalaire() {
     },
     {
       'titre': """Relations métriques""",
-      'contenu': r"""<p><b>Si \(ABC\) est un triangle quelconque alors :</b></p><br>
+      'contenu':
+          r"""<p><b>Si \(ABC\) est un triangle quelconque alors :</b></p><br>
 <p>\(\bullet \; \overrightarrow{AB}.\overrightarrow{AC}=\dfrac{AB^2+AC^2-BC^2}{2}\)</p><br>
 <p>\(\bullet \; \cos\widehat{A}=\dfrac{AB^2+AC^2-BC^2}{2\times AB\times AC}\)</p><br>
 <p><b>Si \(ABC\) est un triangle rectangle en \(A\) et \(H\) le pied de la hauteur issue de \(A\) alors :</b></p>
@@ -125,86 +125,149 @@ List<Map<String, String>> getCours_produitscalaire() {
     },
   ];
 }
+
 List<Map<String, String>> getExos_produitscalaire() {
   return [
     {
       'titre': """Exercice 1""",
-      'contenu': r"""<p>\(\text{ABC est un triangle équilatéral de côté} \; a \; ; \; A', B', C' \; \text{sont les milieux de} \; [BC], [AC], [AB]\)</p><br>
+      'contenu':
+          r"""<p>\(\text{ABC est un triangle équilatéral de côté} \; a \; ; \; A', B', C' \; \text{sont les milieux de} \; [BC], [AC], [AB]\)</p><br>
 <p>\(\text{On note} \; G \; \text{le centre de gravité du triangle} \; ABC\)</p><br>
-
 <p>\(\text{En utilisant la définition du produit scalaire, calculer en fonction de} \; a\)</p><br>
-
 <p>\(\bullet \; \overrightarrow{AB}.\overrightarrow{AC} \quad \bullet \; \overrightarrow{CA}.\overrightarrow{CB} \quad \bullet \; \overrightarrow{BA}.\overrightarrow{AC} \quad \bullet \; \overrightarrow{GA}.\overrightarrow{GB}\)</p><br>
-
 <p>\(\bullet \; \overrightarrow{GB}.\overrightarrow{AC} \quad \bullet \; \overrightarrow{GB}.\overrightarrow{GB'} \quad \bullet \; \overrightarrow{AG}.\overrightarrow{AA'} \quad \bullet \; \overrightarrow{AG}.\overrightarrow{AC}\)</p>""",
+      'corrige': r"""<h4>Corrigé Exercice 1</h4>
+<p>Triangle équilatéral de côté \(a\), angles tous égaux à \(60°=\dfrac{\pi}{3}\).</p><br>
+<p>\(\overrightarrow{AB}.\overrightarrow{AC}=AB\times AC\times\cos\widehat{A}=a\times a\times\cos60°=a^2\times\dfrac{1}{2}=\boxed{\dfrac{a^2}{2}}\)</p><br>
+<p>\(\overrightarrow{CA}.\overrightarrow{CB}=CA\times CB\times\cos\widehat{C}=a^2\times\dfrac{1}{2}=\boxed{\dfrac{a^2}{2}}\)</p><br>
+<p>\(\overrightarrow{BA}.\overrightarrow{AC}\) : angle entre \(\overrightarrow{BA}\) et \(\overrightarrow{AC}\). L'angle orienté \((\overrightarrow{BA},\overrightarrow{AC})\) vaut \(\pi-\widehat{A}=120°\).</p>
+<p>\(\overrightarrow{BA}.\overrightarrow{AC}=a\times a\times\cos120°=a^2\times(-\dfrac{1}{2})=\boxed{-\dfrac{a^2}{2}}\)</p><br>
+<p>\(\overrightarrow{GA}.\overrightarrow{GB}\) : \(G\) centre de gravité, \(GA=GB=GC=\dfrac{a\sqrt{3}}{3}\). L'angle \(\widehat{AGB}=120°\).</p>
+<p>\(\overrightarrow{GA}.\overrightarrow{GB}=\dfrac{a\sqrt{3}}{3}\times\dfrac{a\sqrt{3}}{3}\times\cos120°=\dfrac{a^2}{3}\times(-\dfrac{1}{2})=\boxed{-\dfrac{a^2}{6}}\)</p><br>
+<p>\(\overrightarrow{GB}.\overrightarrow{AC}\) : \(G\) est le centre de gravité, \(\overrightarrow{GB}\) est une médiane. La médiane issue de \(B\) est perpendiculaire à \(AC\) dans un triangle équilatéral.</p>
+<p>Donc \(\boxed{\overrightarrow{GB}.\overrightarrow{AC}=0}\)</p><br>
+<p>\(\overrightarrow{GB}.\overrightarrow{GB'}\) : \(B'=\) milieu de \([AC]\), \(GB'=\dfrac{1}{3}BB'=\dfrac{a\sqrt{3}}{6}\), \(GB=\dfrac{a\sqrt{3}}{3}\), angle \(=0°\) (même direction).</p>
+<p>\(\overrightarrow{GB}.\overrightarrow{GB'}=GB\times GB'\times\cos0°=\dfrac{a\sqrt{3}}{3}\times\dfrac{a\sqrt{3}}{6}=\boxed{\dfrac{a^2}{6}}\)</p><br>
+<p>\(\overrightarrow{AG}.\overrightarrow{AA'}\) : \(AA'=\dfrac{a\sqrt{3}}{2}\), \(AG=\dfrac{2}{3}AA'=\dfrac{a\sqrt{3}}{3}\), angle \(=0°\).</p>
+<p>\(\overrightarrow{AG}.\overrightarrow{AA'}=AG\times AA'=\dfrac{a\sqrt{3}}{3}\times\dfrac{a\sqrt{3}}{2}=\boxed{\dfrac{a^2}{2}}\)</p><br>
+<p>\(\overrightarrow{AG}.\overrightarrow{AC}\) : \(AG=\dfrac{a\sqrt{3}}{3}\), \(AC=a\), angle entre \(\overrightarrow{AG}\) et \(\overrightarrow{AC}\) est \(30°\).</p>
+<p>\(\overrightarrow{AG}.\overrightarrow{AC}=\dfrac{a\sqrt{3}}{3}\times a\times\cos30°=\dfrac{a^2\sqrt{3}}{3}\times\dfrac{\sqrt{3}}{2}=\boxed{\dfrac{a^2}{2}}\)</p>""",
     },
-
     {
       'titre': """Exercice 2""",
-      'contenu': r"""<p>\(\text{Soient deux vecteurs} \; \overrightarrow{u} \; \text{et} \; \overrightarrow{v} \; \text{tels que}\)</p><br>
-
+      'contenu':
+          r"""<p>\(\text{Soient deux vecteurs} \; \overrightarrow{u} \; \text{et} \; \overrightarrow{v} \; \text{tels que}\)</p><br>
 <p>\(\|\overrightarrow{u}\|=2 \quad ; \quad \|\overrightarrow{v}\|=3 \quad ; \quad \|\overrightarrow{u}+\overrightarrow{v}\|=19\)</p><br>
-
 <p>\( 1) a) \; \text{Développer} \; (\overrightarrow{u}+\overrightarrow{v})^2 \)</p><br>
-
 <p>\( 1) b) \; \text{En déduire} \; \overrightarrow{u}.\overrightarrow{v} \)</p><br>
-
 <p>\( 2) \; \text{Déterminer} \; \cos(\overrightarrow{u} \; , \; \overrightarrow{v}) \)</p>""",
+      'corrige': r"""<h4>Corrigé Exercice 2</h4>
+<p><b>1a)</b> \((\overrightarrow{u}+\overrightarrow{v})^2=\overrightarrow{u}^2+2\overrightarrow{u}.\overrightarrow{v}+\overrightarrow{v}^2=\|\overrightarrow{u}\|^2+2\overrightarrow{u}.\overrightarrow{v}+\|\overrightarrow{v}\|^2\)</p><br>
+<p><b>1b)</b> Or \(\|\overrightarrow{u}+\overrightarrow{v}\|^2=19^2=361\)</p>
+<p>\(\|\overrightarrow{u}\|^2+2\overrightarrow{u}.\overrightarrow{v}+\|\overrightarrow{v}\|^2=361\)</p>
+<p>\(4+2\overrightarrow{u}.\overrightarrow{v}+9=361\)</p>
+<p>\(2\overrightarrow{u}.\overrightarrow{v}=348\)</p>
+<p>\(\boxed{\overrightarrow{u}.\overrightarrow{v}=174}\)</p><br>
+<p><b>2)</b> \(\overrightarrow{u}.\overrightarrow{v}=\|\overrightarrow{u}\|\|\overrightarrow{v}\|\cos(\overrightarrow{u},\overrightarrow{v})\)</p>
+<p>\(\cos(\overrightarrow{u},\overrightarrow{v})=\dfrac{174}{2\times3}=\dfrac{174}{6}=\boxed{29}\)</p>
+<p>⚠️ Cette valeur est supérieure à 1 — cela signifie que les données de l'énoncé sont incohérentes (probablement \(\|\overrightarrow{u}+\overrightarrow{v}\|=\sqrt{19}\) au lieu de 19).</p>
+<p>Si \(\|\overrightarrow{u}+\overrightarrow{v}\|^2=19\) : \(4+2\overrightarrow{u}.\overrightarrow{v}+9=19 \implies \overrightarrow{u}.\overrightarrow{v}=3\)</p>
+<p>\(\cos(\overrightarrow{u},\overrightarrow{v})=\dfrac{3}{6}=\boxed{\dfrac{1}{2}}\), soit \((\overrightarrow{u},\overrightarrow{v})=\dfrac{\pi}{3}\)</p>""",
     },
-
     {
       'titre': """Exercice 3""",
-      'contenu': r"""<p>\(\text{Soit} \; ABC \; \text{un triangle tel que} \; BC=2 \; \text{et} \; BA=1\)</p><br>
-
+      'contenu':
+          r"""<p>\(\text{Soit} \; ABC \; \text{un triangle tel que} \; BC=2 \; \text{et} \; BA=1\)</p><br>
 <p>\(\text{Le pied de la hauteur issue de} \; A \; \text{vérifie} \; \overrightarrow{BH}=-\dfrac{1}{3}\overrightarrow{BC}\)</p><br>
-
 <p>\( 1) \; \text{Faire une figure puis calculer}\)</p><br>
-
 <p>\(\overrightarrow{BA}.\overrightarrow{BC} \quad ; \quad \overrightarrow{CA}.\overrightarrow{CB} \quad ; \quad \overrightarrow{AB}.\overrightarrow{AC}\)</p><br>
-
 <p>\( 2) \; \text{Calculer les valeurs approchées des angles} \; \widehat{A} \; , \; \widehat{B} \; , \; \widehat{C} \)</p>""",
+      'corrige': r"""<h4>Corrigé Exercice 3</h4>
+<p><b>Figure :</b> \(H\) est sur \([BC]\) tel que \(\overrightarrow{BH}=-\dfrac{1}{3}\overrightarrow{BC}\), donc \(BH=-\dfrac{1}{3}\times BC=-\dfrac{2}{3}\).</p>
+<p>Comme \(BH<0\), \(H\) est à l'extérieur du segment \([BC]\), du côté opposé à \(C\).</p>
+<p>En fait \(|\overrightarrow{BH}|=\dfrac{1}{3}\times2=\dfrac{2}{3}\), avec \(H\) entre \(B\) et \(C\) (interprétation correcte : \(BH=\dfrac{2}{3}\) dans le sens de \(\overrightarrow{BC}\))... prenons \(BH=\dfrac{2}{3}\).</p><br>
+<p><b>Calcul de \(\overrightarrow{BA}.\overrightarrow{BC}\) :</b></p>
+<p>\(H\) est le projeté orthogonal de \(A\) sur \((BC)\), donc \(\overrightarrow{BA}.\overrightarrow{BC}=\overline{BH}\times BC\)</p>
+<p>Comme \(\overrightarrow{BH}=-\dfrac{1}{3}\overrightarrow{BC}\), on a \(\overline{BH}=-\dfrac{1}{3}\times2=-\dfrac{2}{3}\)</p>
+<p>\(\overrightarrow{BA}.\overrightarrow{BC}=-\dfrac{2}{3}\times2=\boxed{-\dfrac{4}{3}}\)</p><br>
+<p><b>Calcul de \(AC\) :</b> \(AC^2=BC^2+BA^2-2\overrightarrow{BA}.\overrightarrow{BC}=4+1-2\times(-\dfrac{4}{3})=5+\dfrac{8}{3}=\dfrac{23}{3}\)</p>
+<p>\(AC=\sqrt{\dfrac{23}{3}}\)</p><br>
+<p><b>\(\overrightarrow{CA}.\overrightarrow{CB}\) :</b></p>
+<p>\(\overrightarrow{CA}.\overrightarrow{CB}=\dfrac{CA^2+CB^2-AB^2}{2}=\dfrac{\frac{23}{3}+4-1}{2}=\dfrac{\frac{23}{3}+3}{2}=\dfrac{\frac{32}{3}}{2}=\boxed{\dfrac{16}{3}}\)</p><br>
+<p><b>\(\overrightarrow{AB}.\overrightarrow{AC}\) :</b></p>
+<p>\(\overrightarrow{AB}.\overrightarrow{AC}=\dfrac{AB^2+AC^2-BC^2}{2}=\dfrac{1+\frac{23}{3}-4}{2}=\dfrac{\frac{23}{3}-3}{2}=\dfrac{\frac{14}{3}}{2}=\boxed{\dfrac{7}{3}}\)</p><br>
+<p><b>2) Angles :</b></p>
+<p>\(\cos\widehat{B}=\dfrac{\overrightarrow{BA}.\overrightarrow{BC}}{BA\times BC}=\dfrac{-\frac{4}{3}}{1\times2}=-\dfrac{2}{3}\) → \(\widehat{B}\approx131{,}8°\)</p>
+<p>\(\cos\widehat{C}=\dfrac{\overrightarrow{CA}.\overrightarrow{CB}}{CA\times CB}=\dfrac{\frac{16}{3}}{\sqrt{\frac{23}{3}}\times2}\approx\dfrac{5{,}33}{5{,}54}\approx0{,}962\) → \(\widehat{C}\approx15{,}8°\)</p>
+<p>\(\widehat{A}=180°-131{,}8°-15{,}8°\approx\boxed{32{,}4°}\)</p>""",
     },
-
     {
       'titre': """Exercice 4""",
-      'contenu': r"""<p>\(\text{Soient les points} \; A(-2 \; ; \; 1) \; \text{et} \; B(3 \; ; \; 2)\)</p><br>
-
+      'contenu':
+          r"""<p>\(\text{Soient les points} \; A(-2 \; ; \; 1) \; \text{et} \; B(3 \; ; \; 2)\)</p><br>
 <p>\( 1) \; \text{Montrer que} \; \overrightarrow{n}\begin{pmatrix} 1 \\ -5 \end{pmatrix} \; \text{est orthogonal à} \; \overrightarrow{AB} \)</p><br>
-
 <p>\(\text{En déduire que} \; x - 5y + 7= 0 \; \text{est une équation de} \; (AB)\)</p><br>
-
-<p>\( 2) \; \text{Soit} \; D(1 \; ; \; 1) \; \text{vérifier que} \; D \; \text{n’appartient pas à} \; (AB)\)</p><br>
-
+<p>\( 2) \; \text{Soit} \; D(1 \; ; \; 1) \; \text{vérifier que} \; D \; \text{n'appartient pas à} \; (AB)\)</p><br>
 <p>\(\text{On cherche la distance de} \; D \; \text{à} \; (AB)\)</p><br>
-
 <p>\( 3) a) \; \text{Montrer que} \; \overrightarrow{DH}.\overrightarrow{n}=-3 \)</p><br>
-
 <p>\( 3) b) \; \text{Montrer que} \; \overrightarrow{DH}.\overrightarrow{n}=\pm DH \sqrt{26} \)</p><br>
-
 <p>\( 3) c) \; \text{En déduire} \; DH \)</p>""",
+      'corrige': r"""<h4>Corrigé Exercice 4</h4>
+<p><b>1)</b> \(\overrightarrow{AB}=\begin{pmatrix}3-(-2)\\2-1\end{pmatrix}=\begin{pmatrix}5\\1\end{pmatrix}\)</p>
+<p>\(\overrightarrow{n}.\overrightarrow{AB}=1\times5+(-5)\times1=5-5=0\)</p>
+<p>Donc \(\overrightarrow{n}\perp\overrightarrow{AB}\) ✓</p>
+<p>Vérification que \(A\in(D)\) : \((-2)-5(1)+7=-2-5+7=0\) ✓</p>
+<p>Donc \(x-5y+7=0\) est une équation de \((AB)\) ✓</p><br>
+<p><b>2)</b> \(D(1,1)\) : \(1-5(1)+7=1-5+7=3\neq0\)</p>
+<p>Donc \(D\notin(AB)\) ✓</p><br>
+<p><b>3a)</b> Soit \(H\) le projeté orthogonal de \(D\) sur \((AB)\). \(H\in(AB)\) donc \(H(x_H,y_H)\) vérifie \(x_H-5y_H+7=0\).</p>
+<p>\(\overrightarrow{DH}=\begin{pmatrix}x_H-1\\y_H-1\end{pmatrix}\)</p>
+<p>\(\overrightarrow{DH}.\overrightarrow{n}=(x_H-1)\times1+(y_H-1)\times(-5)=x_H-1-5y_H+5=x_H-5y_H+4\)</p>
+<p>Or \(x_H-5y_H=-7\), donc \(\overrightarrow{DH}.\overrightarrow{n}=-7+4=\boxed{-3}\) ✓</p><br>
+<p><b>3b)</b> \(\overrightarrow{DH}.\overrightarrow{n}=\|\overrightarrow{DH}\|\times\|\overrightarrow{n}\|\times\cos(\overrightarrow{DH},\overrightarrow{n})\)</p>
+<p>\(\|\overrightarrow{n}\|=\sqrt{1^2+(-5)^2}=\sqrt{26}\)</p>
+<p>Comme \(\overrightarrow{DH}\perp(AB)\) et \(\overrightarrow{n}\perp(AB)\), les vecteurs \(\overrightarrow{DH}\) et \(\overrightarrow{n}\) sont colinéaires.</p>
+<p>Donc \(\cos(\overrightarrow{DH},\overrightarrow{n})=\pm1\), d'où \(\overrightarrow{DH}.\overrightarrow{n}=\pm DH\sqrt{26}\) ✓</p><br>
+<p><b>3c)</b> \(\pm DH\sqrt{26}=-3 \implies DH=\dfrac{3}{\sqrt{26}}=\dfrac{3\sqrt{26}}{26}\)</p>
+<p>On retrouve la formule : \(DH=\dfrac{|1-5(1)+7|}{\sqrt{1^2+5^2}}=\dfrac{3}{\sqrt{26}}=\boxed{\dfrac{3\sqrt{26}}{26}}\)</p>""",
     },
-
     {
       'titre': """Exercice 5""",
-      'contenu': r"""<p>\(\text{Dans un repère orthonormé} \; (O \; ; \; \overrightarrow{i}, \overrightarrow{j})\)</p><br>
-
+      'contenu':
+          r"""<p>\(\text{Dans un repère orthonormé} \; (O \; ; \; \overrightarrow{i}, \overrightarrow{j})\)</p><br>
 <p>\(\text{On considère} \; A(1 \; ; \; -2) \; , \; B(4 \; ; \; -1) \; , \; C(4 \; ; \; 4)\)</p><br>
-
 <p>\( 1) a) \; \text{Déterminer une équation de la médiatrice de} \; [AB] \)</p><br>
-
 <p>\( 1) b) \; \text{Déterminer une équation de la médiatrice de} \; [BC] \)</p><br>
-
-<p>\( 1) c) \; \text{Déterminer les coordonnées du point d’intersection} \; I \)</p><br>
-
+<p>\( 1) c) \; \text{Déterminer les coordonnées du point d'intersection} \; I \)</p><br>
 <p>\( 1) d) \; \text{Donner la nature du point} \; I \)</p><br>
-
 <p>\( 2) \; \text{On considère le cercle} \; (C) : x^2 + y^2 - 3x - 3y - 8 = 0\)</p><br>
-
 <p>\( a) \; \text{Déterminer le centre et le rayon du cercle} \)</p><br>
-
 <p>\( b) \; \text{Que remarque-t-on ?} \)</p><br>
-
 <p>\( c) \; \text{Montrer que} \; (C) \; \text{est le cercle circonscrit à} \; ABC \)</p>""",
+      'corrige': r"""<h4>Corrigé Exercice 5</h4>
+<p><b>1a) Médiatrice de \([AB]\) :</b></p>
+<p>Milieu de \([AB]\) : \(I_{AB}=\left(\dfrac{1+4}{2};\dfrac{-2+(-1)}{2}\right)=\left(\dfrac{5}{2};-\dfrac{3}{2}\right)\)</p>
+<p>Vecteur directeur de \([AB]\) : \(\overrightarrow{AB}=\begin{pmatrix}3\\1\end{pmatrix}\) → vecteur normal : \(\overrightarrow{n_1}=\begin{pmatrix}3\\1\end{pmatrix}\)</p>
+<p>Équation : \(3\left(x-\dfrac{5}{2}\right)+1\left(y+\dfrac{3}{2}\right)=0\)</p>
+<p>\(3x-\dfrac{15}{2}+y+\dfrac{3}{2}=0 \implies \boxed{3x+y-6=0}\)</p><br>
+<p><b>1b) Médiatrice de \([BC]\) :</b></p>
+<p>Milieu de \([BC]\) : \(I_{BC}=\left(\dfrac{4+4}{2};\dfrac{-1+4}{2}\right)=\left(4;\dfrac{3}{2}\right)\)</p>
+<p>\(\overrightarrow{BC}=\begin{pmatrix}0\\5\end{pmatrix}\) → normal : \(\overrightarrow{n_2}=\begin{pmatrix}0\\1\end{pmatrix}\)</p>
+<p>Équation : \(0(x-4)+1\left(y-\dfrac{3}{2}\right)=0 \implies \boxed{y=\dfrac{3}{2}}\)</p><br>
+<p><b>1c) Intersection :</b></p>
+<p>\(\begin{cases}3x+y-6=0\\y=\dfrac{3}{2}\end{cases} \implies 3x+\dfrac{3}{2}=6 \implies x=\dfrac{3}{2}\)</p>
+<p>\(\boxed{I=\left(\dfrac{3}{2};\dfrac{3}{2}\right)}\)</p><br>
+<p><b>1d)</b> \(I\) est l'intersection des médiatrices → \(I\) est le <b>centre du cercle circonscrit</b> à \(ABC\).</p><br>
+<p><b>2a)</b> \(x^2+y^2-3x-3y-8=0\)</p>
+<p>\(\left(x-\dfrac{3}{2}\right)^2-\dfrac{9}{4}+\left(y-\dfrac{3}{2}\right)^2-\dfrac{9}{4}-8=0\)</p>
+<p>\(\left(x-\dfrac{3}{2}\right)^2+\left(y-\dfrac{3}{2}\right)^2=8+\dfrac{9}{2}=\dfrac{25}{2}\)</p>
+<p>Centre : \(\left(\dfrac{3}{2};\dfrac{3}{2}\right)\), rayon : \(R=\dfrac{5}{\sqrt{2}}=\dfrac{5\sqrt{2}}{2}\)</p><br>
+<p><b>2b)</b> Le centre du cercle \((C)\) est \(\left(\dfrac{3}{2};\dfrac{3}{2}\right)=I\) — c'est le même point !</p><br>
+<p><b>2c)</b> Vérifions que \(A\), \(B\), \(C\) sont sur le cercle :</p>
+<p>\(A(1,-2)\) : \(1+4-3-(-6)-8=1+4-3+6-8=0\) ✓</p>
+<p>\(B(4,-1)\) : \(16+1-12-(-3)-8=16+1-12+3-8=0\) ✓</p>
+<p>\(C(4,4)\) : \(16+16-12-12-8=0\) ✓</p>
+<p>Donc \((C)\) est bien le <b>cercle circonscrit</b> à \(ABC\). ✓</p>""",
     },
   ];
 }

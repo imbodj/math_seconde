@@ -124,146 +124,159 @@ List<Map<String, String>> getCours_fonction() {
     },
   ];
 }
+
 List<Map<String, String>> getExos_fonction() {
   return [
     {
       'titre': """Exercice 1""",
-      'contenu': r"""<p>\(\text{Parmi les figures ci-dessous, indiquer en justifiant celles qui représentent une fonction}\)</p><br>
+      'contenu':
+          r"""<p>\(\text{Parmi les figures ci-dessous, indiquer en justifiant celles qui représentent une fonction}\)</p><br>
 <p style="text-align:center;"> <img src="/assets/courbes.png" width="350"> </p>""",
+      'corrige': r"""<h4>Corrigé Exercice 1</h4>
+<p>Une courbe représente une fonction si et seulement si toute droite verticale coupe la courbe en <b>au plus un point</b>.</p>
+<p>\(\bullet\) Figure A : chaque verticale coupe en un seul point → <b>oui, c'est une fonction</b></p>
+<p>\(\bullet\) Figure B : il existe une verticale qui coupe en deux points → <b>non, pas une fonction</b></p>
+<p>\(\bullet\) Figure C : chaque verticale coupe en un seul point → <b>oui, c'est une fonction</b></p>
+<p>\(\bullet\) Figure D : certaines verticales coupent en deux points → <b>non, pas une fonction</b></p>""",
     },
-
     {
       'titre': """Exercice 2""",
-      'contenu': r"""<p>\(\text{Parmi les fonctions ci-dessous, indiquer celles qui sont des applications}\)</p>
+      'contenu':
+          r"""<p>\(\text{Parmi les fonctions ci-dessous, indiquer celles qui sont des applications}\)</p>
 <p>\(\text{Justifier votre réponse}\)</p><br>
-
-<p>\(
-\begin{array}{rl} 
-f\colon \R &\rightarrow & \R \\ 
-x & \mapsto & \dfrac{1}{x}
-\end{array}
-\)</p><br>
-\( 
-\begin{array}{rl} 
-g\colon \R\setminus \{0\} &\rightarrow & \R \\ 
-x & \mapsto & \dfrac{1}{x}
-\end{array}
-\)</p><br>
-
-<p>\(
-\begin{array}{rl} 
-h\colon \R &\rightarrow & \R \\ 
-x & \mapsto & \sqrt{x}
-\end{array}
-\)</p><br>
-\(
-\begin{array}{rl} 
-i\colon \R^{+} &\rightarrow & \R \\ 
-x & \mapsto & \sqrt{x}
-\end{array}
-\)</p><br>
-
-<p>\(
-\begin{array}{rl} 
-j\colon \R\setminus \{-1 \; , \; 1\} &\rightarrow & \R \\ 
-x & \mapsto & \dfrac{1}{x^2-1}
-\end{array}
-\)</p>""",
+<p>\(\begin{array}{rl} f\colon \R &\rightarrow & \R \\ x & \mapsto & \dfrac{1}{x}\end{array}\)</p><br>
+<p>\(\begin{array}{rl} g\colon \R\setminus \{0\} &\rightarrow & \R \\ x & \mapsto & \dfrac{1}{x}\end{array}\)</p><br>
+<p>\(\begin{array}{rl} h\colon \R &\rightarrow & \R \\ x & \mapsto & \sqrt{x}\end{array}\)</p><br>
+<p>\(\begin{array}{rl} i\colon \R^{+} &\rightarrow & \R \\ x & \mapsto & \sqrt{x}\end{array}\)</p><br>
+<p>\(\begin{array}{rl} j\colon \R\setminus \{-1 \; , \; 1\} &\rightarrow & \R \\ x & \mapsto & \dfrac{1}{x^2-1}\end{array}\)</p>""",
+      'corrige': r"""<h4>Corrigé Exercice 2</h4>
+<p>Une fonction est une <b>application</b> si tout élément de l'ensemble de départ possède une image (et une seule).</p><br>
+<p>\(\bullet\) \(f\colon\mathbb{R}\to\mathbb{R},\;x\mapsto\dfrac{1}{x}\) : \(f(0)\) n'existe pas → <b>pas une application</b></p>
+<p>\(\bullet\) \(g\colon\mathbb{R}\setminus\{0\}\to\mathbb{R},\;x\mapsto\dfrac{1}{x}\) : tout \(x\in\mathbb{R}\setminus\{0\}\) a une image → <b>application ✓</b></p>
+<p>\(\bullet\) \(h\colon\mathbb{R}\to\mathbb{R},\;x\mapsto\sqrt{x}\) : \(h(-1)\) n'existe pas → <b>pas une application</b></p>
+<p>\(\bullet\) \(i\colon\mathbb{R}^+\to\mathbb{R},\;x\mapsto\sqrt{x}\) : tout \(x\geq0\) a une image → <b>application ✓</b></p>
+<p>\(\bullet\) \(j\colon\mathbb{R}\setminus\{-1,1\}\to\mathbb{R},\;x\mapsto\dfrac{1}{x^2-1}\) : tout \(x\) de l'ensemble de départ a une image → <b>application ✓</b></p>""",
     },
-
     {
       'titre': """Exercice 3""",
-      'contenu': r"""<p>\(\text{Dans chaque cas déterminer l’ensemble de définition}\)</p><br>
-
-<p>\(1) \; f(x)=-6x^2+4 \quad , \quad I=[0 \; ; \; +\infty[\)</p><br>
-
+      'contenu':
+          r"""<p>\(\text{Dans chaque cas déterminer l'ensemble de définition}\)</p><br>
+<p>\(1) \; f(x)=-6x^2+4 \quad , \quad I=\R\)</p><br>
 <p>\(2) \; f(x)=|x^2-25| \quad , \quad I=\R\)</p><br>
-
 <p>\(3) \; f(x)=\dfrac{2x+3}{4x+20} \quad , \quad I=[-9 \; ; \; 8]\)</p><br>
-
 <p>\(4) \; f(x)=\dfrac{2x+3}{x^2-x+2} \quad , \quad I=\R\)</p><br>
-
 <p>\(5) \; f(x)=\dfrac{2x+3}{x^2-x-2} \quad , \quad I=\R\)</p><br>
-
 <p>\(6) \; f(x)=\sqrt{3-x} \quad , \quad I=\R\)</p><br>
-
 <p>\(7) \; f(x)=\sqrt{x^2-x+4} \quad , \quad I=\R\)</p><br>
-
 <p>\(8) \; f(x)=\sqrt{x^2-1}+\dfrac{3}{x} \quad , \quad I=\R\)</p><br>
-
 <p>\(9) \; f(x)=\dfrac{\sqrt{1-x}}{x^2-4} \quad , \quad I=]-\infty \; ; \; 0[\)</p><br>
-
 <p>\(10) \; f(x)=\dfrac{\sqrt{x+3}}{x} \quad , \quad I=\R\)</p>""",
+      'corrige': r"""<h4>Corrigé Exercice 3</h4>
+<p><b>1)</b> \(f(x)=-6x^2+4\) : polynôme, défini partout. \(\boxed{D_f=\mathbb{R}}\)</p><br>
+<p><b>2)</b> \(f(x)=|x^2-25|\) : valeur absolue d'un polynôme, défini partout. \(\boxed{D_f=\mathbb{R}}\)</p><br>
+<p><b>3)</b> \(f(x)=\dfrac{2x+3}{4x+20}\), \(I=[-9\;;\;8]\)</p>
+<p>Condition : \(4x+20\neq0\iff x\neq-5\). Or \(-5\in[-9\;;\;8]\).</p>
+<p>\(\boxed{D_f=[-9\;;\;-5[\;\cup\;]-5\;;\;8]}\)</p><br>
+<p><b>4)</b> \(f(x)=\dfrac{2x+3}{x^2-x+2}\) : \(\Delta=1-8=-7<0\), donc \(x^2-x+2>0\) toujours.</p>
+<p>\(\boxed{D_f=\mathbb{R}}\)</p><br>
+<p><b>5)</b> \(f(x)=\dfrac{2x+3}{x^2-x-2}\) : \(\Delta=1+8=9\), racines \(x=2\) et \(x=-1\).</p>
+<p>\(\boxed{D_f=\mathbb{R}\setminus\{-1\;;\;2\}}\)</p><br>
+<p><b>6)</b> \(f(x)=\sqrt{3-x}\) : \(3-x\geq0\iff x\leq3\). \(\boxed{D_f=]-\infty\;;\;3]}\)</p><br>
+<p><b>7)</b> \(f(x)=\sqrt{x^2-x+4}\) : \(\Delta=1-16=-15<0\) et \(a=1>0\), donc \(x^2-x+4>0\) toujours.</p>
+<p>\(\boxed{D_f=\mathbb{R}}\)</p><br>
+<p><b>8)</b> \(f(x)=\sqrt{x^2-1}+\dfrac{3}{x}\) : conditions \(x^2-1\geq0\) et \(x\neq0\)</p>
+<p>\(x^2\geq1\iff x\leq-1\) ou \(x\geq1\)</p>
+<p>\(\boxed{D_f=]-\infty\;;\;-1]\cup[1\;;\;+\infty[}\) (0 déjà exclu)</p><br>
+<p><b>9)</b> \(f(x)=\dfrac{\sqrt{1-x}}{x^2-4}\), \(I=]-\infty\;;\;0[\)</p>
+<p>Conditions : \(1-x\geq0\iff x\leq1\) et \(x\neq\pm2\). Sur \(I=]-\infty\;;\;0[\), \(-2\in I\).</p>
+<p>\(\boxed{D_f=]-\infty\;;\;-2[\;\cup\;]-2\;;\;0[}\)</p><br>
+<p><b>10)</b> \(f(x)=\dfrac{\sqrt{x+3}}{x}\) : conditions \(x+3\geq0\iff x\geq-3\) et \(x\neq0\)</p>
+<p>\(\boxed{D_f=[-3\;;\;0[\;\cup\;]0\;;\;+\infty[}\)</p>""",
     },
-
     {
       'titre': """Exercice 4""",
-      'contenu': r"""<p>\(\text{Étudier la parité des fonctions suivantes}\)</p><br>
-
-<p>\(
-\begin{array}{rl} 
-f\colon \R\setminus \{2\} &\rightarrow & \R \\ 
-x & \mapsto & x^4+1
-\end{array}
-\)</p><br>
-\(
-\begin{array}{rl} 
-g\colon \R &\rightarrow & \R \\ 
-x & \mapsto & \dfrac{x^3}{x^2-1}
-\end{array}
-\)</p><br>
-
-<p>\(
-\begin{array}{rl} 
-h\colon \R &\rightarrow & \R \\ 
-x & \mapsto & |x-1|-|x+1|
-\end{array}
-\)</p><br>
-\(
-\begin{array}{rl} 
-k\colon [-1 \; ; \; 1] &\rightarrow & \R \\ 
-x & \mapsto & \sqrt{1-|x|}
-\end{array}
-\)</p>""",
+      'contenu':
+          r"""<p>\(\text{Étudier la parité des fonctions suivantes}\)</p><br>
+<p>\(\begin{array}{rl} f\colon \R\setminus \{2\} &\rightarrow & \R \\ x & \mapsto & x^4+1\end{array}\)</p><br>
+<p>\(\begin{array}{rl} g\colon \R &\rightarrow & \R \\ x & \mapsto & \dfrac{x^3}{x^2-1}\end{array}\)</p><br>
+<p>\(\begin{array}{rl} h\colon \R &\rightarrow & \R \\ x & \mapsto & |x-1|-|x+1|\end{array}\)</p><br>
+<p>\(\begin{array}{rl} k\colon [-1 \; ; \; 1] &\rightarrow & \R \\ x & \mapsto & \sqrt{1-|x|}\end{array}\)</p>""",
+      'corrige': r"""<h4>Corrigé Exercice 4</h4>
+<p><b>f)</b> \(D_f=\mathbb{R}\setminus\{2\}\) — non symétrique par rapport à 0 (car \(2\in D_f\) mais \(-2\notin D_f\)).</p>
+<p>\(\boxed{f \text{ n'est ni paire ni impaire}}\)</p><br>
+<p><b>g)</b> \(D_g=\mathbb{R}\setminus\{-1,1\}\) — symétrique par rapport à 0 ✓</p>
+<p>\(g(-x)=\dfrac{(-x)^3}{(-x)^2-1}=\dfrac{-x^3}{x^2-1}=-g(x)\)</p>
+<p>\(\boxed{g \text{ est impaire}}\)</p><br>
+<p><b>h)</b> \(D_h=\mathbb{R}\) — symétrique par rapport à 0 ✓</p>
+<p>\(h(-x)=|-x-1|-|-x+1|=|x+1|-|x-1|=-h(x)\)</p>
+<p>\(\boxed{h \text{ est impaire}}\)</p><br>
+<p><b>k)</b> \(D_k=[-1\;;\;1]\) — symétrique par rapport à 0 ✓</p>
+<p>\(k(-x)=\sqrt{1-|-x|}=\sqrt{1-|x|}=k(x)\)</p>
+<p>\(\boxed{k \text{ est paire}}\)</p>""",
     },
-
     {
       'titre': """Exercice 5""",
-      'contenu': r"""<p>\(\text{Déterminer } \; D_{f\circ g} \; \text{ puis } \; (f\circ g)(x)\)</p><br>
-
+      'contenu':
+          r"""<p>\(\text{Déterminer } \; D_{f\circ g} \; \text{ puis } \; (f\circ g)(x)\)</p><br>
 <p>\(1) \; f(x)=\dfrac{2x-1}{x-1} \quad ; \quad g(x)=\dfrac{x+4}{x+3}\)</p><br>
-
 <p>\(2) \; f(x)=2x^2 \quad ; \quad g(x)=\dfrac{3x+1}{x-2}\)</p><br>
-
 <p>\(3) \; f(x)=\dfrac{2x+5}{2x-4} \quad ; \quad g(x)=x^2-4\)</p><br>
-
 <p>\(4) \; f(x)=\sqrt{x+6} \quad ; \quad g(x)=x^2+5x\)</p>""",
+      'corrige': r"""<h4>Corrigé Exercice 5</h4>
+<p><b>1)</b> \(D_{f\circ g}=\{x\in D_g\;/\;g(x)\in D_f\}\)</p>
+<p>\(D_g=\mathbb{R}\setminus\{-3\}\), \(D_f=\mathbb{R}\setminus\{1\}\)</p>
+<p>\(g(x)=1\iff\dfrac{x+4}{x+3}=1\iff x+4=x+3\) : impossible.</p>
+<p>Donc \(D_{f\circ g}=\mathbb{R}\setminus\{-3\}\)</p>
+<p>\((f\circ g)(x)=f\left(\dfrac{x+4}{x+3}\right)=\dfrac{2\cdot\frac{x+4}{x+3}-1}{\frac{x+4}{x+3}-1}=\dfrac{\frac{2x+8-x-3}{x+3}}{\frac{x+4-x-3}{x+3}}=\dfrac{x+5}{1}=\boxed{x+5}\)</p><br>
+<p><b>2)</b> \(D_g=\mathbb{R}\setminus\{2\}\), \(D_f=\mathbb{R}\)</p>
+<p>\(D_{f\circ g}=\mathbb{R}\setminus\{2\}\)</p>
+<p>\((f\circ g)(x)=2\left(\dfrac{3x+1}{x-2}\right)^2=\dfrac{2(3x+1)^2}{(x-2)^2}=\boxed{\dfrac{2(9x^2+6x+1)}{(x-2)^2}}\)</p><br>
+<p><b>3)</b> \(D_g=\mathbb{R}\), \(D_f=\mathbb{R}\setminus\{2\}\)</p>
+<p>\(g(x)=2\iff x^2-4=2\iff x^2=6\iff x=\pm\sqrt{6}\)</p>
+<p>\(D_{f\circ g}=\mathbb{R}\setminus\{-\sqrt{6}\;;\;\sqrt{6}\}\)</p>
+<p>\((f\circ g)(x)=\dfrac{2(x^2-4)+5}{2(x^2-4)-4}=\dfrac{2x^2-3}{2x^2-12}=\boxed{\dfrac{2x^2-3}{2(x^2-6)}}\)</p><br>
+<p><b>4)</b> \(D_f=[{-6}\;;\;+\infty[\), \(D_g=\mathbb{R}\)</p>
+<p>\(g(x)\geq-6\iff x^2+5x+6\geq0\iff(x+2)(x+3)\geq0\)</p>
+<p>\(\iff x\leq-3\) ou \(x\geq-2\)</p>
+<p>\(D_{f\circ g}=]-\infty\;;\;-3]\cup[-2\;;\;+\infty[\)</p>
+<p>\((f\circ g)(x)=\sqrt{x^2+5x+6}=\boxed{\sqrt{(x+2)(x+3)}}\)</p>""",
     },
-
     {
       'titre': """Exercice 6""",
       'contenu': r"""<p>\(\text{Soit} \; f(x)=3x^2+6x+5\)</p><br>
-
 <p>\(1) \; \text{Déterminer la forme canonique de } f\)</p><br>
-
-<p>\(2) \; \text{En déduire l’extrémum et le point où il est atteint}\)</p><br>
-
+<p>\(2) \; \text{En déduire l'extrémum et le point où il est atteint}\)</p><br>
 <p>\(3) \; \text{Étudier le sens de variation de } f\)</p><br>
-
 <p>\(4) \; \text{Construire la courbe représentative}\)</p>""",
+      'corrige': r"""<h4>Corrigé Exercice 6</h4>
+<p><b>1)</b> \(f(x)=3x^2+6x+5=3(x^2+2x)+5=3[(x+1)^2-1]+5\)</p>
+<p>\(\boxed{f(x)=3(x+1)^2+2}\)</p><br>
+<p><b>2)</b> Comme \(a=3>0\), \(f\) admet un <b>minimum</b>.</p>
+<p>Minimum \(=2\), atteint en \(x=-1\) : point \((-1\;;\;2)\).</p><br>
+<p><b>3)</b> Sens de variation :</p>
+<p>\(\bullet\) \(f\) est <b>décroissante</b> sur \(]-\infty\;;\;-1]\)</p>
+<p>\(\bullet\) \(f\) est <b>croissante</b> sur \([-1\;;\;+\infty[\)</p><br>
+<p><b>4)</b> Tableau de valeurs :</p>
+<p>\(\begin{array}{|c|c|c|c|c|c|}\hline x & -3 & -2 & -1 & 0 & 1\\\hline f(x) & 14 & 5 & 2 & 5 & 14\\\hline\end{array}\)</p>
+<p>La courbe est une parabole de sommet \((-1\;;\;2)\), axe de symétrie \(x=-1\).</p>""",
     },
-
     {
       'titre': """Exercice 7""",
       'contenu': r"""<p>\(\text{Soit} \; f(x)=\dfrac{2x+1}{x-2}\)</p><br>
-
 <p>\(1) \; \text{Déterminer } D_f\)</p><br>
-
 <p>\(2) \; \text{Déterminer } a \; \text{ et } b \; \text{ tels que } \; f(x)=a+\dfrac{b}{x-2}\)</p><br>
-
 <p>\(3) \; \text{Étudier le sens de variation sur } ]-\infty \; ; \; 2[ \; \text{ et } \; ]2 \; ; \; +\infty[\)</p><br>
-
 <p>\(4) \; \text{Tracer la courbe}\)</p>""",
+      'corrige': r"""<h4>Corrigé Exercice 7</h4>
+<p><b>1)</b> \(D_f=\mathbb{R}\setminus\{2\}\)</p><br>
+<p><b>2)</b> \(f(x)=\dfrac{2x+1}{x-2}=\dfrac{2(x-2)+5}{x-2}=2+\dfrac{5}{x-2}\)</p>
+<p>\(\boxed{a=2 \text{ et } b=5}\)</p><br>
+<p><b>3)</b> Soient \(x_1<x_2\) dans \(]-\infty\;;\;2[\) :</p>
+<p>\(f(x_2)-f(x_1)=\dfrac{5}{x_2-2}-\dfrac{5}{x_1-2}=5\times\dfrac{(x_1-2)-(x_2-2)}{(x_2-2)(x_1-2)}=\dfrac{5(x_1-x_2)}{(x_1-2)(x_2-2)}\)</p>
+<p>Sur \(]-\infty\;;\;2[\) : \(x_1<x_2<2\) donc \(x_1-x_2<0\) et \((x_1-2)(x_2-2)>0\), donc \(f(x_2)-f(x_1)<0\).</p>
+<p>\(f\) est <b>décroissante</b> sur \(]-\infty\;;\;2[\). De même sur \(]2\;;\;+\infty[\).</p><br>
+<p><b>4)</b> Asymptotes : \(x=2\) (verticale) et \(y=2\) (horizontale).</p>
+<p>Quelques points : \(f(0)=-\dfrac{1}{2}\), \(f(4)=\dfrac{9}{2}\), \(f(-2)=\dfrac{3}{4}\).</p>""",
     },
   ];
 }

@@ -4,138 +4,217 @@ List<Map<String, String>> getCours_calcul() {
   return [
     {
       'titre': """Règles de calcul dans IR""",
-      'contenu': r"""<p> Soient quatre réels \(a\) ,\(b\), \(c\) et \(d\). </p>
-<p> \(\bullet \;\; a=b \iff a+c=b +c \)</p>
-<p> \(\bullet \;\; a=b \;\text{et}\;c \neq 0\;\;\iff ac=b c \)</p><br>
-<p> \(\bullet \;\; \text{Si}\;\; \begin{cases}
-a=b \\
-c=d
-\end{cases}\;\; \text{alors}\;\begin{cases}
-a+c=b +d\\
-ac=bd
-\end{cases}\) </p><br>
-<p> \(\bullet \;\; (ab=0)\iff (a=0 \;\text{ou}\;b=0 )\)</p> 
-<p> \(\bullet \;\; (ab\neq 0)\iff (a\neq 0 \;\text{et}\;b\neq 0 )\)</p> <br>
-<p> \(\bullet \;\; \dfrac{a}{b} =\dfrac{c}{d} \iff ad=bc\;\;(a ,\; b\;, c,\; d \;\text{non nuls})\)</p><br>
-<p> \(\bullet \;\;\dfrac{a}{b} +\dfrac{c}{b} =\dfrac{a+c}{b}\;;\;\dfrac{a}{b} +\dfrac{c}{d} =\dfrac{ad+bc}{bd}\;;\;\dfrac{a}{b} \times\dfrac{c}{d} =\dfrac{ac}{bd}\)</p><br>
-<p> \(\bullet \;\; \dfrac{\dfrac{a}{b}}{\dfrac{c}{d}} =\dfrac{a}{b}\times\dfrac{d}{c}\;;\;\;\dfrac{1}{\dfrac{a}{b}} =\dfrac{b}{a}\;;\;\;\dfrac{a}{\dfrac{c}{d}} =\dfrac{ad}{c}\;;\;\;\dfrac{\dfrac{a}{b}}{c} =\dfrac{a}{bc}\)</p><br>""",
+      'contenu': r"""<p>Soient quatre réels   \(a\), \(b\), \(c\) et \(d\).</p>
+<p>\(\bullet \; a=b \iff a+c=b+c\)</p>
+<p>\(\bullet \; a=b \;\text{et}\; c\neq0 \iff ac=bc\)</p>
+<p>\(\bullet \; \text{Si}\;\begin{cases}a=b\\c=d\end{cases}\;\; \text{alors}\;\; a+c=b+d\)</p>
+<p>\(\bullet \; \text{Si}\;\begin{cases}a=b\\c=d\end{cases}\;\; \text{alors}\;\; ac=bd\)</p><br>
+<p>\(\bullet \; (ab=0)\iff(a=0\;\text{ou}\;b=0)\)</p>
+<p>\(\bullet \; (ab\neq0)\iff(a\neq0\;\text{et}\;b\neq0)\)</p>
+<p>\(\bullet \; \dfrac{a}{b}=\dfrac{c}{d}\iff ad=bc\;\;(a,b,c,d\;\text{non nuls})\)</p>
+<p>\(\bullet \; \dfrac{a}{b}+\dfrac{c}{b}=\dfrac{a+c}{b}\)</p>
+<p>\(\bullet \; \dfrac{a}{b}+\dfrac{c}{d}=\dfrac{ad+bc}{bd}\)</p>
+<p>\(\bullet \;\dfrac{a}{b}\times\dfrac{c}{d}=\dfrac{ac}{bd}\)</p>
+
+<p>\(\bullet \; \dfrac{\dfrac{a}{b}}{\dfrac{c}{d}}=\dfrac{a}{b}\times\dfrac{d}{c}\)</p>
+<p>\(\bullet \; \dfrac{1}{\dfrac{a}{b}}=\dfrac{b}{a}\)</p>
+<p>\(\bullet \; \dfrac{a}{\dfrac{c}{d}}=\dfrac{ad}{c}\)</p>
+<p>\(\bullet \;\dfrac{\dfrac{a}{b}}{c}=\dfrac{a}{bc}\)</p>
+""",
     },
     {
       'titre': """Puissances d'un réel""",
-      'contenu': r"""<h4>1) Définition</h4>
-  <p>   \( \text{Soient  un nombre réel}
- \boldsymbol{a} \text{et un entier naturel}  \boldsymbol{n}\). </p>
-  <p>\(\boldsymbol{a^n=\underbrace{a\cdot a\cdots a}_{n\text{ fois}}}\; ( n \geq 1)\)</p></br>
-  <p>\( \text{et} \;\;\boldsymbol{a}^0=1\) </p>
-  <p> \( a^{-n}=\dfrac{1}{a^n}\)\(\;(a\neq 0)\) .</p>
-<h4>1) Propriétés </h4>
-    <p> Soient  \(a\) et   \(b\) étant  deux  réels  nuls. \(\; n\) et   \(m\) étant  deux  entiers relatifs.  </p></br>
-    <p>\( \bullet \; a^n \times a^m=a^{n+m}\)</p></br>
-   <p> \( \bullet \;\left( a^n \right)^m =a^{n\times m}\)  </p></br>
-       <p>\( \bullet \;\left( ab \right)^m=a^{m}\times b^{m}\) </p> </br>     
-     <p>\( \bullet \;\dfrac{a^n}{a^m}=a^{n-m}\) </p> </br>
-     <p>\( \bullet \;\left(\dfrac{a}{b}\right)^m=\dfrac{a^m}{b^m}\) </p></br>
-     <p>   \((-a)^n = \begin{cases}
-   a^n &\text{si} \qquad n  \quad\text{ est pair}  \\
-   -a^n  &\text{si}   \qquad n  \quad\text{ est impair} 
-\end{cases}\)   </p>""",
+      'contenu': r"""<h4> Définition</h4>
+<p>Soient un nombre réel \(a\) et un entier naturel \(n\).</p>
+<p>\(\boldsymbol{a^n=\underbrace{a\cdot a\cdots a}_{n\text{ fois}}}\;\;(n\geq1)\)</p>
+<p>  \(a^0=1\)</p>
+<p>\(a^{-n}=\dfrac{1}{a^n}\;\;(a\neq0)\)</p>
+<h4> Propriétés</h4>
+<p>Soient \(a\) et \(b\) deux réels non nuls. \(n\) et \(m\) deux entiers relatifs.</p>
+<p>\(\bullet \; a^n\times a^m=a^{n+m}\)</p>
+<p>\(\bullet \; \left(a^n\right)^m=a^{n\times m}\)</p>
+<p>\(\bullet \; \left(ab\right)^m=a^m\times b^m\)</p>
+<p>\(\bullet \; \dfrac{a^n}{a^m}=a^{n-m}\)</p>
+<p>\(\bullet \; \left(\dfrac{a}{b}\right)^m=\dfrac{a^m}{b^m}\)</p>
+<p>\((-a)^n=\begin{cases}a^n &\text{si } n \text{ est pair}\\-a^n &\text{si } n \text{ est impair}\end{cases}\)</p>
+   <h4>Identités remarquables</h4>
+<p>Soient \(a\) et \(b\) deux réels.</p>
+
+<h4>Identités au carré</h4>
+<p>\(\bullet \; (a+b)^2=a^2+2ab+b^2\)</p>
+<p>\(\bullet \; (a-b)^2=a^2-2ab+b^2\)</p>
+<p>\(\bullet \; a^2-b^2=(a-b)(a+b)\)</p>
+
+<h4>Identités au cube</h4>
+<p>\(\bullet \; (a+b)^3=a^3+3a^2b+3ab^2+b^3\)</p>
+<p>\(\bullet \; (a-b)^3=a^3-3a^2b+3ab^2-b^3\)</p>
+<p>\(\bullet \; a^3+b^3=(a+b)(a^2-ab+b^2)\)</p>
+<p>\(\bullet \; a^3-b^3=(a-b)(a^2+ab+b^2)\)</p>""",
     },
     {
       'titre': """Valeur absolue d'un réel""",
-      'contenu': r"""<h4>1) Définition</h4> 
-  <p> Soit un réel \(x\). La valeur absolue de \(x\),  notée  \(|x|\), est le réel positif défini par : <br> <br>   \(|x| = \begin{cases}
-   x &\text{si} \qquad x \geq 0  \\
-   -x  &\text{si}  \qquad  x \leq0 
-\end{cases}\)   </p><br>
-<h4>2) Propriétés </h4>
-    <p>\( \bullet \;|x|\geq0 \)</p>
-     <p>\( \bullet \;|-x|=|x| \) </p> 
-      <p>\( \bullet \;|x|\times |y|=|xy| \)</p>
-      <p> \( \bullet \;|x^n|=|x|^n \) </p>
-       <p>\( \bullet \;|x^2|=|x|^2 =x^2\) </p>
-       <p> \( \bullet \; \left|\dfrac{x}{y}\right|= \dfrac{|x|}{|y|} \)\(\quad (y\neq 0)\)</p></br> 
-   <h4> 3) Egalité  </h4>
-   <p>  \( \bullet\; \text{Soit  un  réel positif}\;  r\). </br>
-       <p> \( |x|=r \;  \iff \; x=r \quad \text{ou} \quad x=-r \) </p>      
-          <p>\( \bullet \;|x|=|y| \;  \iff \; x=y \quad \text{ou} \quad x=-y\) </p> </br> 
-     <h4> 4) Inégalité   </h4>
-     <p> Soit  un  réel positif \(r\).</br>
-     \( \bullet \;|x|\leq r \) \(\;  \iff \; -r\leq x\leq r\)  </p> 
-     <p> \( \bullet \;|x|\geq r \) \(\;  \iff \; x\geq r\quad\text{ou}\quad x\leq-r\)  </p>    
-       <h4> 5) Distance  sur une droite.   </h4>
-       <p>On sait que tout réel \(x\) peut être représenté par un point M d'une droite graduée. On dit alors que \(x\) est l'abscisse du point M. </p> <br>
-       <p> Soient M et N deux points d'abscisses  respectives \(x\) et \(y\). La distance entre ces deux points est: \(d(x,y)=|x-y|=|y-x|\). </p> </br>
-       <p> \(d(x,y)\) est aussi   appelé la distance entre les réels \(x\) et \(y\). </p> </br>  
-       <p> <b>Interprétation </b></p>
-       <p>  \(d(x,y)=MN\) </p>
-  <p> En particulier, la valeur absolue d'un réel  \(x\) est la distance  entre l'origine  \(0\) et le réel  \(x\)</p>
-  <p>\(\quad |x|=d(0,x)=OM\)</p>""",
+      'contenu': r"""<h4> Définition</h4>
+<p>Soit un réel \(x\). La valeur absolue de \(x\), notée \(|x|\), est le réel positif défini par :</p>
+<p>\(|x|=\begin{cases}x &\text{si } x\geq0\\-x &\text{si } x\leq0\end{cases}\)</p>
+<h4> Propriétés</h4>
+<p>\(\bullet \; |x|\geq0\)</p>
+<p>\(\bullet \; |-x|=|x|\)</p>
+<p>\(\bullet \; |x|\times|y|=|xy|\)</p>
+<p>\(\bullet \; |x^n|=|x|^n\)</p>
+<p>\(\bullet \; |x^2|=|x|^2=x^2\)</p>
+<p>\(\bullet \; \left|\dfrac{x}{y}\right|=\dfrac{|x|}{|y|}\;\;(y\neq0)\)</p>
+<h4> Égalité</h4>
+<p>Soit un réel positif \(r\).</p>
+<p>\(\bullet \; |x|=r \iff x=r \;\text{ou}\; x=-r\)</p>
+<p>\(\bullet \; |x|=|y| \iff x=y \;\text{ou}\; x=-y\)</p>
+<h4> Inégalité</h4>
+<p>Soit un réel positif \(r\).</p>
+<p>\(\bullet \; |x|\leq r \iff -r\leq x\leq r\)</p>
+<p>\(\bullet \; |x|\geq r \iff x\geq r \;\text{ou}\; x\leq-r\)</p>
+<h4> Distance sur une droite</h4>
+<p>On sait que tout réel \(x\) peut être représenté par un point M d'une droite graduée. On dit alors que \(x\) est l'abscisse du point M.</p>
+<p>Soient M et N deux points d'abscisses respectives \(x\) et \(y\). La distance entre ces deux points est : \(d(x,y)=|x-y|=|y-x|\).</p>
+<p>\(d(x,y)\) est aussi appelé la distance entre les réels \(x\) et \(y\).</p>
+<p><b>Interprétation</b></p>
+<p>\(d(x,y)=MN\)</p>
+<svg viewBox="0 0 650 220" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg" style="font-family: system-ui, -apple-system, sans-serif;">
+  <style>
+    .title { font-size: 18px; fill: #4b5563; text-anchor: middle; }
+    .title-bold { font-weight: bold; fill: #111827; }
+    .axis { stroke: #4b5563; stroke-width: 2.5; }
+    .tick { stroke: #4b5563; stroke-width: 1.5; }
+    .point-line { stroke: #0284c7; stroke-width: 3; }
+    .point { fill: #0284c7; stroke: #1e3a8a; stroke-width: 1.5; }
+    .dist-line { stroke: #4b5563; stroke-width: 1.5; }
+    .dist-arrow { fill: #4b5563; }
+    .text-black { font-size: 18px; font-weight: bold; fill: #111827; text-anchor: middle; }
+    .text-axis-x { font-size: 22px; font-style: italic; font-family: serif; fill: #111827; }
+    .text-formula { font-size: 20px; font-weight: bold; fill: #0284c7; text-anchor: middle; }
+  </style>
+
+  <defs>
+    <!-- Flèche pour l'axe x -->
+    <marker id="axis-arrow" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#4b5563" />
+    </marker>
+    <!-- Flèches pour la mesure de distance -->
+    <marker id="arrow-left" viewBox="0 0 10 10" refX="0" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 10 0 L 0 5 L 10 10 z" fill="#4b5563" />
+    </marker>
+    <marker id="arrow-right" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#4b5563" />
+    </marker>
+  </defs>
+
+  <!-- Titre haut -->
+  <text x="325" y="30" class="title">Interprétation graphique: <tspan class="title-bold">d(x,y) = MN</tspan></text>
+
+  <!-- Axe gradué principal -->
+  <line x1="30" y1="130" x2="620" y2="130" class="axis" marker-end="url(#axis-arrow)" />
+  <text x="605" y="152" class="text-axis-x"></text>
+
+  <!-- Graduations régulières -->
+  <line x1="60" y1="122" x2="60" y2="138" class="tick" />
+  <line x1="115" y1="122" x2="115" y2="138" class="tick" />
+  <line x1="225" y1="122" x2="225" y2="138" class="tick" />
+  <line x1="280" y1="122" x2="280" y2="138" class="tick" />
+  <line x1="335" y1="122" x2="335" y2="138" class="tick" />
+  <line x1="390" y1="122" x2="390" y2="138" class="tick" />
+  <line x1="500" y1="122" x2="500" y2="138" class="tick" />
+  <line x1="555" y1="122" x2="555" y2="138" class="tick" />
+
+  <!-- Point M / x -->
+  <line x1="170" y1="118" x2="170" y2="142" class="point-line" />
+  <circle cx="170" cy="130" r="5" class="point" />
+  <text x="170" y="110" class="text-black">M</text>
+  <text x="170" y="162" class="text-black">x</text>
+
+  <!-- Point N / y -->
+  <line x1="445" y1="118" x2="445" y2="142" class="point-line" />
+  <circle cx="445" cy="130" r="5" class="point" />
+  <text x="445" y="110" class="text-black">N</text>
+  <text x="445" y="162" class="text-black">y</text>
+
+  <!-- Formule centrale bleue -->
+  <text x="307" y="112" class="text-formula">d(x,y) = |x - y|</text>
+
+  <!-- Repères verticaux hauts pour la cote d(x,y) = MN -->
+  <line x1="170" y1="80" x2="170" y2="100" class="dist-line" />
+  <line x1="445" y1="80" x2="445" y2="100" class="dist-line" />
+
+  <!-- Double flèche de mesure -->
+  <line x1="170" y1="85" x2="445" y2="85" class="dist-line" marker-start="url(#arrow-left)" marker-end="url(#arrow-right)" />
+  
+  <!-- Masque blanc derrière le texte "d(x,y) = MN" -->
+  <rect x="245" y="68" width="125" height="22" fill="#ffffff" />
+  <text x="307" y="80" class="text-black" style="font-size: 16px; font-weight: normal;">d(x,y) = MN</text>
+</svg>
+
+<p>En particulier, la valeur absolue d'un réel \(x\) est la distance entre l'origine \(0\) et le réel \(x\) :</p>
+<p>\(|x|=d(0,x)=OM\)</p>""",
     },
     {
       'titre': """Racines carrées""",
-      'contenu': r"""<h4>1) Définition</h4>
-  <p>  Soit  un nombre réel
-  positif \(\boldsymbol{a}\). </p>
-  <p>La racine carrée de \(\boldsymbol{a}\) est  le réel   positif  noté \(\sqrt{\boldsymbol{a}}\)  dont le carré est égal à   \(\boldsymbol{a}\). </p></br>
-  <p> \( \left(\sqrt{a}\right)^2=a \) </p></br>
-<h4>2) Propriétés </h4>
-    <p>  \(a\) et   \(b\) étant  deux  réels  positifs et \(n\in\N \).  </p>
-    <p>\( \bullet \;\sqrt{a}\geq0 \)</p>
-    <p> \( \bullet \;\sqrt{a^2}=|a| \) </p>
-    <p> \( \bullet \;\sqrt{a}\times \sqrt{b}=\sqrt{a\times b} \) </p>
-    <p> \( \bullet \;\sqrt{a^n}=\left(\sqrt{a}\right)^n \)</p>
-    <p> \( \bullet \; \dfrac{\sqrt{a}}{\sqrt{b}} =\sqrt{\dfrac{a}{b}} \quad (b\neq 0)\)</p></br>
-   <h4> 3) Soit \(a\) un réel quelconque  et   \(b\) un réel positif.   </h4></br>
-      <p> \( \boxed{\boldsymbol{\sqrt{a^2 b}=|a| \sqrt{b}}}\)</p> </br>     
-     <h4> 4)Equation \(\boldsymbol{x^2=a}\) </h4>
-     <p> Soit \(a\) un réel positif.  </p>
-     <p> L'équation \(\boldsymbol{x^2=a}\) admet deux solutions : \(\boldsymbol{x=\sqrt{a}}\) et  \(\boldsymbol{x=-\sqrt{a}}\)</p>"""
-       },
-{
+      'contenu': r"""<h4> Définition</h4>
+<p>Soit un nombre réel positif \(\boldsymbol{a}\).</p>
+<p>La racine carrée de \(a\) est le réel positif noté \(\sqrt{\boldsymbol{a}}\) dont le carré est égal à \(\boldsymbol{a}\).</p>
+<p>\(\left(\sqrt{a}\right)^2=a\)</p>
+<h4> Propriétés</h4>
+<p>\(a\) et \(b\) étant deux réels positifs et \(n\in\N\)</p>
+<p>\(\bullet \; \sqrt{a}\geq0\)</p>
+<p>\(\bullet \; \sqrt{a^2}=|a|\)</p>
+<p>\(\bullet \; \sqrt{a}\times\sqrt{b}=\sqrt{a\times b}\)</p>
+<p>\(\bullet \; \sqrt{a^n}=\left(\sqrt{a}\right)^n\)</p>
+<p>\(\bullet \; \dfrac{\sqrt{a}}{\sqrt{b}}=\sqrt{\dfrac{a}{b}}\;\;(b\neq0)\)</p>
+<p> Soit \(a\) un réel quelconque et \(b\) un réel positif</p>
+<p>\(\boxed{\boldsymbol{\sqrt{a^2b}=|a|\sqrt{b}}}\)</p>
+<h3> Équation  \(\; \;x^2=a\)</h3>
+<p>Soit \(a\) un réel positif.</p>
+<p>  L'équation \( \;x^2 = a \;\) admet deux solutions:</p>
+<p> \(x=\sqrt{a}\;\;  \text{et} \;\; x=-\sqrt{a}\)</p>
+
+""",
+    },
+    {
       'titre': """Équations et inéquations avec valeur absolue""",
-      'contenu': r"""<h4>1) Équations du type \(|ax+b|=cx+d\)</h4>
-<p><b>Exemple :</b> \(\text{Résoudre dans } \mathbb{R} \text{ l'équation } |x+1|=2x-1.\)</p><br>
-<p>\(\text{Le membre de droite doit être positif :} \quad 2x-1\geq 0 \iff x\geq \dfrac{1}{2}.\)</p><br>
-<p>\(\text{On utilise :} \quad |x|=r \iff x=r \quad \text{ou} \quad x=-r\)</p><br>
-<p>\(|x+1|=2x-1 \iff \begin{cases} x+1=2x-1 \\ \text{ou} \\ x+1=-(2x-1) \end{cases}\)</p><br>
-<p>\(\bullet \; \text{Première équation :} \quad x+1=2x-1 \implies x=2\)</p>
-<p>\(\text{On a } 2\geq\dfrac{1}{2} \text{ : solution acceptée.}\)</p><br>
-<p>\(\bullet \; \text{Deuxième équation :} \quad x+1=-2x+1 \implies 3x=0 \implies x=0\)</p>
-<p>\(\text{On a } 0\lt\dfrac{1}{2} \text{ : solution rejetée.}\)</p><br>
-<p><b>Conclusion :</b></p>
-<p>\(\boxed{S=\{2\}}\)</p><br>
-<h4>2) Inéquations du type \(|ax+b| \lt c\)</h4>
-<p>\(\bullet \; \text{Si } c \lt 0 \text{ alors l'inéquation n'a pas de solution : } S=\emptyset.\)</p>
-<p>\(\bullet \; \text{Si } c = 0 \text{ alors } |ax+b|\lt 0 \text{ est impossible : } S=\emptyset.\)</p>
-<p>\(\bullet \; \text{Si } c \gt 0 \text{ alors :}\)</p>
-<p>\(|ax+b|\lt c \iff -c\lt ax+b\lt c\)</p><br>
-<p><b>Exemple :</b> \(\text{Résoudre dans } \mathbb{R} \text{ : } |3x+6|\lt 3.\)</p><br>
-<p>\(|3x+6|\lt 3 \iff -3\lt 3x+6\lt 3\)</p>
-<p>\(\iff -9\lt 3x\lt -3\)</p>
-<p>\(\iff -3\lt x\lt -1\)</p><br>
-<p><b>Conclusion :</b></p>
-<p>\(\boxed{S=\left]-3\;;\;-1\right[}\)</p><br>
-<p><b>Interprétation :</b></p>
-<p>\(\text{L'inéquation s'écrit } |x+2|\lt 1 \text{ : les solutions sont les réels dont la distance à } -2\)</p>
-<p>\(\text{est strictement inférieure à } 1.\)</p><br>
-<h4>Cas particulier</h4>
-<p>\(\text{Résoudre dans } \mathbb{R} \text{ : } |4x-5|\leq 0.\)</p><br>
-<p>\(|4x-5|\leq 0 \iff 4x-5=0 \iff x=\dfrac{5}{4}\)</p><br>
-<p>\(\text{Donc } S=\left\{\dfrac{5}{4}\right\}.\)</p><br>
-<h4>3) Inéquations du type \(|ax+b| \gt c\)</h4>
-<p>\(\bullet \; \text{Si } c \lt 0 \text{ alors l'inégalité est toujours vérifiée : } S=\mathbb{R}.\)</p>
-<p>\(\bullet \; \text{Si } c = 0 \text{ alors :} \quad |ax+b|\gt 0 \iff ax+b\neq 0.\)</p>
-<p>\(\bullet \; \text{Si } c \gt 0 \text{ alors :}\)</p>
-<p>\(|ax+b|\gt c \iff ax+b\lt -c \quad \text{ou} \quad ax+b\gt c\)</p><br>
-<p><b>Exemple :</b> \(\text{Résoudre dans } \mathbb{R} \text{ : } |2x-3|\gt 5.\)</p><br>
-<p>\(|2x-3|\gt 5 \iff \begin{cases} 2x-3\lt -5 \\ \text{ou} \\ 2x-3\gt 5 \end{cases}\)</p><br>
-<p>\(\bullet \; 2x-3\lt -5 \implies 2x\lt -2 \implies x\lt -1\)</p>
-<p>\(\bullet \; 2x-3\gt 5 \implies 2x\gt 8 \implies x\gt 4\)</p><br>
-<p><b>Conclusion :</b></p>
-<p>\(\boxed{S=\left]-\infty\;;\;-1\right[\;\cup\;\left]4\;;\;+\infty\right[}\)</p><br>
-<p><b>Interprétation :</b></p>
-<p>\(\text{L'inéquation s'écrit } \left|x-\dfrac{3}{2}\right|\gt\dfrac{5}{2} \text{ : les solutions sont les réels dont la distance à } \dfrac{3}{2}\)</p>
-<p>\(\text{est strictement supérieure à } \dfrac{5}{2}.\)</p>""",
+      'contenu': r"""<h4> Équations  \(|ax+b|=cx+d\)</h4>
+<p><b>Exemple :</b> Résoudre dans \(\mathbb{R}\) l'équation \(|x+1|=2x-1\)</p>
+<p>Le membre de droite doit être positif : \(2x-1\geq0 \iff x\geq\dfrac{1}{2}\)</p>
+<p>On utilise : \(|x|=r \iff x=r \;\text{ou}\; x=-r\)</p>
+<p>\(|x+1|=2x-1 \iff \begin{cases}x+1=2x-1\\\text{ou}\\x+1=-(2x-1)\end{cases}\)</p>
+<p>\(\bullet\) Première équation : \(x+1=2x-1 \implies x=2\)</p>
+<p>On a \(2 \geq \frac{1}{2}\) : solution acceptée.</p>
+<p>\(\bullet\) Deuxième équation : \(x+1=-2x+1 \implies 3x=0 \implies x=0\)</p>
+<p>On a \(0<\frac{1}{2}\) : solution rejetée.</p>
+<p> Conclusion : \(S=\{2\}\)</p>
+
+<h4> Inéquations du type \(|ax+b|< c\)</h4>
+
+<p>\(\bullet\) Si \(c<0\) alors l'inéquation n'a pas de solution : \(S=\emptyset\).</p>
+<p>\(\bullet\) Si \(c=0\) alors \(|ax+b|<0\) est impossible : \(S=\emptyset\).</p>
+<p>\(\bullet\) Si \(c>0\) alors : \(|ax+b| < c \iff  -c < ax+b < c \)</p>
+<p><b>Exemple :</b> Résoudre dans \(\mathbb{R}\) : \(|3x+6|<3\).</p>
+<p>\(|3x+6|<3 \iff -3<3x+6<3\)</p>
+<p>\(\iff -9<3x<-3\)</p>
+
+<p>\(\iff -3 < x <-1\)</p>
+
+<p>Conclusion : \(S=\left]-3\;;\;-1\right[\)</p>
+<p><b>Interprétation :</b> l'inéquation s'écrit \(|x+2|<1\) : les solutions sont les réels dont la distance à \(-2\) est strictement inférieure à \(1\).</p>
+<p><b>Un cas particulier</b></p>
+<p>Résoudre dans \(\mathbb{R}\) : \(|4x-5|\leq0\).</p>
+<p>\(|4x-5|\leq0 \iff 4x-5=0 \iff x=\dfrac{5}{4}\)</p>
+<p>\(S=\left\{\frac{5}{4}\right\}\)</p>
+<h4> Inéquations du type \(|ax+b|>c\)</h4>
+<p>\(\bullet\) Si \(c<0\) alors l'inégalité est toujours vérifiée : \(S=\mathbb{R}\).</p>
+<p>\(\bullet\) Si \(c=0\) alors : \(|ax+b|>0 \iff ax+b\neq0\).</p>
+<p>\(\bullet\) Si \(c>0\) alors : \(|ax+b|>c \iff ax+b<-c \;\text{ou}\; ax+b>c\)</p>
+<p><b>Exemple :</b> Résoudre dans \(\mathbb{R}\) : \(|2x-3|>5\).</p>
+<p>\(|2x-3|>5 \iff \begin{cases}2x-3<-5\\\text{ou}\\2x-3>5\end{cases}\)</p>
+<p>\(\bullet\; 2x-3<-5 \implies 2x<-2 \implies x<-1\)</p>
+<p>\(\bullet\; 2x-3>5 \implies 2x>8 \implies x>4\)</p>
+<p><b>Conclusion :</b> \(\boxed{S=\left]-\infty\;;\;-1\right[\;\cup\;\left]4\;;\;+\infty\right[}\)</p>
+<p><b>Interprétation :</b> l'inéquation s'écrit \(\left|x-\frac{3}{2}\right|>\frac{5}{2}\) : les solutions sont les réels dont la distance à \(\frac{3}{2}\) est strictement supérieure à \(\frac{5}{2}\).</p>""",
     },
   ];
 }
@@ -145,10 +224,32 @@ List<Map<String, String>> getExos_calcul() {
     {
       'titre': """Exercice 1""",
       'contenu': r"""<p> Développer et réduire les expressions suivantes. </p> 
-<p> \(A=(3x+2y)^3+(3x-2y)^3\) </p><br>
-<p> \(B=(x-3)^3-(3x+2)(3x-2)\)</p><br>
-<p>\( C=(2x+1)^2(2x-1)^2(4x^2+1)^2\)</p><br>
+<p> \(A=(3x+2y)^3+(3x-2y)^3\) </p>
+<p> \(B=(x-3)^3-(3x+2)(3x-2)\)</p>
+<p>\( C=(2x+1)^2(2x-1)^2(4x^2+1)^2\)</p>
 <p>\( D=\left(a-\dfrac{b}{2}\right)\left(\dfrac{a}{2}- b\right)^3\)</p>""",
+      'corrige': r"""<h4>Corrigé Exercice 1</h4>
+<p>\(A=(3x+2y)^3+(3x-2y)^3\)</p>
+<p>On pose \(u=3x\) et \(v=2y\), alors \(A=u^3+v^3+(u-v)^3\cdots\)</p>
+<p>En utilisant \(a^3+b^3=(a+b)(a^2-ab+b^2)\) :</p>
+<p>\(A=(3x+2y)^3+(3x-2y)^3=[(3x+2y)+(3x-2y)][(3x+2y)^2-(3x+2y)(3x-2y)+(3x-2y)^2]\)</p>
+<p>\(=6x[(9x^2+12xy+4y^2)-(9x^2-4y^2)+(9x^2-12xy+4y^2)]\)</p>
+<p>\(=6x[9x^2+12xy+4y^2-9x^2+4y^2+9x^2-12xy+4y^2]\)</p>
+<p>\(\boxed{A=6x(9x^2+12y^2)=54x^3+72xy^2}\)</p><br>
+<p>\(B=(x-3)^3-(3x+2)(3x-2)\)</p>
+<p>\(=(x^3-9x^2+27x-27)-(9x^2-4)\)</p>
+<p>\(=x^3-9x^2+27x-27-9x^2+4\)</p>
+<p>\(\boxed{B=x^3-18x^2+27x-23}\)</p><br>
+<p>\(C=(2x+1)^2(2x-1)^2(4x^2+1)^2\)</p>
+<p>\(=[(2x+1)(2x-1)]^2(4x^2+1)^2\)</p>
+<p>\(=(4x^2-1)^2(4x^2+1)^2\)</p>
+<p>\(=[(4x^2-1)(4x^2+1)]^2\)</p>
+<p>\(=(16x^4-1)^2\)</p>
+<p>\(\boxed{C=256x^8-32x^4+1}\)</p><br>
+<p>\(D=\left(a-\dfrac{b}{2}\right)\left(\dfrac{a}{2}-b\right)^3\)</p>
+<p>On développe \(\left(\dfrac{a}{2}-b\right)^3=\dfrac{a^3}{8}-3\cdot\dfrac{a^2}{4}\cdot b+3\cdot\dfrac{a}{2}\cdot b^2-b^3=\dfrac{a^3}{8}-\dfrac{3a^2b}{4}+\dfrac{3ab^2}{2}-b^3\)</p>
+<p>Puis on multiplie par \(\left(a-\dfrac{b}{2}\right)\) :</p>
+<p>\(\boxed{D=\dfrac{a^4}{8}-\dfrac{7a^3b}{8}+\dfrac{21a^2b^2}{8}-\dfrac{7ab^3}{2}+\dfrac{b^4}{2}}\)</p>""",
     },
     {
       'titre': """Exercice 2""",
@@ -159,24 +260,89 @@ List<Map<String, String>> getExos_calcul() {
 <p>   \(D=(a^2+b^2-9)^2-4a^2b^2\) </p> 
 <p>   \(E=3a^2+3b^2-12c^2-6ab\) </p> 
 <p>   \(F=(ax+by)^2+(ay-bx)^2\) </p>""",
+      'corrige': r"""<h4>Corrigé Exercice 2</h4>
+<p>\(A=(9x^2-12x+4)+(x-3)^2-(2x+1)^2\)</p>
+<p>\(=(3x-2)^2+(x-3)^2-(2x+1)^2\)</p>
+<p>On remarque que \((3x-2)^2=(2x+1+x-3)^2\), donc :</p>
+<p>\(A=[(2x+1)+(x-3)]^2+(x-3)^2-(2x+1)^2\)</p>
+<p>En posant \(u=2x+1\) et \(v=x-3\) :</p>
+<p>\(A=(u+v)^2+v^2-u^2=u^2+2uv+v^2+v^2-u^2=2v^2+2uv=2v(v+u)\)</p>
+<p>\(=2(x-3)(x-3+2x+1)=2(x-3)(3x-2)\)</p>
+<p>\(\boxed{A=2(x-3)(3x-2)}\)</p><br>
+<p>\(B=y^2-x^2+2x-1=y^2-(x^2-2x+1)=y^2-(x-1)^2\)</p>
+<p>\(=(y-(x-1))(y+(x-1))\)</p>
+<p>\(\boxed{B=(y-x+1)(y+x-1)}\)</p><br>
+<p>\(C=(x+y)^3-x^3-y^3\)</p>
+<p>\(=x^3+3x^2y+3xy^2+y^3-x^3-y^3=3x^2y+3xy^2=3xy(x+y)\)</p>
+<p>\(\boxed{C=3xy(x+y)}\)</p><br>
+<p>\(D=(a^2+b^2-9)^2-4a^2b^2=(a^2+b^2-9)^2-(2ab)^2\)</p>
+<p>\(=(a^2+b^2-9-2ab)(a^2+b^2-9+2ab)\)</p>
+<p>\(=((a-b)^2-9)((a+b)^2-9)\)</p>
+<p>\(=(a-b-3)(a-b+3)(a+b-3)(a+b+3)\)</p>
+<p>\(\boxed{D=(a-b-3)(a-b+3)(a+b-3)(a+b+3)}\)</p><br>
+<p>\(E=3a^2+3b^2-12c^2-6ab=3(a^2-2ab+b^2-4c^2)=3((a-b)^2-(2c)^2)\)</p>
+<p>\(\boxed{E=3(a-b-2c)(a-b+2c)}\)</p><br>
+<p>\(F=(ax+by)^2+(ay-bx)^2\)</p>
+<p>\(=a^2x^2+2abxy+b^2y^2+a^2y^2-2abxy+b^2x^2\)</p>
+<p>\(=a^2x^2+b^2y^2+a^2y^2+b^2x^2=a^2(x^2+y^2)+b^2(x^2+y^2)\)</p>
+<p>\(\boxed{F=(a^2+b^2)(x^2+y^2)}\)</p>""",
     },
     {
       'titre': """Exercice 3""",
-      'contenu': r"""<p><b>1) </b> On donne \(x=0,0007\); \(\quad\)\(y=2.10^2 \); \(\quad\)\(z=6.10^3 \)  </p> <br>
+      'contenu':
+          r"""<p><b>1) </b> On donne \(x=0,0007\); \(\quad\)\(y=2.10^2 \); \(\quad\)\(z=6.10^3 \)  </p> <br>
 <p>Sachant que: </p>  
 <p>\( A= (x^2 y)^3 z^{-2}\)</p><br> 
 <p>\(B=\dfrac{(x^2 y^{-2}z^{-1})^{-6} }{(x^{-2} y^{-3})^{-2}}\)</p>
-<p>Ecrire \(A\) et \(B\) sous la forme d’un produit de puissances de nombres premiers.</p><br>
- <p> <b>2) </b>Simplifier les expressions ci-dessous.</p> <br>
-  <p>   \(A=\sqrt{\dfrac{8^{10}+4^{10}}{8^{4}+4^{11}}}\) </p> <br>
-  <p> \(B=\dfrac{(8^{n+1}+8^{n})^2}{(4^{n}-4^{n+1})^3}\) </p>""",
+<p>Ecrire \(A\) et \(B\) sous la forme d'un produit de puissances de nombres premiers.</p><br>
+<p> <b>2) </b>Simplifier les expressions ci-dessous.</p> <br>
+<p>   \(A=\sqrt{\dfrac{8^{10}+4^{10}}{8^{4}+4^{11}}}\) </p> <br>
+<p> \(B=\dfrac{(8^{n+1}+8^{n})^2}{(4^{n}-4^{n+1})^3}\) </p>""",
+      'corrige': r"""<h4>Corrigé Exercice 3</h4>
+<p><b>1)</b> \(x=7\times10^{-4}=7\times2^{-4}\times5^{-4}\), \(y=2\times10^2=2^3\times5^2\), \(z=6\times10^3=2^4\times3\times5^3\)</p><br>
+<p>\(A=(x^2y)^3z^{-2}\)</p>
+<p>\(x^2y=(7\times2^{-4}\times5^{-4})^2\times(2^3\times5^2)=7^2\times2^{-8}\times5^{-8}\times2^3\times5^2=7^2\times2^{-5}\times5^{-6}\)</p>
+<p>\((x^2y)^3=7^6\times2^{-15}\times5^{-18}\)</p>
+<p>\(z^{-2}=(2^4\times3\times5^3)^{-2}=2^{-8}\times3^{-2}\times5^{-6}\)</p>
+<p>\(\boxed{A=7^6\times2^{-23}\times3^{-2}\times5^{-24}}\)</p><br>
+<p>\(B=\dfrac{(x^2y^{-2}z^{-1})^{-6}}{(x^{-2}y^{-3})^{-2}}=\dfrac{x^{-12}y^{12}z^6}{x^4y^6}=x^{-16}y^6z^6\)</p>
+<p>En substituant :</p>
+<p>\(\boxed{B=7^{-16}\times2^{88}\times3^6\times5^{82}}\)</p><br>
+<p><b>2a)</b> \(A=\sqrt{\dfrac{8^{10}+4^{10}}{8^4+4^{11}}}\)</p>
+<p>On factorise : \(8^{10}=2^{30}\), \(4^{10}=2^{20}\), \(8^4=2^{12}\), \(4^{11}=2^{22}\)</p>
+<p>Numérateur : \(2^{30}+2^{20}=2^{20}(2^{10}+1)\)</p>
+<p>Dénominateur : \(2^{12}+2^{22}=2^{12}(1+2^{10})\)</p>
+<p>\(A=\sqrt{\dfrac{2^{20}(2^{10}+1)}{2^{12}(2^{10}+1)}}=\sqrt{2^8}=2^4\)</p>
+<p>\(\boxed{A=16}\)</p><br>
+<p><b>2b)</b> \(B=\dfrac{(8^{n+1}+8^n)^2}{(4^n-4^{n+1})^3}\)</p>
+<p>Numérateur : \(8^{n+1}+8^n=8^n(8+1)=9\times8^n\), donc \((9\times8^n)^2=81\times8^{2n}\)</p>
+<p>Dénominateur : \(4^n-4^{n+1}=4^n(1-4)=-3\times4^n\), donc \((-3\times4^n)^3=-27\times4^{3n}\)</p>
+<p>\(B=\dfrac{81\times8^{2n}}{-27\times4^{3n}}=\dfrac{-3\times2^{6n}}{2^{6n}}\)</p>
+<p>\(\boxed{B=-3}\)</p>""",
     },
     {
       'titre': """Exercice 4""",
-      'contenu': r"""<p> Ecrire les nombres suivants sans radicaux au dénominateur: </p> 
+      'contenu':
+          r"""<p> Ecrire les nombres suivants sans radicaux au dénominateur: </p> 
 <p>\(a=\dfrac{\sqrt{6}-2}{\sqrt{3}-\sqrt{2}}\)</p> <br>
 <p>\(b=\dfrac{1}{4-\sqrt{3}+\sqrt{2}}\)</p> <br>
 <p>\(c=\dfrac{\sqrt{3}-1}{1-\dfrac{1}{\sqrt{3}+1}}\)</p>""",
+      'corrige': r"""<h4>Corrigé Exercice 4</h4>
+<p>\(a=\dfrac{\sqrt{6}-2}{\sqrt{3}-\sqrt{2}}\)</p>
+<p>On multiplie par le conjugué \(\sqrt{3}+\sqrt{2}\) :</p>
+<p>\(a=\dfrac{(\sqrt{6}-2)(\sqrt{3}+\sqrt{2})}{(\sqrt{3})^2-(\sqrt{2})^2}=\dfrac{\sqrt{18}+\sqrt{12}-2\sqrt{3}-2\sqrt{2}}{1}\)</p>
+<p>\(=3\sqrt{2}+2\sqrt{3}-2\sqrt{3}-2\sqrt{2}\)</p>
+<p>\(\boxed{a=\sqrt{2}}\)</p><br>
+<p>\(b=\dfrac{1}{4-\sqrt{3}+\sqrt{2}}=\dfrac{1}{(4+\sqrt{2})-\sqrt{3}}\)</p>
+<p>On multiplie par \((4+\sqrt{2})+\sqrt{3}\) :</p>
+<p>\(b=\dfrac{(4+\sqrt{2})+\sqrt{3}}{(4+\sqrt{2})^2-3}=\dfrac{4+\sqrt{2}+\sqrt{3}}{16+8\sqrt{2}+2-3}=\dfrac{4+\sqrt{2}+\sqrt{3}}{15+8\sqrt{2}}\)</p>
+<p>On multiplie par \(15-8\sqrt{2}\) :</p>
+<p>\(b=\dfrac{(4+\sqrt{2}+\sqrt{3})(15-8\sqrt{2})}{225-128}=\dfrac{60-32\sqrt{2}+15\sqrt{2}-16+15\sqrt{3}-8\sqrt{6}}{97}\)</p>
+<p>\(\boxed{b=\dfrac{44-17\sqrt{2}+15\sqrt{3}-8\sqrt{6}}{97}}\)</p><br>
+<p>\(c=\dfrac{\sqrt{3}-1}{1-\dfrac{1}{\sqrt{3}+1}}\)</p>
+<p>On simplifie le dénominateur : \(1-\dfrac{1}{\sqrt{3}+1}=\dfrac{\sqrt{3}+1-1}{\sqrt{3}+1}=\dfrac{\sqrt{3}}{\sqrt{3}+1}\)</p>
+<p>\(c=(\sqrt{3}-1)\times\dfrac{\sqrt{3}+1}{\sqrt{3}}=\dfrac{(\sqrt{3}-1)(\sqrt{3}+1)}{\sqrt{3}}=\dfrac{3-1}{\sqrt{3}}=\dfrac{2}{\sqrt{3}}\)</p>
+<p>\(\boxed{c=\dfrac{2\sqrt{3}}{3}}\)</p>""",
     },
     {
       'titre': """Exercice 5""",
@@ -185,11 +351,41 @@ List<Map<String, String>> getExos_calcul() {
       <p> \( b) \; \dfrac{1-\sqrt{3}}{\sqrt{2}}\;  \text{et } \;\sqrt{2-\sqrt{3}}\) </p><br>
           <p> \( c) \; 4-10\sqrt{7}\;  \text{et} \; 4-8\sqrt{11}\)</p><br>
            <p> \( d) \; \dfrac{-7}{\sqrt{5}-\sqrt{2}}\;  \text{et} \; \dfrac{-7}{2-\sqrt{3}}\)  </p>""",
+      'corrige': r"""<h4>Corrigé Exercice 5</h4>
+<p><b>a)</b> \(\sqrt{6-2\sqrt{5}}=\sqrt{5-2\sqrt{5}+1}=\sqrt{(\sqrt{5}-1)^2}=|\sqrt{5}-1|=\sqrt{5}-1\) car \(\sqrt{5}>1\)</p>
+<p>\(\boxed{\sqrt{5}-1=\sqrt{6-2\sqrt{5}}}\)</p><br>
+<p><b>b)</b> Calculons \(\left(\dfrac{1-\sqrt{3}}{\sqrt{2}}\right)^2=\dfrac{(1-\sqrt{3})^2}{2}=\dfrac{4-2\sqrt{3}}{2}=2-\sqrt{3}\)</p>
+<p>Donc \(\left(\dfrac{1-\sqrt{3}}{\sqrt{2}}\right)^2=(\sqrt{2-\sqrt{3}})^2=2-\sqrt{3}\)</p>
+<p>Mais \(\dfrac{1-\sqrt{3}}{\sqrt{2}}<0\) car \(\sqrt{3}>1\), et \(\sqrt{2-\sqrt{3}}>0\)</p>
+<p>\(\boxed{\dfrac{1-\sqrt{3}}{\sqrt{2}}<\sqrt{2-\sqrt{3}}}\)</p>
+<p><b>c)</b> Comparons \(10\sqrt{7}\) et \(8\sqrt{11}\) :</p>
+<p>\((10\sqrt{7})^2=700\) et \((8\sqrt{11})^2=704\)</p>
+<p>Donc \(10\sqrt{7}<8\sqrt{11}\), soit \(-10\sqrt{7}>-8\sqrt{11}\)</p>
+<p>\(\boxed{4-10\sqrt{7}>4-8\sqrt{11}}\)</p><br>
+<p><b>d)</b> Comparons les dénominateurs \(\sqrt{5}-\sqrt{2}\) et \(2-\sqrt{3}\) :</p>
+<p>\((\sqrt{5}-\sqrt{2})^2=7-2\sqrt{10}\approx7-6{,}32=0{,}68\)</p>
+<p>\((2-\sqrt{3})^2=7-4\sqrt{3}\approx7-6{,}93=0{,}07\)</p>
+<p>Donc \(\sqrt{5}-\sqrt{2}>2-\sqrt{3}>0\)</p>
+<p>Donc \(\dfrac{1}{\sqrt{5}-\sqrt{2}}<\dfrac{1}{2-\sqrt{3}}\), et en multipliant par \(-7<0\) :</p>
+<p>\(\boxed{\dfrac{-7}{\sqrt{5}-\sqrt{2}}>\dfrac{-7}{2-\sqrt{3}}}\)</p>""",
     },
     {
       'titre': """Exercice 6""",
-      'contenu': r"""<p>1)  Développer les expressions ci-dessous:<br>\(a=5(1-\sqrt{3})^2\) \(\quad\)\(b=2(1+\sqrt{2})^2\)  \(\quad\) \(c=(3\sqrt{2}-3\sqrt{3})^2\). </p> 
+      'contenu':
+          r"""<p>1)  Développer les expressions ci-dessous:<br>\(a=5(1-\sqrt{3})^2\) \(\quad\)\(b=2(1+\sqrt{2})^2\)  \(\quad\) \(c=(3\sqrt{2}-3\sqrt{3})^2\). </p> 
      <p>2) En déduire une expression simplifiée de chacun des nombres ci-dessous:<br>\(A=\sqrt{20-10\sqrt{3}}\)  \(\quad\) \(B=\sqrt{6+4\sqrt{2}}\)\(\quad\) \(C=\sqrt{45-18\sqrt{6}}\)  </p>""",
+      'corrige': r"""<h4>Corrigé Exercice 6</h4>
+<p><b>1)</b></p>
+<p>\(a=5(1-\sqrt{3})^2=5(1-2\sqrt{3}+3)=5(4-2\sqrt{3})=20-10\sqrt{3}\)</p>
+<p>\(b=2(1+\sqrt{2})^2=2(1+2\sqrt{2}+2)=2(3+2\sqrt{2})=6+4\sqrt{2}\)</p>
+<p>\(c=(3\sqrt{2}-3\sqrt{3})^2=9\cdot2-2\cdot9\sqrt{6}+9\cdot3=18-18\sqrt{6}+27=45-18\sqrt{6}\)</p><br>
+<p><b>2)</b></p>
+<p>\(A=\sqrt{20-10\sqrt{3}}=\sqrt{5(1-\sqrt{3})^2}=\sqrt{5}|1-\sqrt{3}|=\sqrt{5}(\sqrt{3}-1)\)</p>
+<p>\(\boxed{A=\sqrt{15}-\sqrt{5}}\)</p><br>
+<p>\(B=\sqrt{6+4\sqrt{2}}=\sqrt{2(1+\sqrt{2})^2}=\sqrt{2}(1+\sqrt{2})=\sqrt{2}+2\)</p>
+<p>\(\boxed{B=2+\sqrt{2}}\)</p><br>
+<p>\(C=\sqrt{45-18\sqrt{6}}=\sqrt{(3\sqrt{2}-3\sqrt{3})^2}=|3\sqrt{2}-3\sqrt{3}|=3(\sqrt{3}-\sqrt{2})\)</p>
+<p>\(\boxed{C=3\sqrt{3}-3\sqrt{2}}\)</p>""",
     },
     {
       'titre': """Exercice 7""",
@@ -204,6 +400,35 @@ List<Map<String, String>> getExos_calcul() {
 <p>  \( c) \; |x-3|>\sqrt{2}\) </p>
   <p>  \(d)  \; |2x-1|<\frac{3}{4}\)</p>
 <p>  \( e)  \; |-3x+1|\geq\frac{1}{2}\)</p>""",
+      'corrige': r"""<h4>Corrigé Exercice 7</h4>
+<p><b>1a)</b> \(|-5x+1|=4x-1\)</p>
+<p>Condition : \(4x-1\geq0\iff x\geq\dfrac{1}{4}\)</p>
+<p>Cas 1 : \(-5x+1=4x-1\iff1=9x-1\iff x=\dfrac{2}{9}\) — rejeté car \(\dfrac{2}{9}<\dfrac{1}{4}\)</p>
+<p>Cas 2 : \(-(-5x+1)=4x-1\iff5x-1=4x-1\iff x=0\) — rejeté car \(0<\dfrac{1}{4}\)</p>
+<p>\(\boxed{S=\emptyset}\)</p><br>
+<p><b>1b)</b> \(|x+2|=4-3x\), condition : \(x\leq\dfrac{4}{3}\)</p>
+<p>Cas 1 : \(x+2=4-3x\iff4x=2\iff x=\dfrac{1}{2}\) </p>
+<p>Cas 2 : \(-(x+2)=4-3x\iff2x=6\iff x=3\) — rejeté</p>
+<p>\(\boxed{S=\left\{\dfrac{1}{2}\right\}}\)</p><br>
+<p><b>1c)</b> \(\sqrt{(2x+6)^2}=|2x+6|=18\)</p>
+<p>\(2x+6=18\iff x=6\) ou \(2x+6=-18\iff x=-12\)</p>
+<p>\(\boxed{S=\{-12\;;\;6\}}\)</p><br>
+<p><b>1d)</b> \(2|x+2|=|1-x|\)</p>
+<p>Cas 1 : \(x\in[-2\;;\;1]\) : \(2(x+2)=1-x\iff3x=-3\iff x=-1\) </p>
+<p>Cas 2 : \(x<-2\) : \(-2(x+2)=1-x\iff-2x-4=1-x\iff x=-5\) </p>
+<p>Cas 3 : \(x>1\) : \(2(x+2)=x-1\iff x=-5\) — rejeté</p>
+<p>\(\boxed{S=\{-5\;;\;-1\}}\)</p><br>
+<p><b>2a)</b> \(|x-6|\lt 2\iff-2\lt x-6\lt 2\iff4\lt x<8\)</p>
+<p>\(\boxed{S=\left]4\;;\;8\right[}\) — réels dont la distance à 6 est inférieure à 2</p><br>
+<p><b>2b)</b> \(|x+5|\lt 1\iff-1\lt x+5\lt 1\iff-6\lt x\lt -4\)</p>
+<p>\(\boxed{S=\left]-6\;;\;-4\right[}\) — réels dont la distance à \(-5\) est inférieure à 1</p><br>
+<p><b>2c)</b> \(|x-3|>\sqrt{2}\iff x-3\lt-\sqrt{2}\) ou \(x-3>\sqrt{2}\)</p>
+<p>\(\boxed{S=\left]-\infty\;;\;3-\sqrt{2}\right[\cup\left]3+\sqrt{2}\;;\;+\infty\right[}\)</p><br>
+<p><b>2d)</b> \(|2x-1| \lt \frac{3}{4} \iff -\frac{3}{4} \lt 2x-1 \lt \frac{3}{4} \iff \frac{1}{4} \lt 2x \lt \frac{7}{4} \iff \frac{1}{8} \lt x \lt \frac{7}{8}\)</p>
+<p>\(S = \left] \frac{1}{8} \,;\, \frac{7}{8} \right[\)</p>
+<p><b>2e)</b> \(|-3x+1|\geq\dfrac{1}{2}\iff-3x+1\leq-\dfrac{1}{2}\) ou \(-3x+1\geq\dfrac{1}{2}\)</p>
+<p>\(\iff-3x\leq-\dfrac{3}{2}\) ou \(-3x\geq-\dfrac{1}{2}\iff x\geq\dfrac{1}{2}\) ou \(x\leq\dfrac{1}{6}\)</p>
+<p>\(\boxed{S=\left]-\infty\;;\;\dfrac{1}{6}\right]\cup\left[\dfrac{1}{2}\;;\;+\infty\right[}\)</p>""",
     },
     {
       'titre': """Exercice 8""",
@@ -214,13 +439,46 @@ List<Map<String, String>> getExos_calcul() {
 <p>Vérifier  que \(X>0\)  et \(Y<0\).</p>
 <p>3) Calculer  \(X^2\) et  \(Y^2\). En déduire   \(X\) et \(Y\).</p>
 <p>4) Donner alors une expression plus simple de \(A\)  et   \(B\).</p>""",
+      'corrige': r"""<h4>Corrigé Exercice 8</h4>
+<p><b>1)</b> \(A\times B=\sqrt{(7-2\sqrt{6})(7+2\sqrt{6})}=\sqrt{49-24}=\sqrt{25}=5\)</p>
+<p>\(\boxed{AB=5}\)</p><br>
+<p><b>2)</b> \(A=\sqrt{7-2\sqrt{6}}>0\) et \(B=\sqrt{7+2\sqrt{6}}>0\)</p>
+<p>\(B^2-A^2=(7+2\sqrt{6})-(7-2\sqrt{6})=4\sqrt{6}>0\), donc \(B>A\)</p>
+<p>Donc \(X=A+B>0\) ✓ et \(Y=A-B<0\) ✓</p><br>
+<p><b>3)</b> \(X^2=(A+B)^2=A^2+2AB+B^2=(7-2\sqrt{6})+10+(7+2\sqrt{6})=24\)</p>
+<p>Donc \(X=\sqrt{24}=2\sqrt{6}\) (car \(X>0\))</p>
+<p>\(Y^2=(A-B)^2=A^2-2AB+B^2=14-10=4\)</p>
+<p>Donc \(Y=-2\) (car \(Y<0\))</p><br>
+<p><b>4)</b> \(X=A+B=2\sqrt{6}\) et \(Y=A-B=-2\)</p>
+<p>\(A=\dfrac{X+Y}{2}=\dfrac{2\sqrt{6}-2}{2}=\sqrt{6}-1\)</p>
+<p>\(B=\dfrac{X-Y}{2}=\dfrac{2\sqrt{6}+2}{2}=\sqrt{6}+1\)</p>
+<p>\(\boxed{A=\sqrt{6}-1 \quad \text{et} \quad B=\sqrt{6}+1}\)</p>""",
     },
     {
       'titre': """Exercice 9 (en vrac)""",
-      'contenu': r"""<p> 1) \(a\) et  \(b\) sont deux rééls de même signe non nuls.<br>
+      'contenu':
+          r"""<p> 1) \(a\) et  \(b\) sont deux rééls de même signe non nuls.<br>
   Calculer la valeur de \(\sqrt{1+x^2}\) pour \(\; \dfrac{1}{2}\left(\sqrt{\dfrac{b}{a}}-\sqrt{\dfrac{a}{b}}\right)\)  </p> <br>
   <p>  2)Soit   \(a\) ,  \(b\)  et  \(c\) trois réels non nuls tels que  \(ab+bc+ca=0\). <br>Calculer la somme \(S=\dfrac{b+c}{a}+\dfrac{c+a}{b}+\dfrac{a+b}{c}\) </p> <br>
    <p>3) Calculer, lorsqu'il existe, le carré de <br><br> \(A=\sqrt{a+\sqrt{a^2-b^2}}+\sqrt{a-\sqrt{a^2-b^2}}\).</p>""",
+      'corrige': r"""<h4>Corrigé Exercice 9</h4>
+<p><b>1)</b> Posons \(x=\dfrac{1}{2}\left(\sqrt{\dfrac{b}{a}}-\sqrt{\dfrac{a}{b}}\right)\)</p>
+<p>\(x^2=\dfrac{1}{4}\left(\dfrac{b}{a}-2+\dfrac{a}{b}\right)=\dfrac{1}{4}\cdot\dfrac{b^2+a^2-2ab}{ab}=\dfrac{(a-b)^2}{4ab}\)</p>
+<p>\(1+x^2=1+\dfrac{(a-b)^2}{4ab}=\dfrac{4ab+(a-b)^2}{4ab}=\dfrac{(a+b)^2}{4ab}\)</p>
+<p>\(\sqrt{1+x^2}=\dfrac{|a+b|}{2\sqrt{ab}}\)</p>
+<p>Comme \(a\) et \(b\) sont de même signe, \(ab>0\) et \(\sqrt{ab}\) existe, et \(|a+b|=a+b\) (si positifs)</p>
+<p>\(\boxed{\sqrt{1+x^2}=\dfrac{a+b}{2\sqrt{ab}}}\)</p><br>
+<p><b>2)</b> \(S=\dfrac{b+c}{a}+\dfrac{c+a}{b}+\dfrac{a+b}{c}\)</p>
+<p>Or \(ab+bc+ca=0\iff b(a+c)+ca=0\iff b+c=-\dfrac{bc}{a}+\dfrac{c(a-a)}{?}\cdots\)</p>
+<p>Plus simplement : \(ab+bc+ca=0\implies\dfrac{1}{a}+\dfrac{1}{b}+\dfrac{1}{c}=0\) (en divisant par \(abc\))</p>
+<p>\(S=\dfrac{b+c}{a}+\dfrac{c+a}{b}+\dfrac{a+b}{c}=\left(\dfrac{a+b+c}{a}-1\right)+\left(\dfrac{a+b+c}{b}-1\right)+\left(\dfrac{a+b+c}{c}-1\right)\)</p>
+<p>Attendu: \(S=(a+b+c)\left(\dfrac{1}{a}+\dfrac{1}{b}+\dfrac{1}{c}\right)-3=(a+b+c)\times0-3\)</p>
+<p>\(\boxed{S=-3}\)</p><br>
+<p><b>3)</b> \(A=\sqrt{a+\sqrt{a^2-b^2}}+\sqrt{a-\sqrt{a^2-b^2}}\)</p>
+<p>Conditions : \(a^2\geq b^2\) et \(a\geq\sqrt{a^2-b^2}\geq0\), donc \(a\geq0\)</p>
+<p>\(A^2=\left(a+\sqrt{a^2-b^2}\right)+2\sqrt{a^2-(a^2-b^2)}+\left(a-\sqrt{a^2-b^2}\right)\)</p>
+<p>\(=2a+2\sqrt{b^2}=2a+2|b|\)</p>
+<p>\(\boxed{A^2=2(a+|b|)}\)</p>""",
     },
     {
       'titre': """Exercice 10""",
@@ -228,6 +486,20 @@ List<Map<String, String>> getExos_calcul() {
     <p> 2) Montrer que:   \((a+b)^3+(a-b)^3=2a(a^2+ 3b^2)\) </p> 
   <p> 3)   En déduire une simplification de : <br>
  \(E=\left(x+\sqrt{1+x^2}\right)^3+\left(x-\sqrt{1+x^2}\right)^3\) de deux manières différentes.</p>""",
+      'corrige': r"""<h4>Corrigé Exercice 10</h4>
+<p><b>1)</b> \(a^3+b^3=(a+b)(a^2-ab+b^2)\)</p>
+<p><b>2)</b> \((a+b)^3=a^3+3a^2b+3ab^2+b^3\)</p>
+<p>\((a-b)^3=a^3-3a^2b+3ab^2-b^3\)</p>
+<p>\((a+b)^3+(a-b)^3=2a^3+6ab^2=2a(a^2+3b^2)\) </p>
+<p><b>3)</b> On pose \(a=x\) et \(b=\sqrt{1+x^2}\)</p>
+<p><b>Méthode 1</b> (en appliquant la formule) :</p>
+<p>\(E=2x(x^2+3(1+x^2))=2x(x^2+3+3x^2)=2x(4x^2+3)\)</p>
+<p>\(\boxed{E=2x(4x^2+3)}\)</p><br>
+<p><b>Méthode 2</b> (en utilisant \(a^3+b^3\)) :</p>
+<p>Posons \(u=x+\sqrt{1+x^2}\) et \(v=x-\sqrt{1+x^2}\)</p>
+<p>\(u+v=2x\) et \(uv=x^2-(1+x^2)=-1\)</p>
+<p>\(u^3+v^3=(u+v)^3-3uv(u+v)=(2x)^3-3\times(-1)\times2x=8x^3+6x\)</p>
+<p>\(\boxed{E=8x^3+6x=2x(4x^2+3)}\) ✓</p>""",
     },
   ];
 }
