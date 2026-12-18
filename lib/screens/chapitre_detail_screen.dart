@@ -77,6 +77,11 @@ const Map<String, Map<String, dynamic>> _chapitresMeta = {
     'color1': Color(0xFF283593),
     'color2': Color(0xFF7986CB)
   },
+  'transformation': {
+    'emoji': '🔄',
+    'color1': Color(0xFF6D4C41),
+    'color2': Color(0xFFBCAAA4)
+  },
   'statistique': {
     'emoji': '📋',
     'color1': Color(0xFF2E7D32),

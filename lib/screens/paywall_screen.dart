@@ -179,7 +179,7 @@ class _PaywallScreenState extends State<PaywallScreen> {
 
   Widget _advantagesCard() {
     final items = [
-      (Icons.menu_book_outlined, '11 chapitres · Cours complets'),
+      (Icons.menu_book_outlined, '12 chapitres · Cours complets'),
       (Icons.edit_outlined, 'Exercices avec corrigés détaillés'),
       (Icons.quiz_outlined, 'Quiz interactifs chronométrés'),
       (Icons.calendar_today, '1 an d\'accès complet'),

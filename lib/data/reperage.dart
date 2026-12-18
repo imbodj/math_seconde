@@ -205,26 +205,24 @@ List<Map<String, String>> getExos_reperage() {
       'titre': """Exercice 2""",
       'contenu':
           r"""<p>Dans un repère orthonormé, on donne \(A(2;1)\), \(B(6;3)\), \(C(4;5)\).</p>
-<p>\(1)\) Montrer que \(ABC\) est rectangle isocèle.</p>
+<p>\(1)\) Calculer \(AB^2\), \(AC^2\) et \(BC^2\). Montrer que \(ABC\) est isocèle en \(A\). Est-il rectangle ? Justifier.</p>
 <p>\(2)\) Déterminer le centre et le rayon du cercle circonscrit à \(ABC\).</p>
 <p>\(3)\) Écrire l'équation de ce cercle.</p>""",
       'corrige': r"""<h4>Corrigé Exercice 2</h4>
 <p><b>1)</b> \(AB^2=(6-2)^2+(3-1)^2=16+4=20\)</p>
 <p>\(BC^2=(4-6)^2+(5-3)^2=4+4=8\)</p>
 <p>\(AC^2=(4-2)^2+(5-1)^2=4+16=20\)</p>
-<p>\(AB=AC=\sqrt{20}=2\sqrt{5}\) → isocèle en \(A\) ✓</p>
-<p>\(BC^2+AC^2=8+20=28\neq AB^2=20\)... Vérifions \(AB^2=BC^2+AC^2\) : \(20=8+20=28\) ✗</p>
-<p>Vérifions \(\overrightarrow{BA}.\overrightarrow{BC}\) : \(\overrightarrow{BA}=(-4,-2)\), \(\overrightarrow{BC}=(-2,2)\)</p>
-<p>\(\overrightarrow{BA}.\overrightarrow{BC}=(-4)(-2)+(-2)(2)=8-4=4\neq0\)</p>
-<p>Rectangle en \(B\) ? \(\overrightarrow{AB}=(4,2)\), \(\overrightarrow{CB}=(2,-2)\) : \(\overrightarrow{AB}.\overrightarrow{CB}=8-4=4\neq0\)</p>
-<p>Rectangle en \(C\) ? \(\overrightarrow{CA}=(-2,-4)\), \(\overrightarrow{CB}=(2,-2)\) : \(\overrightarrow{CA}.\overrightarrow{CB}=-4+8=4\neq0\)</p>
-<p>⚠️ Ce triangle n'est pas rectangle avec ces données. Il est isocèle en \(A\) avec \(AB=AC=2\sqrt{5}\) et \(BC=2\sqrt{2}\).</p><br>
-<p><b>2)</b> Le centre \(\Omega\) du cercle circonscrit est équidistant de \(A\), \(B\), \(C\).</p>
+<p>Donc \(AB=AC=\sqrt{20}=2\sqrt{5}\) : le triangle \(ABC\) est <b>isocèle en \(A\)</b>, avec \(BC=\sqrt{8}=2\sqrt{2}\).</p>
+<p>Si \(ABC\) était rectangle, l'hypoténuse serait l'un des deux plus grands côtés, \([AB]\) ou \([AC]\).</p>
+<p>\(AC^2+BC^2=20+8=28\neq20=AB^2\) et \(AB^2+BC^2=28\neq20=AC^2\).</p>
+<p>D'après la réciproque du théorème de Pythagore, \(ABC\) n'est <b>pas rectangle</b>.</p><br>
+<p><b>2)</b> \(ABC\) n'étant pas rectangle, le centre \(\Omega\) du cercle circonscrit n'est le milieu d'aucun côté. Il est équidistant de \(A\), \(B\), \(C\) : c'est le point d'intersection des médiatrices.</p>
 <p>Médiatrice de \([AB]\) : milieu \((4;2)\), normale à \(\overrightarrow{AB}=(4,2)\) → \(4(x-4)+2(y-2)=0 \implies 4x+2y=20 \implies 2x+y=10\)</p>
 <p>Médiatrice de \([BC]\) : milieu \((5;4)\), normale à \(\overrightarrow{BC}=(-2,2)\) → \(-2(x-5)+2(y-4)=0 \implies -x+y=-1\)</p>
 <p>Système : \(\begin{cases}2x+y=10\\-x+y=-1\end{cases} \implies 3x=11 \implies x=\dfrac{11}{3}, y=10-\dfrac{22}{3}=\dfrac{8}{3}\)</p>
 <p>\(\boxed{\Omega=\left(\dfrac{11}{3};\dfrac{8}{3}\right)}\)</p>
-<p>\(R=\Omega A=\sqrt{\left(\dfrac{11}{3}-2\right)^2+\left(\dfrac{8}{3}-1\right)^2}=\sqrt{\dfrac{25}{9}+\dfrac{25}{9}}=\dfrac{5\sqrt{2}}{3}\)</p><br>
+<p>\(R=\Omega A=\sqrt{\left(\dfrac{11}{3}-2\right)^2+\left(\dfrac{8}{3}-1\right)^2}=\sqrt{\dfrac{25}{9}+\dfrac{25}{9}}=\dfrac{5\sqrt{2}}{3}\)</p>
+<p><i>Vérification avec \(B\) :</i> \(\Omega B^2=\left(6-\dfrac{11}{3}\right)^2+\left(3-\dfrac{8}{3}\right)^2=\dfrac{49}{9}+\dfrac{1}{9}=\dfrac{50}{9}\) ✓</p><br>
 <p><b>3)</b> \(\left(x-\dfrac{11}{3}\right)^2+\left(y-\dfrac{8}{3}\right)^2=\dfrac{50}{9}\)</p>""",
     },
   ];

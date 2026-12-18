@@ -12,6 +12,7 @@ const List<Map<String, dynamic>> chapitres = [
     {'titre': 'Repérage cartésien', 'id': 'reperage', 'icone': Icons.grid_on, 'couleur': Color(0xFF00838F)},
      {'titre': 'Trigonométrie', 'id': 'trigo', 'icone': Icons.change_history, 'couleur': Color(0xFFAD1457)},
   {'titre': 'Produit scalaire', 'id': 'produitscalaire', 'icone': Icons.architecture, 'couleur': Color(0xFF283593)},
+  {'titre': 'Transformations du plan', 'id': 'transformation', 'icone': Icons.flip, 'couleur': Color(0xFF6D4C41)},
   {'titre': 'Statistiques', 'id': 'statistique', 'icone': Icons.bar_chart, 'couleur': Color(0xFF2E7D32)},
   
 ];

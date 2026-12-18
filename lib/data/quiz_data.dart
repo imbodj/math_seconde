@@ -7,6 +7,7 @@ import 'quiz/quiz_systeme.dart';
 import 'quiz/quiz_vecteur.dart';
 import 'quiz/quiz_reperage.dart';
 import 'quiz/quiz_trigo.dart';
+import 'quiz/quiz_transformation.dart';
 import 'quiz/quiz_produitscalaire.dart';
 import 'quiz/quiz_statistique.dart';
 
@@ -23,6 +24,7 @@ List<QuizQuestion> getQuizQuestions(String id) {
     case 'vecteur':        return getQuizVecteur();
     case 'reperage':       return getQuizReperage();
     case 'trigo':          return getQuizTrigo();
+    case 'transformation': return getQuizTransformation();
     case 'produitscalaire':return getQuizProduitScalaire();
     case 'statistique':    return getQuizStatistique();
     default:               return [];

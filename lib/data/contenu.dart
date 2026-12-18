@@ -7,6 +7,7 @@ import 'produitscalaire.dart';
 import 'reperage.dart';
 import 'statistique.dart';
 import 'systeme.dart';
+import 'transformation.dart';
 import 'trigo.dart';
 import 'vecteur.dart';
 
@@ -30,6 +31,8 @@ List<Map<String, String>> getCours(String id) {
       return getCours_statistique();
     case 'systeme':
       return getCours_systeme();
+    case 'transformation':
+      return getCours_transformation();
     case 'trigo':
       return getCours_trigo();
     case 'vecteur':
@@ -59,6 +62,8 @@ List<Map<String, String>> getExos(String id) {
       return getExos_statistique();
     case 'systeme':
       return getExos_systeme();
+    case 'transformation':
+      return getExos_transformation();
     case 'trigo':
       return getExos_trigo();
     case 'vecteur':
