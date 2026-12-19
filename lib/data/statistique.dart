@@ -5,81 +5,81 @@ List<Map<String, String>> getCours_statistique() {
     {
       'titre': """Les paramètres de position""",
       'contenu':
-          r"""<p>\(\text{Les paramètres de position sont : le mode, la moyenne, la médiane et les quartiles.}\)</p><br>
-<p>\(\text{Soit une série statistique donnant les valeurs du caractère étudié } x_i\)</p>
-<p>\(\text{rangées dans l'ordre croissant, et les effectifs } n_i \text{ de ces valeurs :}\)</p><br>
+          r"""<p>Les paramètres de position sont : le mode, la moyenne, la médiane et les quartiles.</p><br>
+<p>Soit une série statistique donnant les valeurs du caractère étudié \(x_i\)</p>
+<p>rangées dans l'ordre croissant, et les effectifs \(n_i\) de ces valeurs :</p><br>
 <p>\(\begin{array}{|c|c|c|c|c|}\hline
 \text{Modalités} & x_1 & x_2 & \cdots & x_k \\\hline
 \text{Effectifs} & n_1 & n_2 & \cdots & n_k \\\hline
 \end{array}\)</p><br>
-<p>\(\text{où } k \text{ représente le nombre de valeurs prises par le caractère.}\)</p><br>
+<p>où \(k\) représente le nombre de valeurs prises par le caractère.</p><br>
 <p><b>Remarque :</b></p>
-<p>\(\text{À la place des effectifs } n_i \text{, on peut utiliser les fréquences } f_i=\dfrac{n_i}{N}\)</p>
-<p>\(\text{où } N \text{ est l'effectif total, ou les fréquences en pourcentage } f_i=\dfrac{n_i}{N}\times 100.\)</p>
+<p>À la place des effectifs \(n_i\), on peut utiliser les fréquences \(f_i=\dfrac{n_i}{N}\)</p>
+<p>où \(N\) est l'effectif total, ou les fréquences en pourcentage \(f_i=\dfrac{n_i}{N}\times 100\).</p>
 <h4>Définitions :</h4>
 <p><b>a) Mode</b></p>
-<p>\(\text{C'est la valeur (ou les valeurs) du caractère dont l'effectif est le plus grand.}\)</p><br>
+<p>C'est la valeur (ou les valeurs) du caractère dont l'effectif est le plus grand.</p><br>
 <p><b>b) Moyenne</b></p>
-<p>\(\text{On appelle moyenne d'une série statistique d'effectif total } N \text{ le réel :}\)</p><br>
+<p>On appelle moyenne d'une série statistique d'effectif total \(N\) le réel :</p><br>
 <p>\(\overline{x}=\dfrac{n_1x_1+n_2x_2+\cdots+n_kx_k}{N}\)</p><br>
-<p>\(\text{Avec les fréquences, on a :} \quad \overline{x}=f_1x_1+f_2x_2+\cdots+f_kx_k\)</p><br>
+<p>Avec les fréquences, on a : \(\overline{x}=f_1x_1+f_2x_2+\cdots+f_kx_k\)</p><br>
 <p><b>c) Médiane</b></p>
-<p>\(\text{La médiane est toute valeur } M \text{ telle qu'au moins } 50\% \text{ des individus}\)</p>
-<p>\(\text{aient une valeur inférieure ou égale à } M \text{ et au moins } 50\% \text{ aient une valeur supérieure ou égale à } M.\)</p><br>
+<p>La médiane est toute valeur \(M\) telle qu'au moins \(50\%\) des individus</p>
+<p>aient une valeur inférieure ou égale à \(M\) et au moins \(50\%\) aient une valeur supérieure ou égale à \(M\).</p><br>
 <p><b>Recherche pratique de la médiane :</b></p>
-<p>\(\text{On range les valeurs dans l'ordre croissant (chaque valeur apparaît autant de fois que son effectif).}\)</p>
-<p>\(\bullet \; \text{Si l'effectif total est impair, la médiane est la valeur située au milieu.}\)</p>
-<p>\(\bullet \; \text{Si l'effectif total est pair, la médiane est la demi-somme des 2 valeurs du milieu.}\)</p><br>
+<p>On range les valeurs dans l'ordre croissant (chaque valeur apparaît autant de fois que son effectif).</p>
+<p>\(\bullet\) Si l'effectif total est impair, la médiane est la valeur située au milieu.</p>
+<p>\(\bullet\) Si l'effectif total est pair, la médiane est la demi-somme des 2 valeurs du milieu.</p><br>
 <p><b>d) Quartiles</b></p>
-<p>\(\text{Les quartiles sont trois valeurs qui partagent la population en quatre groupes de même effectif.}\)</p>
-<p>\(\bullet \; \text{Le premier quartile } Q_1 \text{ est la médiane du premier sous-groupe inférieur.}\)</p>
-<p>\(\bullet \; \text{Le deuxième quartile } Q_2 \text{ est la médiane de la série.}\)</p>
-<p>\(\bullet \; \text{Le troisième quartile } Q_3 \text{ est la médiane du deuxième sous-groupe supérieur.}\)</p><br>
-<p>\(\textbf{NB :} \text{ Ces paramètres n'informent pas suffisamment sur la disposition des modalités les unes par rapport aux autres.}\)</p>""",
+<p>Les quartiles sont trois valeurs qui partagent la population en quatre groupes de même effectif.</p>
+<p>\(\bullet\) Le premier quartile \(Q_1\) est la médiane du premier sous-groupe inférieur.</p>
+<p>\(\bullet\) Le deuxième quartile \(Q_2\) est la médiane de la série.</p>
+<p>\(\bullet\) Le troisième quartile \(Q_3\) est la médiane du deuxième sous-groupe supérieur.</p><br>
+<p><b>NB :</b> Ces paramètres n'informent pas suffisamment sur la disposition des modalités les unes par rapport aux autres.</p>""",
     },
     {
       'titre': """Paramètres de dispersion""",
       'contenu':
-          r"""<p>\(\text{Les paramètres de dispersion sont : l'étendue, la variance, l'écart-type et l'écart interquartile.}\)</p>
+          r"""<p>Les paramètres de dispersion sont : l'étendue, la variance, l'écart-type et l'écart interquartile.</p>
 <h4>Définitions :</h4>
 <p><b>a) L'étendue</b></p>
-<p>\(\text{L'étendue est la différence entre la plus grande et la plus petite valeur de la série.}\)</p><br>
+<p>L'étendue est la différence entre la plus grande et la plus petite valeur de la série.</p><br>
 <p><b>b) Variance et écart-type</b></p>
-<p>\(\text{On appelle variance d'une série d'effectif total } N \text{ et de moyenne } \overline{x} \text{ le réel positif :}\)</p><br>
+<p>On appelle variance d'une série d'effectif total \(N\) et de moyenne \(\overline{x}\) le réel positif :</p><br>
 <p>\(\bullet \; V(X)=\dfrac{n_1(x_1-\overline{x})^2+n_2(x_2-\overline{x})^2+\cdots+n_k(x_k-\overline{x})^2}{N}\)</p>
-<p>\(\text{(moyenne des carrés des écarts à la moyenne)}\)</p><br>
-<p>\(\text{On le note aussi :} \quad V(X)=\displaystyle\sum_{i=1}^{k}\dfrac{n_i(x_i-\overline{x})^2}{N}\)</p><br>
-<p>\(\bullet \; \text{L'écart-type de la série est défini par :} \quad \sigma(X)=\sqrt{V(X)}\)</p><br>
+<p>(moyenne des carrés des écarts à la moyenne)</p><br>
+<p>On le note aussi : \(V(X)=\displaystyle\sum_{i=1}^{k}\dfrac{n_i(x_i-\overline{x})^2}{N}\)</p><br>
+<p>\(\bullet\) L'écart-type de la série est défini par : \(\sigma(X)=\sqrt{V(X)}\)</p><br>
 <p><b>Autre formule de la variance :</b></p><br>
 <p>\(V(X)=\dfrac{n_1x_1^2+n_2x_2^2+\cdots+n_kx_k^2}{N}-\overline{x}^2=\displaystyle\sum_{i=1}^{k}\dfrac{n_ix_i^2}{N}-\overline{x}^2\)</p><br>
 <p><b>c) L'écart interquartile</b></p>
-<p>\(\bullet \; \text{C'est la différence entre le troisième quartile } Q_3 \text{ et le premier quartile } Q_1.\)</p>
-<p>\(\bullet \; \text{Écart interquartile} = Q_3 - Q_1\)</p>
-<p>\(\bullet \; \text{C'est aussi la longueur de l'intervalle interquartile } [Q_1 \;;\; Q_3].\)</p>
-<p>\(\bullet \; \text{Au moins } 50\% \text{ des valeurs de la série sont dans l'intervalle interquartile.}\)</p><br>
+<p>\(\bullet\) C'est la différence entre le troisième quartile \(Q_3\) et le premier quartile \(Q_1\).</p>
+<p>\(\bullet\) Écart interquartile \(= Q_3 - Q_1\)</p>
+<p>\(\bullet\) C'est aussi la longueur de l'intervalle interquartile \([Q_1 \;;\; Q_3]\).</p>
+<p>\(\bullet\) Au moins \(50\%\) des valeurs de la série sont dans l'intervalle interquartile.</p><br>
 <p style="text-align:center;"><img src="/assets/resume.png" width="550"></p>""",
     },
     {
       'titre': """Séries statistiques associées à un caractère continu""",
       'contenu':
-          r"""<p>\(\text{La seule différence par rapport aux caractères discrets est que les valeurs du caractère}\)</p>
-<p>\(\text{sont regroupées dans des intervalles appelés classes du caractère.}\)</p>
-<p>\(\text{Dans ce cas, les } x_i \text{ sont remplacés par les } c_i \text{, centres des classes.}\)</p><br>
+          r"""<p>La seule différence par rapport aux caractères discrets est que les valeurs du caractère</p>
+<p>sont regroupées dans des intervalles appelés classes du caractère.</p>
+<p>Dans ce cas, les \(x_i\) sont remplacés par les \(c_i\), centres des classes.</p><br>
 <h4>Représentation graphique</h4>
-<p>\(\text{Pour un caractère continu, on utilise généralement un histogramme : dans un repère orthogonal,}\)</p>
-<p>\(\text{on porte en abscisse les bornes des intervalles, puis pour chaque intervalle on trace un rectangle}\)</p>
-<p>\(\text{dont l'aire est proportionnelle à l'effectif.}\)</p><br>
-<p>\(\bullet \; \text{Afin de calculer certains paramètres, il est utile de calculer les effectifs cumulés (ou fréquences cumulées).}\)</p><br>
-<p>\(\ast \; \text{Graphiquement, le premier quartile } Q_1 \text{ est l'abscisse du point d'intersection}\)</p>
-<p>\(\text{de la droite } y=\dfrac{N}{4} \text{ et du polygone des effectifs cumulés croissants.}\)</p><br>
-<p>\(\ast \; \text{Graphiquement, le troisième quartile } Q_3 \text{ est l'abscisse du point d'intersection}\)</p>
-<p>\(\text{de la droite } y=\dfrac{3N}{4} \text{ et du polygone des effectifs cumulés croissants.}\)</p><br>
-<p>\(\ast \; \text{Graphiquement, la médiane est l'abscisse du point d'intersection}\)</p>
-<p>\(\text{de la droite } y=\dfrac{N}{2} \text{ et du polygone des effectifs cumulés croissants.}\)</p><br>
+<p>Pour un caractère continu, on utilise généralement un histogramme : dans un repère orthogonal,</p>
+<p>on porte en abscisse les bornes des intervalles, puis pour chaque intervalle on trace un rectangle</p>
+<p>dont l'aire est proportionnelle à l'effectif.</p><br>
+<p>\(\bullet\) Afin de calculer certains paramètres, il est utile de calculer les effectifs cumulés (ou fréquences cumulées).</p><br>
+<p>\(\ast\) Graphiquement, le premier quartile \(Q_1\) est l'abscisse du point d'intersection</p>
+<p>de la droite \(y=\dfrac{N}{4}\) et du polygone des effectifs cumulés croissants.</p><br>
+<p>\(\ast\) Graphiquement, le troisième quartile \(Q_3\) est l'abscisse du point d'intersection</p>
+<p>de la droite \(y=\dfrac{3N}{4}\) et du polygone des effectifs cumulés croissants.</p><br>
+<p>\(\ast\) Graphiquement, la médiane est l'abscisse du point d'intersection</p>
+<p>de la droite \(y=\dfrac{N}{2}\) et du polygone des effectifs cumulés croissants.</p><br>
 <p style="text-align:center;"><img src="/assets/mediane.png" width="300"></p><br>
 <p><b>Remarque :</b></p><br>
-<p>\(\text{Si } \overline{x} \text{ et } \sigma \text{ sont respectivement la moyenne et l'écart-type, alors le pourcentage}\)</p>
-<p>\(\text{des valeurs n'appartenant pas à } [\overline{x}-2\sigma\;;\;\overline{x}+2\sigma] \text{ est petit.}\)</p>""",
+<p>Si \(\overline{x}\) et \(\sigma\) sont respectivement la moyenne et l'écart-type, alors le pourcentage</p>
+<p>des valeurs n'appartenant pas à \([\overline{x}-2\sigma\;;\;\overline{x}+2\sigma]\) est petit.</p>""",
     },
   ];
 }
@@ -89,14 +89,14 @@ List<Map<String, String>> getExos_statistique() {
     {
       'titre': """Exercice 1""",
       'contenu':
-          r"""<p>\(\text{On a recensé le nombre d'enfants vivant dans chacun des 810 foyers d'une petite ville.}\)</p>
+          r"""<p>On a recensé le nombre d'enfants vivant dans chacun des 810 foyers d'une petite ville.</p>
 <p>\(\displaystyle\begin{array}{|l|c|c|c|c|c|c|c|}\hline
 \small\text{Nombre d'enfants} & 0 & 1 & 2 & 3 & 4 & 5 & 6 \\\hline
 \small\text{Effectif (foyers)} & 290 & 170 & 155 & 95 & 43 & 27 & 30 \\\hline
 \end{array}\)</p><br>
-<p>\(1) \; \text{Calculer le nombre moyen d'enfants } m \text{ par foyer.}\)</p>
-<p>\(2) \; \text{Calculer l'écart-type } \sigma \text{ de la série } X.\)</p>
-<p>\(3) \; \text{Calculer le pourcentage des foyers dont le nombre d'enfants est dans } [m - 2\sigma \;;\; m + 2\sigma].\)</p>""",
+<p>\(1)\) Calculer le nombre moyen d'enfants \(m\) par foyer.</p>
+<p>\(2)\) Calculer l'écart-type \(\sigma\) de la série \(X\).</p>
+<p>\(3)\) Calculer le pourcentage des foyers dont le nombre d'enfants est dans \([m - 2\sigma \;;\; m + 2\sigma]\).</p>""",
       'corrige': r"""<h4>Corrigé Exercice 1</h4>
 <p><b>1)</b> \(N=290+170+155+95+43+27+30=810\)</p>
 <p>\(m=\dfrac{0\times290+1\times170+2\times155+3\times95+4\times43+5\times27+6\times30}{810}\)</p>
@@ -114,14 +114,14 @@ List<Map<String, String>> getExos_statistique() {
     {
       'titre': """Exercice 2""",
       'contenu':
-          r"""<p>\(\text{Les notes des élèves sont présentées comme suit :}\)</p><br>
+          r"""<p>Les notes des élèves sont présentées comme suit :</p><br>
 <p>\(3 \quad 3 \quad 4 \quad 11 \quad 7 \quad 5 \quad 2 \quad 15 \quad 2 \quad 12 \quad 16 \quad 4 \quad 10 \quad 9\)</p>
 <p>\(2 \quad 2 \quad 0 \quad 0 \quad 0 \quad 0 \quad 14 \quad 3 \quad 7 \quad 11 \quad 13 \quad 11 \quad 5 \quad 7 \quad 6\)</p><br>
-<p>\(1) \; \text{Tableau avec effectifs partiels et ECC et ECD.}\)</p>
-<p>\(2) \; \text{Regrouper en classes d'amplitude } 5.\)</p>
-<p>\(3) \; \text{Histogramme des fréquences cumulées croissantes. Estimer la médiane.}\)</p>""",
+<p>\(1)\) Tableau avec effectifs partiels et ECC et ECD.</p>
+<p>\(2)\) Regrouper en classes d'amplitude \(5\).</p>
+<p>\(3)\) Histogramme des fréquences cumulées croissantes. Estimer la médiane.</p>""",
       'corrige': r"""<h4>Corrigé Exercice 2</h4>
-<p><b>1)</b> Série rangée : \(0,0,0,0,2,2,2,2,3,3,3,4,4,5,5,6,7,7,7,9,10,11,11,11,12,13,14,15,16\) → \(N=29\)</p>
+<p><b>1)</b> Série rangée : 0 ; 0 ; 0 ; 0 ; 2 ; 2 ; 2 ; 2 ; 3 ; 3 ; 3 ; 4 ; 4 ; 5 ; 5 ; 6 ; 7 ; 7 ; 7 ; 9 ; 10 ; 11 ; 11 ; 11 ; 12 ; 13 ; 14 ; 15 ; 16 → \(N=29\)</p>
 <p>\(\begin{array}{|c|c|c|c|}\hline x_i & n_i & \text{ECC} & \text{ECD}\\\hline 0&4&4&29\\2&4&8&25\\3&3&11&21\\4&2&13&18\\5&2&15&16\\6&1&16&14\\7&3&19&13\\9&1&20&10\\10&1&21&9\\11&3&24&8\\12&1&25&5\\13&1&26&4\\14&1&27&3\\15&1&28&2\\16&1&29&1\\\hline\end{array}\)</p><br>
 <p><b>2)</b> Classes d'amplitude 5 :</p>
 <p>\(\begin{array}{|c|c|c|}\hline \text{Classe}&n_i&\text{ECC}\\\hline [0;5[&13&13\\{}[5;10[&7&20\\{}[10;15[&7&27\\{}[15;20[&2&29\\\hline\end{array}\)</p><br>
@@ -130,13 +130,13 @@ List<Map<String, String>> getExos_statistique() {
     },
     {
       'titre': """Exercice 3""",
-      'contenu': r"""<p>\(\text{Notes de quatre élèves}\)</p>
-<p>\(\text{Élève A} \;:\; 10 \;;\; 12 \;;\; 14 \;;\; 16 \;;\; 8\)</p>
-<p>\(\text{Élève B} \;:\; 12 \;;\; 12 \;;\; 12 \;;\; 12 \;;\; 12\)</p>
-<p>\(\text{Élève C} \;:\; 12 \;;\; 13 \;;\; 12 \;;\; 11 \;;\; 12\)</p>
-<p>\(\text{Élève D} \;:\; 7 \;;\; 17 \;;\; 10 \;;\; 13 \;;\; 13\)</p>
-<p>\(1) \; \text{Calculer la moyenne de chacun.}\)</p>
-<p>\(2) \; \text{Calculer l'écart-type de chacun.}\)</p>""",
+      'contenu': r"""<p>Notes de quatre élèves</p>
+<p>Élève A \(:\; 10 \;;\; 12 \;;\; 14 \;;\; 16 \;;\; 8\)</p>
+<p>Élève B \(:\; 12 \;;\; 12 \;;\; 12 \;;\; 12 \;;\; 12\)</p>
+<p>Élève C \(:\; 12 \;;\; 13 \;;\; 12 \;;\; 11 \;;\; 12\)</p>
+<p>Élève D \(:\; 7 \;;\; 17 \;;\; 10 \;;\; 13 \;;\; 13\)</p>
+<p>\(1)\) Calculer la moyenne de chacun.</p>
+<p>\(2)\) Calculer l'écart-type de chacun.</p>""",
       'corrige': r"""<h4>Corrigé Exercice 3</h4>
 <p><b>1)</b> Les quatre moyennes :</p>
 <p>\(\bar{x}_A=\dfrac{10+12+14+16+8}{5}=\dfrac{60}{5}=12\)</p>
@@ -159,12 +159,12 @@ List<Map<String, String>> getExos_statistique() {
     {
       'titre': """Exercice 4""",
       'contenu':
-          r"""<p>\(\text{Tailles (en cm) de 40 élèves d'une classe de Seconde.}\)</p>
-<p>\(1) \; \text{Regrouper par classes d'amplitude } 5.\)</p>
-<p>\(2) \; \text{Déterminer la ou les classes modales.}\)</p>
-<p>\(3) \; \text{Calculer l'étendue et la taille moyenne.}\)</p>
-<p>\(4) \; \text{Déterminer la médiane.}\)</p>
-<p>\(5) \; \text{Calculer l'écart-type.}\)</p>""",
+          r"""<p>Tailles (en cm) de 40 élèves d'une classe de Seconde.</p>
+<p>\(1)\) Regrouper par classes d'amplitude \(5\).</p>
+<p>\(2)\) Déterminer la ou les classes modales.</p>
+<p>\(3)\) Calculer l'étendue et la taille moyenne.</p>
+<p>\(4)\) Déterminer la médiane.</p>
+<p>\(5)\) Calculer l'écart-type.</p>""",
       'corrige': r"""<h4>Corrigé Exercice 4</h4>
 <p><b>Série triée :</b> min=146, max=182. Classes : [145;150[, [150;155[, [155;160[, [160;165[, [165;170[, [170;175[, [175;180[, [180;185[</p><br>
 <p><b>1) Tableau :</b></p>
@@ -182,7 +182,7 @@ List<Map<String, String>> getExos_statistique() {
     },
     {
       'titre': """Exercice 5""",
-      'contenu': r"""<p>\(\text{Durées de communication (en secondes)}\)</p>
+      'contenu': r"""<p>Durées de communication (en secondes)</p>
 <p>\(\begin{array}{|l|c|c|c|c|c|}\hline
 \small\text{Durée} & \small[30;50[ & \small[50;70[ & \small[70;90[ & \small[90;110[ & \small[110;130[ \\\hline
 \small\text{Effectif} & 5 & 10 & 20 & 55 & 10 \\\hline\end{array}\)</p>""",
@@ -192,8 +192,8 @@ List<Map<String, String>> getExos_statistique() {
 <p>\(N=5+10+20+55+10=100\)</p><br>
 <p><b>2)</b> Le diagramme des ECC est un polygone passant par les points :</p>
 <p>\((50,5),(70,15),(90,35),(110,90),(130,100)\)</p><br>
-<p><b>3a)</b> Durée \(\geq70\) s : \(N-\text{ECC}(70)=100-15=\boxed{85\text{ communications}}\)</p><br>
-<p><b>3b)</b> Entre 50 et 110 s : \(\text{ECC}(110)-\text{ECC}(50)=90-5=\boxed{85\text{ communications}}\)</p><br>
+<p><b>3a)</b> Durée \(\geq70\) s : \(N-\mathrm{ECC}(70)=100-15=\boxed{85\text{ communications}}\)</p><br>
+<p><b>3b)</b> Entre 50 et 110 s : \(\mathrm{ECC}(110)-\mathrm{ECC}(50)=90-5=\boxed{85\text{ communications}}\)</p><br>
 <p><b>3c) Médiane :</b> \(\dfrac{N}{2}=50\). La droite \(y=50\) coupe dans \([90;110[\) (entre ECC=35 et ECC=90).</p>
 <p>\(Me=90+\dfrac{50-35}{55}\times20=90+\dfrac{300}{55}\approx90+5{,}45\approx\boxed{95{,}45\text{ s}}\)</p><br>
 <p><b>3d) Écart interquartile :</b></p>
@@ -210,9 +210,9 @@ List<Map<String, String>> getExos_statistique() {
     {
       'titre': """Exercice 6""",
       'contenu':
-          r"""<p>\(\text{On considère quatre entiers } a, b, c \text{ et } d \text{ tels que } a \leq b \leq c \leq d.\)</p><br>
-<p>\(\text{La moyenne est } 4 \;;\; \text{le mode est } 3 \;;\; \text{la médiane est } 3 \;;\; \text{l'étendue est } 6.\)</p><br>
-<p>\( \text{Trouver les valeurs de } a, \; b, \; c \text{ et } d.\)</p>""",
+          r"""<p>On considère quatre entiers \(a, b, c\) et \(d\) tels que \(a \leq b \leq c \leq d\).</p><br>
+<p>La moyenne est \(4\); le mode est \(3\); la médiane est \(3\); l'étendue est \(6\).</p><br>
+<p>Trouver les valeurs de \(a, \; b, \; c\) et \(d\).</p>""",
       'corrige': r"""<h4>Corrigé Exercice 6</h4>
 <p><b>Conditions :</b></p>
 <p>\(\bullet\) Moyenne \(=4\) : \(\dfrac{a+b+c+d}{4}=4 \implies a+b+c+d=16\)</p>

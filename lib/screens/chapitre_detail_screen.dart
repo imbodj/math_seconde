@@ -82,6 +82,11 @@ const Map<String, Map<String, dynamic>> _chapitresMeta = {
     'color1': Color(0xFF6D4C41),
     'color2': Color(0xFFBCAAA4)
   },
+  'espace': {
+    'emoji': '🧊',
+    'color1': Color(0xFF00796B),
+    'color2': Color(0xFF80CBC4)
+  },
   'statistique': {
     'emoji': '📋',
     'color1': Color(0xFF2E7D32),
@@ -251,6 +256,7 @@ class ChapitreDetailScreen extends StatelessWidget {
                           builder: (_) =>
                               QuizScreen(chapitreId: id, titre: titre))),
                 ),
+                MeilleurScoreBadge(chapitreId: id),
                 const SizedBox(height: 32),
 
                 // ── Conseil du prof ─────────────────────────────────────────

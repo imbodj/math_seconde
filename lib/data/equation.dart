@@ -5,79 +5,79 @@ List<Map<String, String>> getCours_equation() {
     {
       'titre': """Forme canonique""",
       'contenu': r""" <h4>  Définition </h4>
-      <p>\(\text{L'expression } ax^2+bx+c \text{ est appelée trinôme du second degré.}\)</p>
+      <p>L'expression \(ax^2+bx+c\) est appelée trinôme du second degré.</p>
 <p><b>Exemples :</b></p>
 <p>\(\bullet \; 2x^2-3x+5 \;:\; a = 2 \;,\; b= -3 \;,\; c= 5\)</p>
 <p>\(\bullet \; x^2-1 \;:\; a = 1 \;,\; b= 0 \;,\; c= -1\)</p>
 <p>\(\bullet \; -y^2+\sqrt{3}y \;:\; a = -1 \;,\; b= \sqrt{3} \;,\; c= 0\)</p>
 <h4>  Définition </h4>
-<p>\(a\left[\left(x+\dfrac{b}{2a}\right)^2-\dfrac{b^2 -4ac}{4a^2} \right] \text{ est la forme canonique de } ax^2+bx+c.\)</p>
+<p>\(a\left[\left(x+\dfrac{b}{2a}\right)^2-\dfrac{b^2 -4ac}{4a^2} \right]\) est la forme canonique de \(ax^2+bx+c\).</p>
 <p><b>Exemple :</b></p>
-<p>\(\text{Déterminons la forme canonique de } 2x^2-3x+5.\)</p>
+<p>Déterminons la forme canonique de \(2x^2-3x+5\).</p>
 <p>\(2x^2-3x+5 =2\left(x^2 -\dfrac{3}{2}x+\dfrac{5}{2}\right)\)</p>
-<p>\(\text{Or } \quad x^2 -\dfrac{3}{2}x=\left(x-\dfrac{3}{4}\right)^2-\dfrac{9}{16}\)</p>
-<p>\(\text{Donc } \quad 2x^2-3x+5 =2\left[\left(x-\dfrac{3}{4}\right)^2-\dfrac{9}{16} +\dfrac{5}{2}\right]\)</p>
-<p>\(\text{D'où } \quad 2x^2-3x+5 =2\left[\left(x-\dfrac{3}{4}\right)^2+\dfrac{31}{16}\right]\)</p>
+<p>Or \(x^2 -\dfrac{3}{2}x=\left(x-\dfrac{3}{4}\right)^2-\dfrac{9}{16}\)</p>
+<p>Donc \(2x^2-3x+5 =2\left[\left(x-\dfrac{3}{4}\right)^2-\dfrac{9}{16} +\dfrac{5}{2}\right]\)</p>
+<p>D'où \(2x^2-3x+5 =2\left[\left(x-\dfrac{3}{4}\right)^2+\dfrac{31}{16}\right]\)</p>
 <h4>  Remarque </h4>
-<p>\(\text{La forme canonique peut s'écrire sous les formes suivantes :}\)</p>
-<p>\(a\left[\left(x+\dfrac{b}{2a}\right)^2-\dfrac{\Delta}{4a^2} \right] \quad \text{ou} \quad a\left(x+\dfrac{b}{2a}\right)^2-\dfrac{\Delta}{4a}\)</p>""",
+<p>La forme canonique peut s'écrire sous les formes suivantes :</p>
+<p>\(a\left[\left(x+\dfrac{b}{2a}\right)^2-\dfrac{\Delta}{4a^2} \right]\) ou \(a\left(x+\dfrac{b}{2a}\right)^2-\dfrac{\Delta}{4a}\)</p>""",
     },
     {
       'titre': """Résolution d'une équation du second degré""",
       'contenu': r"""<h4>Définition</h4>
 <p>On appelle équation du second degré à une inconnue toute équation qui peut s'écrire :</p>
 <p>\(ax^2+bx+c=0\)</p>
-<p>\(\text{où } a\text{, }b \text{ et } c \text{ sont des réels avec } a\neq 0.\)</p>
+<p>où \(a\), \(b\) et \(c\) sont des réels avec \(a\neq 0\).</p>
 <h4>Méthode</h4>
-<p>\(\text{Pour résoudre l'équation } ax^2+bx+c=0 \text{ :}\)</p>
-<p>\(\bullet \; \text{On calcule } \Delta=b^2-4ac \text{ appelé le \textbf{discriminant} de l'équation.}\)</p>
-<p>\(\bullet \; \text{Si } \Delta < 0 \text{ alors l'équation n'admet pas de solution.}\)</p>
-<p>\(\bullet \; \text{Si } \Delta = 0 \text{ alors l'équation admet une unique solution :} \quad x_0=-\dfrac{b}{2a}\)</p>
-<p>\(\bullet \; \text{Si } \Delta > 0 \text{ alors l'équation admet deux solutions distinctes :}\)</p>
-<p>\(x_1=\dfrac{-b+\sqrt{\Delta}}{2a} \qquad \text{et} \qquad x_2=\dfrac{-b-\sqrt{\Delta}}{2a}\)</p>
+<p>Pour résoudre l'équation \(ax^2+bx+c=0\) :</p>
+<p>\(\bullet\) On calcule \(\Delta=b^2-4ac\) appelé le <b>discriminant</b> de l'équation.</p>
+<p>\(\bullet\) Si \(\Delta < 0\) alors l'équation n'admet pas de solution.</p>
+<p>\(\bullet\) Si \(\Delta = 0\) alors l'équation admet une unique solution : \(x_0=-\dfrac{b}{2a}\)</p>
+<p>\(\bullet\) Si \(\Delta > 0\) alors l'équation admet deux solutions distinctes :</p>
+<p>\(x_1=\dfrac{-b+\sqrt{\Delta}}{2a}\) et \(x_2=\dfrac{-b-\sqrt{\Delta}}{2a}\)</p>
 <h4>Exemples</h4>
-<p><b>Exemple 1</b> \(\; (\Delta > 0) \;:\; \text{Résoudre } 2x^2-3x-2=0\)</p>
-<p>\(\text{On a } a=2\text{, }b=-3\text{, }c=-2.\)</p>
+<p><b>Exemple 1</b> \((\Delta > 0)\): Résoudre \(2x^2-3x-2=0\)</p>
+<p>On a \(a=2\), \(b=-3\), \(c=-2\).</p>
 <p>\(\Delta=(-3)^2-4\times 2\times(-2)=9+16=25 > 0\)</p>
-<p>\(\text{L'équation admet deux solutions :}\)</p>
-<p>\(x_1=\dfrac{3+\sqrt{25}}{4}=\dfrac{3+5}{4}=2 \qquad \text{et} \qquad x_2=\dfrac{3-5}{4}=-\dfrac{1}{2}\)</p>
-<p>\(\text{Donc } S=\left\{-\dfrac{1}{2}\;;\;2\right\}.\)</p>
-<p><b>Exemple 2</b> \(\; (\Delta = 0) \;:\; \text{Résoudre } x^2-6x+9=0\)</p><br>
-<p>\(\text{On a } a=1\text{, }b=-6\text{, }c=9.\)</p>
+<p>L'équation admet deux solutions :</p>
+<p>\(x_1=\dfrac{3+\sqrt{25}}{4}=\dfrac{3+5}{4}=2\) et \(x_2=\dfrac{3-5}{4}=-\dfrac{1}{2}\)</p>
+<p>Donc \(S=\left\{-\dfrac{1}{2}\;;\;2\right\}\).</p>
+<p><b>Exemple 2</b> \((\Delta = 0)\): Résoudre \(x^2-6x+9=0\)</p><br>
+<p>On a \(a=1\), \(b=-6\), \(c=9\).</p>
 <p>\(\Delta=(-6)^2-4\times 1\times 9=36-36=0\)</p>
-<p>\(\text{L'équation admet une unique solution :} \quad x_0=-\dfrac{-6}{2}=3\)</p>
-<p>\(\text{Donc } S=\{3\}.\)</p><br>
-<p><b>Exemple 3</b> \(\; (\Delta < 0) \;:\; \text{Résoudre } x^2+x+1=0\)</p>
-<p>\(\text{On a } a=1\text{, }b=1\text{, }c=1.\)</p>
+<p>L'équation admet une unique solution : \(x_0=-\dfrac{-6}{2}=3\)</p>
+<p>Donc \(S=\{3\}\).</p><br>
+<p><b>Exemple 3</b> \((\Delta < 0)\): Résoudre \(x^2+x+1=0\)</p>
+<p>On a \(a=1\), \(b=1\), \(c=1\).</p>
 <p>\(\Delta=1^2-4\times 1\times 1=1-4=-3 < 0\)</p>
-<p>\(\text{L'équation n'admet pas de solution réelle. Donc } S=\emptyset.\)</p>""",
+<p>L'équation n'admet pas de solution réelle. Donc \(S=\emptyset\).</p>""",
     },
     {
       'titre': """Factorisation de ax²+bx+c""",
       'contenu':
-          r"""<p>\(\text{Soit le trinôme du second degré } T=ax^2+bx+c.\)</p><br>
-<p>\(\bullet \; \text{Si } \Delta < 0 \text{ alors on ne peut pas factoriser } T.\)</p><br>
-<p>\(\bullet \; \text{Si } \Delta = 0 \text{ alors } T \text{ admet une seule racine } -\dfrac{b}{2a}\)</p>
-<p>\(\text{et on a } \quad T= a\left(x+\dfrac{b}{2a}\right)^2\)</p><br>
-<p>\(\bullet \; \text{Si } \Delta > 0 \text{ alors } T \text{ admet deux racines distinctes } x_1 \text{ et } x_2\)</p>
-<p>\(\text{et on a } \quad T=a(x-x_1)(x-x_2)\)</p>""",
+          r"""<p>Soit le trinôme du second degré \(T=ax^2+bx+c\).</p><br>
+<p>\(\bullet\) Si \(\Delta < 0\) alors on ne peut pas factoriser \(T\).</p><br>
+<p>\(\bullet\) Si \(\Delta = 0\) alors \(T\) admet une seule racine \(-\dfrac{b}{2a}\)</p>
+<p>et on a \(T= a\left(x+\dfrac{b}{2a}\right)^2\)</p><br>
+<p>\(\bullet\) Si \(\Delta > 0\) alors \(T\) admet deux racines distinctes \(x_1\) et \(x_2\)</p>
+<p>et on a \(T=a(x-x_1)(x-x_2)\)</p>""",
     },
     {
       'titre': """Signe de ax²+bx+c""",
       'contenu':
-          r"""<p>\(\text{Soit le trinôme du second degré } T=ax^2+bx+c.\)</p><br>
-<p>\(\bullet \; \text{Si } \Delta < 0 \text{ alors } T \text{ est du signe de } a \text{ pour tout } x\in\mathbb{R}.\)</p><br>
+          r"""<p>Soit le trinôme du second degré \(T=ax^2+bx+c\).</p><br>
+<p>\(\bullet\) Si \(\Delta < 0\) alors \(T\) est du signe de \(a\) pour tout \(x\in\mathbb{R}\).</p><br>
 <p>\(\begin{array}{|c|ccc|}\hline
 x & -\infty \qquad\qquad & \quad\quad & \qquad\qquad +\infty \\\hline
 T & & \text{signe de } a & \\\hline
 \end{array}\)</p><br>
-<p>\(\bullet \; \text{Si } \Delta = 0 \text{ alors } T \text{ est du signe de } a \text{ et s'annule en } -\dfrac{b}{2a}.\)</p><br>
+<p>\(\bullet\) Si \(\Delta = 0\) alors \(T\) est du signe de \(a\) et s'annule en \(-\dfrac{b}{2a}\).</p><br>
 <p>\(\begin{array}{|c|ccc|}\hline
 x & -\infty \qquad\qquad & \quad -\tfrac{b}{2a} \quad & \qquad\qquad +\infty \\\hline
 T & \text{signe de } a & 0 & \text{signe de } a \\\hline
 \end{array}\)</p><br>
-<p>\(\bullet \; \text{Si } \Delta > 0 \text{ alors } T \text{ est du signe de } a \text{ à l'extérieur des racines}\)</p>
-<p>\(\text{et du signe de } {-a} \text{ à l'intérieur des racines.}\)</p><br>
+<p>\(\bullet\) Si \(\Delta > 0\) alors \(T\) est du signe de \(a\) à l'extérieur des racines</p>
+<p>et du signe de \({-a}\) à l'intérieur des racines.</p><br>
 <p>\(\begin{array}{|c|ccc|}\hline
 x & -\infty \qquad\qquad x_1 & \quad\quad & x_2 \qquad\qquad +\infty \\\hline
 T & \text{signe de } a & \text{signe de } {-a} & \text{signe de } a \\\hline
@@ -234,7 +234,7 @@ List<Map<String, String>> getExos_equation() {
 <p><b>6)</b> \((x^2-3x+1)(-x^2+x-1)\leq0\)</p>
 <p>\(-x^2+x-1=-(x^2-x+1)\) avec \(\Delta=1-4<0\), donc \(x^2-x+1>0\) toujours</p>
 <p>Donc \(-x^2+x-1<0\) toujours</p>
-<p>L'inéquation devient \((x^2-3x+1)\times(\text{négatif})\leq0\iff x^2-3x+1\geq0\)</p>
+<p>L'inéquation devient \((x^2-3x+1)\times(\)négatif\()\leq0\iff x^2-3x+1\geq0\)</p>
 <p>\(\Delta=9-4=5\) ; \(x_1=\dfrac{3+\sqrt{5}}{2}\) ; \(x_2=\dfrac{3-\sqrt{5}}{2}\)</p>
 <p>\(\boxed{S=\left]-\infty\;;\;\dfrac{3-\sqrt{5}}{2}\right]\cup\left[\dfrac{3+\sqrt{5}}{2}\;;\;+\infty\right[}\)</p><br>
 <p><b>7)</b> \(\dfrac{3x^2-6x+4}{2x^2-x-1}\geq2\)</p>

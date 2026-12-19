@@ -2,7 +2,52 @@ import 'dart:async';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:webview_flutter/webview_flutter.dart';
+import 'package:share_plus/share_plus.dart';
+import 'package:shared_preferences/shared_preferences.dart';
 import '../data/quiz_data.dart';
+
+/// Incrémenté à chaque enregistrement de score, pour rafraîchir les badges.
+final ValueNotifier<int> scoreVersion = ValueNotifier<int>(0);
+
+/// Meilleur score (en %) enregistré pour un chapitre, ou null.
+Future<int?> meilleurScore(String chapitreId) async {
+  try {
+    final prefs = await SharedPreferences.getInstance();
+    return prefs.getInt('best_$chapitreId');
+  } catch (_) {
+    return null;
+  }
+}
+
+/// Petit badge « 🏆 Meilleur score » à afficher sous la carte Quiz.
+class MeilleurScoreBadge extends StatelessWidget {
+  final String chapitreId;
+  const MeilleurScoreBadge({super.key, required this.chapitreId});
+
+  @override
+  Widget build(BuildContext context) {
+    return ValueListenableBuilder<int>(
+      valueListenable: scoreVersion,
+      builder: (_, __, ___) => FutureBuilder<int?>(
+        future: meilleurScore(chapitreId),
+        builder: (_, snap) {
+          final best = snap.data;
+          if (best == null) return const SizedBox.shrink();
+          return Padding(
+            padding: const EdgeInsets.only(top: 10),
+            child: Center(
+              child: Text('🏆 Meilleur score : $best %',
+                  style: const TextStyle(
+                      fontSize: 15,
+                      fontWeight: FontWeight.bold,
+                      color: Color(0xFF6A1B9A))),
+            ),
+          );
+        },
+      ),
+    );
+  }
+}
 
 class QuizScreen extends StatefulWidget {
   final String chapitreId;
@@ -17,6 +62,8 @@ class _QuizScreenState extends State<QuizScreen> {
   int _current = 0, _score = 0, _sauts = 0, _timer = 60;
   bool _answered = false, _finished = false, _loading = true;
   bool _showExplanation = false;
+  int? _best; // meilleur score enregistré (en %)
+  bool _newRecord = false;
   String? _selectedId;
   late final WebViewController _controller;
   late final WebViewController _explController;
@@ -187,10 +234,43 @@ svg:{scale:1.0,fontCache:"global"}};
     }
   }
 
+  Future<void> _saveScore() async {
+    final pct = (_score / _questions.length * 100).round();
+    try {
+      final prefs = await SharedPreferences.getInstance();
+      final key = 'best_${widget.chapitreId}';
+      final old = prefs.getInt(key);
+      final better = old == null || pct > old;
+      if (better) await prefs.setInt(key, pct);
+      scoreVersion.value++;
+      if (mounted) {
+        setState(() {
+          _best = better ? pct : old;
+          _newRecord = better && old != null;
+        });
+      }
+    } catch (_) {
+      // L'enregistrement du score est facultatif : on ignore les erreurs.
+    }
+  }
+
+  void _partagerScore() {
+    final pct = (_score / _questions.length * 100).round();
+    SharePlus.instance.share(ShareParams(
+        text: '📚 MathSeconde S · ${widget.titre}\n'
+            "J'ai eu $_score/${_questions.length} ($pct %) au quiz ! "
+            'Peux-tu faire mieux ? 💪\n'
+            'Télécharge l\'app : '
+            'https://play.google.com/store/apps/details?id=com.ismailambodji.math_seconde'));
+  }
+
   void _next({bool skip = false}) {
+    if (_finished) return;
     if (skip && !_answered) _sauts++;
     if (_current + 1 >= _questions.length) {
+      _countdown?.cancel();
       setState(() => _finished = true);
+      _saveScore();
       return;
     }
     setState(() {
@@ -412,7 +492,7 @@ svg:{scale:1.0,fontCache:"global"}};
                   onPressed: () => Navigator.pop(context))
             ]),
         body: Center(
-          child: Padding(
+          child: SingleChildScrollView(
               padding: const EdgeInsets.all(24),
               child: Column(
                   mainAxisAlignment: MainAxisAlignment.center,
@@ -448,7 +528,35 @@ svg:{scale:1.0,fontCache:"global"}};
                     Text('$_sauts question(s) sautée(s)',
                         style: TextStyle(
                             fontSize: 14, color: Colors.grey.shade600)),
-                    const SizedBox(height: 40),
+                    if (_best != null) ...[
+                      const SizedBox(height: 10),
+                      Text(
+                          _newRecord
+                              ? '🏆 Nouveau record : $_best %'
+                              : '🏆 Meilleur score : $_best %',
+                          style: const TextStyle(
+                              fontSize: 15,
+                              fontWeight: FontWeight.bold,
+                              color: Color(0xFF6A1B9A))),
+                    ],
+                    const SizedBox(height: 28),
+                    SizedBox(
+                        width: double.infinity,
+                        child: ElevatedButton.icon(
+                            style: ElevatedButton.styleFrom(
+                                backgroundColor: const Color(0xFF25D366),
+                                foregroundColor: Colors.white,
+                                padding:
+                                    const EdgeInsets.symmetric(vertical: 16),
+                                shape: RoundedRectangleBorder(
+                                    borderRadius: BorderRadius.circular(16)),
+                                elevation: 4),
+                            icon: const Icon(Icons.share_rounded),
+                            label: const Text('Partager mon score',
+                                style: TextStyle(
+                                    fontSize: 18, fontWeight: FontWeight.bold)),
+                            onPressed: _partagerScore)),
+                    const SizedBox(height: 12),
                     SizedBox(
                         width: double.infinity,
                         child: ElevatedButton.icon(

@@ -163,7 +163,7 @@ class HomeScreen extends StatelessWidget {
         }),
         _drawerItem(context, Icons.star_rate_outlined, 'Notez-nous', () async {
           final uri = Uri.parse(
-              'https://play.google.com/store/apps/details?id=com.ismailambodji.mathseconde');
+              'https://play.google.com/store/apps/details?id=com.ismailambodji.math_seconde');
           if (await canLaunchUrl(uri)) launchUrl(uri);
         }),
         _drawerItem(context, Icons.share_outlined, 'Partager', () {
