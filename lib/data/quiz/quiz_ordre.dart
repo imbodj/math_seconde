@@ -95,7 +95,7 @@ List<QuizQuestion> getQuizOrdre() {
         QuizOption('id_3', r"""<h4>\(x\in[-5\;;\;-1]\)</h4>"""),
       ],
       explanation: r"""<h4>✅ Explication</h4>
-<p>\(|x+3|<2 \iff -2<x+3<2 \iff -5<x<-1\)</p>
+<p>\(|x+3|<2 \iff -2\lt x+3<2 \iff -5\lt x<-1\)</p>
 <p>\(\iff x\in\boxed{]-5\;;\;-1[}\)</p>
 <p>L'inégalité est <b>stricte</b> (\(<\)), donc l'intervalle est <b>ouvert</b>.</p>""",
     ),

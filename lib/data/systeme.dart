@@ -10,7 +10,7 @@ List<Map<String, String>> getCours_systeme() {
 <p>\(\bullet\) On appelle système de deux équations linéaires à deux inconnues \(x\) et \(y\) tout système de la forme :</p>
 <p>\(\begin{cases} ax+by=c \\ a'x+b'y=c' \end{cases}\)</p><br>
 <p>Résoudre un tel système, c'est trouver tous les couples \((x,y)\) vérifiant à la fois ces deux équations.</p><br>
-<h4>Interprétation graphique</h4><br>
+<h4>Interprétation graphique</h4>
 <p>Lorsque les couples \((a,b)\) et \((a',b')\) sont différents de \((0,0)\), chaque équation du système est celle d'une droite.</p><br>
 <p>Résoudre ce système revient à déterminer l'intersection des droites \((D)\) et \((D')\)</p>
 <p>d'équations \(ax+by=c\) et \(a'x+b'y=c'\) dans un repère \((O\;;\;\overrightarrow{i},\overrightarrow{j})\).</p><br>
@@ -51,11 +51,11 @@ List<Map<String, String>> getCours_systeme() {
     },
     {
       'titre': """Résolution par la méthode de Cramer""",
-      'contenu': r"""<h4>Déterminant d'un système</h4><br>
+      'contenu': r"""<h4>Déterminant d'un système</h4>
 <p>Soit le système (S) : \(\begin{cases} ax+by=c \\ a'x+b'y=c' \end{cases}\)</p><br>
 <p>On appelle déterminant du système (S) le réel noté : \(\begin{vmatrix} a & b \\ a' & b' \end{vmatrix}\)</p><br>
 <p>avec \(\begin{vmatrix} a & b \\ a' & b' \end{vmatrix}=ab'-a'b\)</p><br>
-<h4>Méthode</h4><br>
+<h4>Méthode</h4>
 <p>Pour résoudre (S) par la méthode de Cramer, on calcule son déterminant det(S) :</p><br>
 <p>\(\bullet\) Si det(S)\(=0\) et \(\dfrac{a}{a'}\neq\dfrac{c}{c'}\), le système n'admet pas de solution ;</p>
 <p>les deux droites sont strictement parallèles.</p><br>
@@ -87,14 +87,14 @@ List<Map<String, String>> getCours_systeme() {
 <p>En substituant : \(y=5-3=2\)</p>
 <p>On obtient \((x\;;\;y)=(3\;;\;2)\)</p><br>
 <p>Vérification dans la \(3^e\) équation : \(2\times3-2=4\neq3\)</p><br>
-<p><b>Conclusion :</b></p><br>
+<p><b>Conclusion :</b></p>
 <p>Le système (S) n'admet pas de solution.</p>
 <h4>Exemple avec solution</h4>
 <p>Résoudre le système (S) : \(\begin{cases} x+y=5 \\ x-y=1 \\ 2x+y=8 \end{cases}\)</p><br>
 <p><b>Résolution du système de deux équations :</b> \(\begin{cases} x+y=5 \\ x-y=1 \end{cases}\)</p><br>
 <p>On obtient \((x\;;\;y)=(3\;;\;2)\)</p><br>
 <p>Vérification dans la \(3^e\) équation : \(2\times3+2=8\)</p><br>
-<p><b>Conclusion :</b></p><br>
+<p><b>Conclusion :</b></p>
 <p>Le système admet pour solution \((3\;;\;2)\).</p>""",
     },
     {
@@ -103,7 +103,7 @@ List<Map<String, String>> getCours_systeme() {
 <p>Soit à résoudre le système d'inéquations :</p><br>
 <p>\(\begin{cases} 2x-5y+6<0 \\ -3x+2y+2\geq0 \end{cases}\)</p><br>
 <p>Ce système est formé de deux inéquations du premier degré à deux inconnues.</p><br>
-<h4>Méthode</h4><br>
+<h4>Méthode</h4>
 <p>\(\bullet\) On commence par tracer les droites frontières :</p>
 <p>\(D_1 : 2x-5y+6=0\) et \(D_2 : -3x+2y+2=0\)</p><br>
 <p>\(\bullet\) Chaque droite partage le plan en deux demi-plans.</p><br>

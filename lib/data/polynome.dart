@@ -58,7 +58,7 @@ List<Map<String, String>> getCours_polynome() {
     {
       'titre': """Division euclidienne""",
       'contenu': r"""<h4>Division euclidienne d'un polynôme par \((x-a)\)</h4>
-<p><b>Exemple :</b></p><br>
+<p><b>Exemple :</b></p>
 <p>\(1\) est une racine de \(P(x)=x^3-6x^2+11x-6\).</p>
 <p>Donc \(P(x)\) est divisible par \((x-1)\).</p>
 <p>On effectue la division euclidienne de \(P(x)\) par \((x-1)\) :</p>
@@ -66,7 +66,7 @@ List<Map<String, String>> getCours_polynome() {
 <p>Conclusion : \(P(x)=(x-1)(x^2-5x+6)\)</p>
 <h4>Méthode de Horner</h4>
 <p>\(\qquad\begin{array}{|c|r|r|r|r|} & x^3 & x^2 & x^1 & x^0 \\\hline & 1 & -6 & 11 & -6 \\\hline {\color{red}1} & \downarrow & 1 & -5 & 6 \\\hline & 1 & -5 & 6 & {\color{blue}0} \end{array}\)</p>
-<p><b>Remarques :</b></p><br>
+<p><b>Remarques :</b></p>
 <p>\(\bullet\) Si \(P(x)\) est divisible par \(Q(x)\) alors les racines de \(Q(x)\) sont aussi celles de \(P(x)\).</p>
 <p>\(\bullet\) Si \(P(x)\) a pour racines \(a\) et \(b\) alors il est divisible par \((x-a)(x-b)\).</p>""",
     },

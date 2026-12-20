@@ -181,7 +181,7 @@ List<Map<String, String>> getExos_ordre() {
           r"""<p><b>1)</b> Soit \(a\) et \(b\) des réels tels que \(1\leq a\leq2\) et \(4\leq b\leq6\).</p>
 <p>Trouver un encadrement de chacun des nombres suivants :</p>
 <p>\(a+b \quad;\quad a-b \quad;\quad a\times b \quad;\quad (2a-5)b \quad;\quad -3a+5b-4\)</p><br>
-<p><b>2)</b> Soit \(x\) et \(y\) des nombres réels tels que \(1{,}5<x<2\) et \(-3{,}2<y<-3{,}1\).</p>
+<p><b>2)</b> Soit \(x\) et \(y\) des nombres réels tels que \(1{,}5\lt x<2\) et \(-3{,}2\lt y<-3{,}1\).</p>
 <p><b>a)</b> Trouver un encadrement de :</p>
 <p>\(x+y \quad;\quad x-y \quad;\quad x\times y \quad;\quad x^2 \quad;\quad y^2\)</p>
 <p><b>b)</b> Trouver \(E(x)\), \(E(y)\) et \(E(y-x)\).</p>""",
@@ -242,11 +242,11 @@ List<Map<String, String>> getExos_ordre() {
 <p><b>d)</b> \(E(x)=2\) et \(2{,}25\) est l'arrondi d'ordre 3 de \(y\).</p><br>
 <p><b>2)</b> Soit \(a\) et \(b\) des nombres réels de l'intervalle \(]1\;;\;2]\). Prouver que \(\dfrac{1}{a}+\dfrac{1}{b}\geq1\).</p>""",
       'corrige': r"""<h4>Corrigé Exercice 6</h4>
-<p><b>1a)</b> \(2{,}1<x<2{,}2\) ; \(3{,}3\leq y\lt 3{,}4\)</p>
+<p><b>1a)</b> \(2{,}1\lt x<2{,}2\) ; \(3{,}3\leq y\lt 3{,}4\)</p>
 <p>\(x+y\) : \(\boxed{5{,}4\lt x+y\lt 5{,}6}\)</p>
 <p>\(x-y\) : \(\boxed{-1{,}3\lt x-y\lt -1{,}1}\)</p>
 <p>\(xy\) : \(\boxed{6{,}93\lt xy\lt 7{,}48}\)</p><br>
-<p><b>1b)</b> \(-1{,}5<x\leq-1{,}4\) ; \(5<y<5{,}1\)</p>
+<p><b>1b)</b> \(-1{,}5\lt x\leq-1{,}4\) ; \(5\lt y<5{,}1\)</p>
 <p>\(x+y\) : \(\boxed{3{,}5\lt x+y\lt 3{,}7}\)</p>
 <p>\(x-y\) : \(\boxed{-6{,}6\lt x-y\lt -6{,}4}\)</p>
 <p>\(xy\) : \(\boxed{-7{,}65\lt xy\lt -7{,}14}\)</p><br>

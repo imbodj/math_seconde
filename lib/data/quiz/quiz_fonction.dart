@@ -47,16 +47,16 @@ List<QuizQuestion> getQuizFonction() {
     ),
     QuizQuestion(
       statement:
-          r"""<h4>Si \(f\) est croissante sur \(I\) et \(x_1<x_2\) dans \(I\), alors :</h4>""",
+          r"""<h4>Si \(f\) est croissante sur \(I\) et \(x_1\lt x_2\) dans \(I\), alors :</h4>""",
       correctOptionId: 'id_2',
       options: [
-        QuizOption('id_2', r"""<h4>\(f(x_1)<f(x_2)\)</h4>"""),
+        QuizOption('id_2', r"""<h4>\(f(x_1)\lt f(x_2)\)</h4>"""),
         QuizOption('id_1', r"""<h4>\(f(x_1)>f(x_2)\)</h4>"""),
         QuizOption('id_3', r"""<h4>\(f(x_1)=f(x_2)\)</h4>"""),
       ],
       explanation: r"""<h4>✅ Explication</h4>
 <p>Par définition, \(f\) est <b>strictement croissante</b> sur \(I\) signifie :</p>
-<p>\(\forall x_1,x_2\in I,\; x_1<x_2 \implies f(x_1)<f(x_2)\)</p>
+<p>\(\forall x_1,x_2\in I,\; x_1\lt x_2 \implies f(x_1)\lt f(x_2)\)</p>
 <p>Les valeurs augmentent quand \(x\) augmente.</p>""",
     ),
     QuizQuestion(
@@ -144,16 +144,16 @@ List<QuizQuestion> getQuizFonction() {
     ),
     QuizQuestion(
       statement:
-          r"""<h4>Si \(f\) est décroissante et \(x_1<x_2\) alors \(f(x_1)\) et \(f(x_2)\) vérifient :</h4>""",
+          r"""<h4>Si \(f\) est décroissante et \(x_1\lt x_2\) alors \(f(x_1)\) et \(f(x_2)\) vérifient :</h4>""",
       correctOptionId: 'id_1',
       options: [
         QuizOption('id_1', r"""<h4>\(f(x_1)>f(x_2)\)</h4>"""),
-        QuizOption('id_2', r"""<h4>\(f(x_1)<f(x_2)\)</h4>"""),
+        QuizOption('id_2', r"""<h4>\(f(x_1)\lt f(x_2)\)</h4>"""),
         QuizOption('id_3', r"""<h4>\(f(x_1)=f(x_2)\)</h4>"""),
       ],
       explanation: r"""<h4>✅ Explication</h4>
 <p>Par définition, \(f\) décroissante sur \(I\) signifie :</p>
-<p>\(x_1<x_2 \implies f(x_1)>f(x_2)\)</p>
+<p>\(x_1\lt x_2 \implies f(x_1)>f(x_2)\)</p>
 <p>Quand \(x\) augmente, \(f(x)\) diminue.</p>
 <p><b>Exemple :</b> \(f(x)=-x\) est décroissante : \(1<2\) mais \(f(1)=-1>f(2)=-2\) ✓</p>""",
     ),

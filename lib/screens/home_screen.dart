@@ -163,13 +163,19 @@ class HomeScreen extends StatelessWidget {
         }),
         _drawerItem(context, Icons.star_rate_outlined, 'Notez-nous', () async {
           final uri = Uri.parse(
-              'https://play.google.com/store/apps/details?id=com.ismailambodji.math_seconde');
+              'https://play.google.com/store/apps/details?id=com.sencoursdemaths.mathseconde');
           if (await canLaunchUrl(uri)) launchUrl(uri);
         }),
         _drawerItem(context, Icons.share_outlined, 'Partager', () {
           SharePlus.instance.share(ShareParams(
               text:
-                  'Télécharge MathSeconde, l\'app de maths pour la Seconde S !'));
+                  'Télécharge Maths Seconde S, l\'app de maths pour la Seconde S !\nhttps://play.google.com/store/apps/details?id=com.sencoursdemaths.mathseconde'));
+        }),
+        _drawerItem(context, Icons.privacy_tip_outlined,
+            'Politique de confidentialité', () async {
+          final uri =
+              Uri.parse('https://imbodj.github.io/math_seconde/privacy.html');
+          await launchUrl(uri, mode: LaunchMode.externalApplication);
         }),
         const Spacer(),
         _drawerItem(context, Icons.close, 'Fermer', () => SystemNavigator.pop(),

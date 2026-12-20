@@ -32,7 +32,7 @@ List<Map<String, String>> getCours_fonction() {
 <p>Soit une fonction \(f\) définie de \(A\) vers \(B\) par \(x \mapsto f(x)\), et \(I\) une partie non vide de \(A\).</p>
 <p>La fonction \(g\) définie de \(I\) vers \(B\) par \(x \mapsto g(x)=f(x)\) est la restriction de \(f\) à \(I\).</p>
 <p>On la note souvent \(f_{/I}\).</p><br>
-<p><b>Exemple :</b></p><br>
+<p><b>Exemple :</b></p>
 <p>\(\begin{array}{rcl} f\colon \mathbb{R} & \rightarrow & \mathbb{R} \\ x & \mapsto & |x| \end{array}\) et \(\begin{array}{rcl} g\colon \left]-\infty\;;\;0\right] & \rightarrow & \mathbb{R} \\ x & \mapsto & -x \end{array}\)</p><br>
 <p>\(g\) est la restriction de \(f\) à l'intervalle \(\left]-\infty\;;\;0\right]\).</p>""",
     },
@@ -104,7 +104,7 @@ List<Map<String, String>> getCours_fonction() {
 <p>\(\ast \; (g\circ f)(x)=g\!\left[f(x)\right]=5(3x^2+4)-2=15x^2+18\)</p>
 <p>\(\ast \; (f\circ g)(x)=f\!\left[g(x)\right]=3(5x-2)^2+4=75x^2-60x+16\)</p><br>
 <p><b>NB :</b> La composée n'est pas commutative: \(g\circ f\) n'est pas nécessairement égal à \(f\circ g\).</p><br>
-<p><b>Ensemble de définition de \(g\circ f\) :</b></p><br>
+<p><b>Ensemble de définition de \(g\circ f\) :</b></p>
 <p>\(\boxed{x\in D_{g\circ f} \iff x\in D_f \text{ et } f(x)\in D_g}\)</p>""",
     },
     {
@@ -115,7 +115,7 @@ List<Map<String, String>> getCours_fonction() {
 <p>notée \(\mathscr{C}_f\) dans le repère \((O\;;\;\overrightarrow{i},\overrightarrow{j})\).</p><br>
 <p>\(\mathscr{C}_f=\left\{M\!\left(x,f(x)\right),\; x\in D_f\right\}\)</p><br>
 <p>L'égalité \(y=f(x)\) est appelée équation de \(\mathscr{C}_f\) dans le repère \((O\;;\;\overrightarrow{i},\overrightarrow{j})\).</p><br>
-<p><b>Exemple :</b></p><br>
+<p><b>Exemple :</b></p>
 <p style="text-align:center;"><img src="/assets/courberepresentative.png" width="300"></p><br>
 <p>\(M\!\left(x,y\right)\in\mathscr{C}_f \iff x\in D_f\) et \(y=f(x)\)</p><br>
 <p><b>Remarque :</b></p>
@@ -271,9 +271,9 @@ List<Map<String, String>> getExos_fonction() {
 <p><b>1)</b> \(D_f=\mathbb{R}\setminus\{2\}\)</p><br>
 <p><b>2)</b> \(f(x)=\dfrac{2x+1}{x-2}=\dfrac{2(x-2)+5}{x-2}=2+\dfrac{5}{x-2}\)</p>
 <p>\(\boxed{a=2 \text{ et } b=5}\)</p><br>
-<p><b>3)</b> Soient \(x_1<x_2\) dans \(]-\infty\;;\;2[\) :</p>
+<p><b>3)</b> Soient \(x_1\lt x_2\) dans \(]-\infty\;;\;2[\) :</p>
 <p>\(f(x_2)-f(x_1)=\dfrac{5}{x_2-2}-\dfrac{5}{x_1-2}=5\times\dfrac{(x_1-2)-(x_2-2)}{(x_2-2)(x_1-2)}=\dfrac{5(x_1-x_2)}{(x_1-2)(x_2-2)}\)</p>
-<p>Sur \(]-\infty\;;\;2[\) : \(x_1<x_2<2\) donc \(x_1-x_2<0\) et \((x_1-2)(x_2-2)>0\), donc \(f(x_2)-f(x_1)<0\).</p>
+<p>Sur \(]-\infty\;;\;2[\) : \(x_1\lt x_2<2\) donc \(x_1-x_2<0\) et \((x_1-2)(x_2-2)>0\), donc \(f(x_2)-f(x_1)<0\).</p>
 <p>\(f\) est <b>décroissante</b> sur \(]-\infty\;;\;2[\). De même sur \(]2\;;\;+\infty[\).</p><br>
 <p><b>4)</b> Asymptotes : \(x=2\) (verticale) et \(y=2\) (horizontale).</p>
 <p>Quelques points : \(f(0)=-\dfrac{1}{2}\), \(f(4)=\dfrac{9}{2}\), \(f(-2)=\dfrac{3}{4}\).</p>""",

@@ -261,7 +261,7 @@ svg:{scale:1.0,fontCache:"global"}};
             "J'ai eu $_score/${_questions.length} ($pct %) au quiz ! "
             'Peux-tu faire mieux ? 💪\n'
             'Télécharge l\'app : '
-            'https://play.google.com/store/apps/details?id=com.ismailambodji.math_seconde'));
+            'https://play.google.com/store/apps/details?id=com.sencoursdemaths.mathseconde'));
   }
 
   void _next({bool skip = false}) {

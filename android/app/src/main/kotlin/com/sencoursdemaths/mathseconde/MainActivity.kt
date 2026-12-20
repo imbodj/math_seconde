@@ -1,4 +1,4 @@
-package com.ismailambodji.math_seconde
+package com.sencoursdemaths.mathseconde
 
 import io.flutter.embedding.android.FlutterActivity
 

@@ -291,16 +291,48 @@ class ChapitreDetailScreen extends StatelessWidget {
   }
 
   Widget _motivationCard() {
-    final citations = [
-      (
-        'Les mathématiques sont la musique de la raison.',
-        'James Joseph Sylvester'
+    // Une citation différente par chapitre (aucune répétition).
+    const citations = <String, (String, String)>{
+      'calcul': (
+        'Les mathématiques sont la reine des sciences, et l\'arithmétique est la reine des mathématiques.',
+        'Carl Friedrich Gauss'
       ),
-      ('La logique est le début de la sagesse, pas la fin.', 'Leonard Nimoy'),
-      ('Les maths, c\'est la clé de toutes les sciences.', 'Roger Bacon'),
-      ('Tout est nombre.', 'Pythagore'),
-    ];
-    final cite = citations[id.length % citations.length];
+      'ordre': ('L\'ordre est le plaisir de la raison.', 'Paul Claudel'),
+      'fonction': (
+        'Le livre de la nature est écrit en langage mathématique.',
+        'Galilée'
+      ),
+      'equation': (
+        'Chacun des problèmes que j\'ai résolus est devenu une règle qui a servi à en résoudre d\'autres.',
+        'René Descartes'
+      ),
+      'systeme': ('Le tout est plus que la somme de ses parties.', 'Aristote'),
+      'polynome': ('Allez en avant, et la foi vous viendra.', 'd\'Alembert'),
+      'vecteur': ('L\'imagination est plus importante que le savoir.', 'Albert Einstein'),
+      'reperage': ('Il n\'y a pas de voie royale pour la géométrie.', 'Euclide'),
+      'trigo': (
+        'Que nul n\'entre ici s\'il n\'est géomètre.',
+        'Inscription attribuée à Platon'
+      ),
+      'produitscalaire': (
+        'Les mathématiques sont l\'art de donner le même nom à des choses différentes.',
+        'Henri Poincaré'
+      ),
+      'transformation': (
+        'Rien ne se perd, rien ne se crée, tout se transforme.',
+        'Antoine Lavoisier'
+      ),
+      'espace': (
+        'Le silence éternel de ces espaces infinis m\'effraie.',
+        'Blaise Pascal'
+      ),
+      'statistique': (
+        'La théorie des probabilités n\'est au fond que le bon sens réduit au calcul.',
+        'Pierre-Simon Laplace'
+      ),
+    };
+    final cite = citations[id] ??
+        ('Les mathématiques sont la musique de la raison.', 'James Joseph Sylvester');
 
     return Container(
       padding: const EdgeInsets.all(16),
