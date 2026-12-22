@@ -29,6 +29,29 @@ List<Map<String, String>> getCours_ordre() {
 <p>\(\bullet\) Le système d'inéquations associé à l'intervalle \(\; \left[a\;;\;b\right]\;\) est \(\;\begin{cases} x\geq a \\ x\leq b \end{cases}\)</p>""",
     },
     {
+      'titre': """Centre et rayon d'un intervalle""",
+      'contenu':
+          r"""<p><b>Compétences :</b> connaître, pour un intervalle borné, le centre et le rayon, l'inéquation associée et le système associé.</p>
+<h4>1) Centre et rayon</h4>
+<p>Soit \([a\;;\;b]\) un intervalle borné (avec \(a\lt b\)).</p>
+<p>\(\bullet\) Son <b>centre</b> est le milieu de ses extrémités : \(c=\dfrac{a+b}{2}\).</p>
+<p>\(\bullet\) Son <b>rayon</b> est la moitié de sa longueur : \(r=\dfrac{b-a}{2}\).</p>
+<p>On a alors \([a\;;\;b]=[c-r\;;\;c+r]\).</p>
+<h4>2) Inéquation associée</h4>
+<p>\(x\in[a\;;\;b]\iff|x-c|\leq r\)</p>
+<p>\(x\in\left]a\;;\;b\right[\iff|x-c|\lt r\)</p>
+<p>Autrement dit, les réels de l'intervalle sont ceux dont la distance au centre \(c\) est inférieure (ou égale) au rayon \(r\).</p>
+<h4>3) Système associé</h4>
+<p>\(x\in[a\;;\;b]\iff\begin{cases}x\geq a\\x\leq b\end{cases}\)</p>
+<p>\(x\in\left]a\;;\;b\right[\iff\begin{cases}x\gt a\\x\lt b\end{cases}\)</p>
+<h4>4) Exemples</h4>
+<p><b>Exemple 1 :</b> \([-2\;;\;3]\) a pour centre \(c=\dfrac{-2+3}{2}=\dfrac{1}{2}\) et pour rayon \(r=\dfrac{3-(-2)}{2}=\dfrac{5}{2}\).</p>
+<p>Inéquation associée : \(\left|x-\dfrac{1}{2}\right|\leq\dfrac{5}{2}\). Système associé : \(\begin{cases}x\geq-2\\x\leq3\end{cases}\)</p>
+<p><b>Exemple 2 :</b> \(\left]1\;;\;7\right[\) a pour centre \(c=4\) et pour rayon \(r=3\). Inéquation associée : \(|x-4|\lt3\).</p>
+<p><b>Exemple 3 :</b> \(|x-5|\leq2\iff x\in[5-2\;;\;5+2]=[3\;;\;7]\).</p>
+<p><b>Remarque :</b> \(|2x-1|\leq5\iff2\left|x-\dfrac{1}{2}\right|\leq5\iff\left|x-\dfrac{1}{2}\right|\leq\dfrac{5}{2}\), donc \(S=[-2\;;\;3]\).</p>""",
+    },
+    {
       'titre': """Encadrement et opérations""",
       'contenu':
           r"""<p>\(\bullet\) La double inégalité \(a\leq x\leq b\) est un encadrement de \(x\).</p>
