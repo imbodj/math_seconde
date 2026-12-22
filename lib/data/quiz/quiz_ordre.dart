@@ -19,6 +19,21 @@ List<QuizQuestion> getQuizOrdre() {
     ),
     QuizQuestion(
       statement:
+          r"""<h4>L'inéquation associée à l'intervalle \(\left]-1\;;\;7\right[\) est :</h4>""",
+      correctOptionId: 'id_2',
+      options: [
+        QuizOption('id_1', r"""<h4>\(|x-4|\lt3\)</h4>"""),
+        QuizOption('id_2', r"""<h4>\(|x-3|\lt4\)</h4>"""),
+        QuizOption('id_3', r"""<h4>\(|x-3|\leq4\)</h4>"""),
+      ],
+      explanation: r"""<h4>✅ Explication</h4>
+<p>\(\bullet\) Centre \(=\dfrac{-1+7}{2}=3\)</p>
+<p>\(\bullet\) Rayon \(=\dfrac{7-(-1)}{2}=4\)</p>
+<p>L'intervalle est ouvert, donc l'inégalité est stricte :</p>
+<p>\(x\in\left]-1\;;\;7\right[\iff|x-3|\lt4\)</p>""",
+    ),
+    QuizQuestion(
+      statement:
           r"""<h4>L'inéquation \(|x-2|\leq 3\) est équivalente à :</h4>""",
       correctOptionId: 'id_1',
       options: [

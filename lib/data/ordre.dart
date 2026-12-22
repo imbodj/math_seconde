@@ -31,7 +31,7 @@ List<Map<String, String>> getCours_ordre() {
     {
       'titre': """Centre et rayon d'un intervalle""",
       'contenu':
-          r"""<p><b>Compétences :</b> connaître, pour un intervalle borné, le centre et le rayon, l'inéquation associée et le système associé.</p>
+          r"""
 <h4>1) Centre et rayon</h4>
 <p>Soit \([a\;;\;b]\) un intervalle borné (avec \(a\lt b\)).</p>
 <p>\(\bullet\) Son <b>centre</b> est le milieu de ses extrémités : \(c=\dfrac{a+b}{2}\).</p>
@@ -48,7 +48,7 @@ List<Map<String, String>> getCours_ordre() {
 <p><b>Exemple 1 :</b> \([-2\;;\;3]\) a pour centre \(c=\dfrac{-2+3}{2}=\dfrac{1}{2}\) et pour rayon \(r=\dfrac{3-(-2)}{2}=\dfrac{5}{2}\).</p>
 <p>Inéquation associée : \(\left|x-\dfrac{1}{2}\right|\leq\dfrac{5}{2}\). Système associé : \(\begin{cases}x\geq-2\\x\leq3\end{cases}\)</p>
 <p><b>Exemple 2 :</b> \(\left]1\;;\;7\right[\) a pour centre \(c=4\) et pour rayon \(r=3\). Inéquation associée : \(|x-4|\lt3\).</p>
-<p><b>Exemple 3 :</b> \(|x-5|\leq2\iff x\in[5-2\;;\;5+2]=[3\;;\;7]\).</p>
+<p><b>Exemple 3 :</b> \(|x-5|\leq2\iff x\in[5-2\;;\;5+2]=[3\;;\;7]\)</p>
 <p><b>Remarque :</b> \(|2x-1|\leq5\iff2\left|x-\dfrac{1}{2}\right|\leq5\iff\left|x-\dfrac{1}{2}\right|\leq\dfrac{5}{2}\), donc \(S=[-2\;;\;3]\).</p>""",
     },
     {
@@ -123,7 +123,7 @@ List<Map<String, String>> getExos_ordre() {
     {
       'titre': """Exercice 1""",
       'contenu':
-          r"""<p>Pour chacun des intervalles ci-dessous, déterminer : le centre, le rayon et le système associé.</p>
+          r"""<p>Pour chacun des intervalles ci-dessous, déterminer : le centre, le rayon, le système associé et l'inéquation associée.</p>
 <p>\(a)\;\left[5\;;\;11\right]\)</p>
 <p>\(b)\;\left]-1\;;\;1\right[\)</p>
 <p>\(c)\;\left]-\sqrt{27}\;;\;-\sqrt{18}\right[\)</p>""",
@@ -138,7 +138,7 @@ List<Map<String, String>> getExos_ordre() {
 <p>\(\sqrt{27}=3\sqrt{3}\) et \(\sqrt{18}=3\sqrt{2}\)</p>
 <p>Centre : \(\dfrac{-3\sqrt{3}+(-3\sqrt{2})}{2}=\dfrac{-3(\sqrt{3}+\sqrt{2})}{2}\)</p>
 <p>Rayon : \(\dfrac{3\sqrt{3}-3\sqrt{2}}{2}=\dfrac{3(\sqrt{3}-\sqrt{2})}{2}\)</p>
-<p>Système : \(\begin{cases}x>-3\sqrt{3}\\x<-3\sqrt{2}\end{cases}\)</p>""",
+<p>Système : \(\begin{cases}x>-3\sqrt{3}\\x<-3\sqrt{2}\end{cases}\) équivalent à \(\left|x+\dfrac{3(\sqrt{3}+\sqrt{2})}{2}\right|\lt\dfrac{3(\sqrt{3}-\sqrt{2})}{2}\)</p>""",
     },
     {
       'titre': """Exercice 2""",
