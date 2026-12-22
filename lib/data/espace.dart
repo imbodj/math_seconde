@@ -8,7 +8,7 @@ List<Map<String, String>> getCours_espace() {
 <p>Une feuille de papier est plane : pour représenter un solide, on utilise la <b>perspective cavalière</b>. Ses règles sont les suivantes :</p>
 <p>\(\bullet\) Les <b>faces parallèles au plan de la feuille</b> (faces « de face ») sont dessinées en <b>vraie grandeur</b> : longueurs et angles sont conservés.</p>
 <p>\(\bullet\) Des <b>droites parallèles</b> de l'espace sont représentées par des <b>droites parallèles</b>.</p>
-<p>\(\bullet\) Le <b>milieu</b> d'un segment est représenté par le milieu du segment dessiné, et deux segments parallèles de même longueur ont des représentations de même longueur.</p>
+<p>\(\bullet\) Le <b>milieu</b> d'un segment est représenté par le milieu du segment dessiné, et deux segments de supports  parallèles de même longueur ont des représentations de même longueur.</p>
 <p>\(\bullet\) Les arêtes qui s'éloignent de l'observateur (les <b>fuyantes</b>) sont dessinées avec un <b>angle de fuite</b> \(\alpha\) (souvent \(30^\circ\) ou \(45^\circ\)) et leurs longueurs sont multipliées par un <b>coefficient de réduction</b> \(k\) (souvent \(\dfrac12\) ou \(0{,}7\)).</p>
 <p>\(\bullet\) Les arêtes <b>cachées</b> sont dessinées en <b>pointillés</b>, les arêtes visibles en traits pleins.</p>
 <p><b>Attention :</b> en dehors des faces de face, les longueurs et les angles ne sont pas respectés sur le dessin. Un angle droit de l'espace n'est pas forcément dessiné droit.</p>

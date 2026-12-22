@@ -104,7 +104,7 @@ List<QuizQuestion> getQuizPolynome() {
           r"""<h4>\(P(x)=2x^3-3x^2+1\). En utilisant Horner pour diviser par \((x-1)\), le quotient est :</h4>""",
       correctOptionId: 'id_3',
       options: [
-        QuizOption('id_1', r"""<h4>\(2x^2-x-1\)</h4>"""),
+        QuizOption('id_1', r"""<h4>\(2x^2-x+1\)</h4>"""),
         QuizOption('id_2', r"""<h4>\(2x^2+x+1\)</h4>"""),
         QuizOption('id_3', r"""<h4>\(2x^2-x-1\)</h4>"""),
       ],

@@ -49,14 +49,15 @@ List<QuizQuestion> getQuizOrdre() {
       statement: r"""<h4>L'arrondi d'ordre 2 de \(3{,}14159...\) est :</h4>""",
       correctOptionId: 'id_2',
       options: [
-        QuizOption('id_1', r"""<h4>\(3{,}14\)</h4>"""),
+        QuizOption('id_1', r"""<h4>\(3{,}142\)</h4>"""),
         QuizOption('id_2', r"""<h4>\(3{,}14\)</h4>"""),
         QuizOption('id_3', r"""<h4>\(3{,}15\)</h4>"""),
       ],
       explanation: r"""<h4>✅ Explication</h4>
 <p>L'arrondi d'ordre 2 regarde la 3ème décimale : \(3{,}14\mathbf{1}59\)</p>
 <p>Comme \(1<5\), on arrondit <b>par défaut</b> : \(\boxed{3{,}14}\)</p>
-<p>On arrondit par excès uniquement si la décimale suivante est \(\geq5\).</p>""",
+<p>On arrondit par excès uniquement si la décimale suivante est \(\geq5\).</p>
+<p>⚠️ \(3{,}142\) est l'arrondi d'ordre <b>3</b> (trois décimales), et \(3{,}15\) serait faux car \(1\lt5\).</p>""",
     ),
     QuizQuestion(
       statement:
@@ -160,27 +161,29 @@ List<QuizQuestion> getQuizOrdre() {
       statement: r"""<h4>L'ensemble solution de \(|2x-1|\leq5\) est :</h4>""",
       correctOptionId: 'id_3',
       options: [
-        QuizOption('id_1', r"""<h4>\([-2\;;\;3]\)</h4>"""),
+        QuizOption('id_1', r"""<h4>\([-4\;;\;6]\)</h4>"""),
         QuizOption('id_2', r"""<h4>\([-3\;;\;2]\)</h4>"""),
         QuizOption('id_3', r"""<h4>\([-2\;;\;3]\)</h4>"""),
       ],
       explanation: r"""<h4>✅ Explication</h4>
 <p>\(|2x-1|\leq5 \iff -5\leq2x-1\leq5 \iff -4\leq2x\leq6 \iff -2\leq x\leq3\)</p>
-<p>\(\iff x\in\boxed{[-2\;;\;3]}\)</p>""",
+<p>\(\iff x\in\boxed{[-2\;;\;3]}\)</p>
+<p>⚠️ \([-4\;;\;6]\) s'obtient en oubliant de diviser par \(2\) à la dernière étape.</p>""",
     ),
     QuizQuestion(
       statement:
           r"""<h4>L'incertitude absolue de la valeur approchée \(x'=3{,}5\) pour \(x\in[3{,}2\;;\;3{,}8]\) est :</h4>""",
       correctOptionId: 'id_2',
       options: [
-        QuizOption('id_1', r"""<h4>\(0{,}3\)</h4>"""),
+        QuizOption('id_1', r"""<h4>\(\dfrac{0{,}3}{3{,}5}\approx0{,}09\)</h4>"""),
         QuizOption('id_2', r"""<h4>\(0{,}3\)</h4>"""),
         QuizOption('id_3', r"""<h4>\(0{,}6\)</h4>"""),
       ],
       explanation: r"""<h4>✅ Explication</h4>
 <p>La valeur approchée est le centre : \(x'=\dfrac{3{,}2+3{,}8}{2}=3{,}5\)</p>
 <p>L'incertitude absolue est le rayon : \(\Delta x=\dfrac{3{,}8-3{,}2}{2}=\dfrac{0{,}6}{2}=\boxed{0{,}3}\)</p>
-<p>On écrit alors \(x=3{,}5\pm0{,}3\).</p>""",
+<p>On écrit alors \(x=3{,}5\pm0{,}3\).</p>
+<p>⚠️ \(0{,}6\) est la <b>longueur</b> de l'intervalle, et \(\dfrac{0{,}3}{3{,}5}\approx0{,}09\) est l'incertitude <b>relative</b> (environ \(9\,\%\)), pas l'incertitude absolue.</p>""",
     ),
     QuizQuestion(
       statement:

@@ -221,6 +221,21 @@ h4 mjx-container {
 
 }
 
+/* ── MathJax en ligne : vraie ligne de base, sans marge (hors titres) ──
+   La règle générale « svg » (figures) ne doit pas s'appliquer aux formules. */
+mjx-container:not([display="true"]):not(h3 *):not(h4 *) {
+  display: inline !important;
+  vertical-align: baseline !important;
+  margin: 0 !important;
+  line-height: normal !important;
+}
+mjx-container:not([display="true"]):not(h3 *):not(h4 *) > svg {
+  display: inline !important;
+  margin: 0 !important;
+  max-width: 100% !important;
+  height: auto !important;
+}
+
 /* ── MathJax display ── */
 mjx-container[display="true"] {
 display: block !important;

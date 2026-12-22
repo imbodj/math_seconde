@@ -21,7 +21,7 @@ List<QuizQuestion> getQuizEquation() {
       statement: r"""<h4>Le discriminant du trinôme \(2x^2-3x+1\) est :</h4>""",
       correctOptionId: 'id_2',
       options: [
-        QuizOption('id_1', r"""<h4>\(\Delta=1\)</h4>"""),
+        QuizOption('id_1', r"""<h4>\(\Delta=-1\)</h4>"""),
         QuizOption('id_2', r"""<h4>\(\Delta=1\)</h4>"""),
         QuizOption('id_3', r"""<h4>\(\Delta=17\)</h4>"""),
       ],
@@ -124,7 +124,7 @@ List<QuizQuestion> getQuizEquation() {
       statement: r"""<h4>La factorisation de \(2x^2+x-1\) est :</h4>""",
       correctOptionId: 'id_2',
       options: [
-        QuizOption('id_1', r"""<h4>\((2x-1)(x+1)\)</h4>"""),
+        QuizOption('id_1', r"""<h4>\((2x+1)(x-1)\)</h4>"""),
         QuizOption('id_2', r"""<h4>\((2x-1)(x+1)\)</h4>"""),
         QuizOption('id_3', r"""<h4>\((x+1)(x-\frac{1}{2})\)</h4>"""),
       ],
