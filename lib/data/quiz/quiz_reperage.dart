@@ -173,20 +173,7 @@ List<QuizQuestion> getQuizReperage() {
 <p>De même : \(y_B=2b-y_A\)</p>
 <p>C'est utile pour trouver le symétrique d'un point par rapport à un autre.</p>""",
     ),
-    QuizQuestion(
-      statement:
-          r"""<h4>L'équation d'un cercle de centre \(O(0,0)\) et de rayon \(5\) est :</h4>""",
-      correctOptionId: 'id_2',
-      options: [
-        QuizOption('id_1', r"""<h4>\(x+y=5\)</h4>"""),
-        QuizOption('id_2', r"""<h4>\(x^2+y^2=25\)</h4>"""),
-        QuizOption('id_3', r"""<h4>\(x^2+y^2=5\)</h4>"""),
-      ],
-      explanation: r"""<h4>✅ Explication</h4>
-<p>Un cercle de centre \(\Omega(a,b)\) et de rayon \(R\) a pour équation :</p>
-<p>\((x-a)^2+(y-b)^2=R^2\)</p>
-<p>Ici \(\Omega=(0,0)\) et \(R=5\) : \(\boxed{x^2+y^2=25}\)</p>""",
-    ),
+  
     QuizQuestion(
       statement: r"""<h4>La droite d'équation \(x=3\) est :</h4>""",
       correctOptionId: 'id_1',
@@ -201,6 +188,37 @@ List<QuizQuestion> getQuizReperage() {
 <p>L'équation \(x=3\) ne dépend pas de \(y\) → c'est une droite <b>verticale</b> passant par \((3,0)\).</p>
 <p>\(\bullet\) \(y=k\) → droite horizontale</p>
 <p>\(\bullet\) \(x=k\) → droite verticale (pente non définie)</p>""",
+    ),
+        QuizQuestion(
+      statement:
+          r"""<h4>Une représentation paramétrique de la droite passant par \(A(1\;;\;-2)\) et de vecteur directeur \(\overrightarrow{u}(3\;;\;5)\) est :</h4>""",
+      correctOptionId: 'id_3',
+      options: [
+        QuizOption('id_1', r"""<h4>\(\begin{cases}x=3+t\\y=5-2t\end{cases}\;(t\in\mathbb{R})\)</h4>"""),
+        QuizOption('id_2', r"""<h4>\(\begin{cases}x=1+5t\\y=-2+3t\end{cases}\;(t\in\mathbb{R})\)</h4>"""),
+        QuizOption('id_3', r"""<h4>\(\begin{cases}x=1+3t\\y=-2+5t\end{cases}\;(t\in\mathbb{R})\)</h4>"""),
+      ],
+      explanation: r"""<h4>✅ Explication</h4>
+<p>Une représentation paramétrique de la droite passant par \(A(x_0\;;\;y_0)\) et de vecteur directeur \(\overrightarrow{u}(a\;;\;b)\) est :</p>
+<p>\(\begin{cases}x=x_0+at\\y=y_0+bt\end{cases}\)</p>
+<p>Ici \(x_0=1\), \(y_0=-2\), \(a=3\) et \(b=5\).</p>
+<p>\(\boxed{\begin{cases}x=1+3t\\y=-2+5t\end{cases}}\)</p>
+<p>Le point \(A\) donne les termes constants, le vecteur \(\overrightarrow{u}\) donne les coefficients de \(t\).</p>""",
+    ),
+    QuizQuestion(
+      statement:
+          r"""<h4>Une droite a pour représentation paramétrique \(\begin{cases}x=-1+2t\\y=3-t\end{cases}\;(t\in\mathbb{R})\). Un vecteur directeur de cette droite est :</h4>""",
+      correctOptionId: 'id_1',
+      options: [
+        QuizOption('id_1', r"""<h4>\(\overrightarrow{u}(2\;;\;-1)\)</h4>"""),
+        QuizOption('id_2', r"""<h4>\(\overrightarrow{u}(-1\;;\;3)\)</h4>"""),
+        QuizOption('id_3', r"""<h4>\(\overrightarrow{u}(2\;;\;1)\)</h4>"""),
+      ],
+      explanation: r"""<h4>✅ Explication</h4>
+<p>Dans \(\begin{cases}x=x_0+at\\y=y_0+bt\end{cases}\), le vecteur directeur est \(\overrightarrow{u}(a\;;\;b)\) : ce sont les coefficients de \(t\).</p>
+<p>Ici \(x=-1+2t\) donne \(a=2\), et \(y=3-t=3+(-1)t\) donne \(b=-1\).</p>
+<p>\(\boxed{\overrightarrow{u}(2\;;\;-1)}\)</p>
+<p>Attention : \((-1\;;\;3)\) donne les coordonnées d'un point de la droite (pour \(t=0\)), pas son vecteur directeur.</p>""",
     ),
   ];
 }

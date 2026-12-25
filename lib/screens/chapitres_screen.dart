@@ -29,11 +29,11 @@ const List<Map<String, dynamic>> rubriques = [
 const List<Map<String, dynamic>> chapitres = [
   // ── Activités numériques ──
   {'rubrique': 'Activités numériques', 'titre': 'Calcul dans ℝ', 'id': 'calcul', 'icone': Icons.calculate_outlined, 'couleur': Color(0xFF1565C0)},
-  {'rubrique': 'Activités numériques', 'titre': 'Ordre dans ℝ', 'id': 'ordre', 'icone': Icons.sort, 'couleur': Color(0xFFE65100)},
-  {'rubrique': 'Activités numériques', 'titre': 'Fonctions numériques', 'id': 'fonction', 'icone': Icons.show_chart, 'couleur': Color(0xFF00695C)},
-  {'rubrique': 'Activités numériques', 'titre': 'Équations et inéquations', 'id': 'equation', 'icone': Icons.functions_outlined, 'couleur': Color(0xFF6A1B9A)},
+  {'rubrique': 'Activités numériques', 'titre': 'Intervalles et calcul approché', 'id': 'ordre', 'icone': Icons.sort, 'couleur': Color(0xFFE65100)},
+  {'rubrique': 'Activités numériques', 'titre': 'Équations et inéquations du 2nd dregré', 'id': 'equation', 'icone': Icons.functions_outlined, 'couleur': Color(0xFF6A1B9A)},
   {'rubrique': 'Activités numériques', 'titre': 'Systèmes', 'id': 'systeme', 'icone': Icons.device_hub, 'couleur': Color(0xFF4527A0)},
-  {'rubrique': 'Activités numériques', 'titre': 'Polynômes', 'id': 'polynome', 'icone': Icons.timeline, 'couleur': Color(0xFFC62828)},
+  {'rubrique': 'Activités numériques', 'titre': 'Polynômes et fractions rationnelles', 'id': 'polynome', 'icone': Icons.timeline, 'couleur': Color(0xFFC62828)},
+   {'rubrique': 'Activités numériques', 'titre': 'Fonctions numériques', 'id': 'fonction', 'icone': Icons.show_chart, 'couleur': Color(0xFF00695C)},
   // ── Géométrie plane ──
   {'rubrique': 'Géométrie plane', 'titre': 'Vecteurs et barycentre', 'id': 'vecteur', 'icone': Icons.arrow_forward, 'couleur': Color(0xFF558B2F)},
   {'rubrique': 'Géométrie plane', 'titre': 'Repérage cartésien', 'id': 'reperage', 'icone': Icons.grid_on, 'couleur': Color(0xFF00838F)},

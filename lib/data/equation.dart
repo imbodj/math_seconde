@@ -12,7 +12,7 @@ List<Map<String, String>> getCours_equation() {
 <p>\(\bullet \; -y^2+\sqrt{3}y \;:\; a = -1 \;,\; b= \sqrt{3} \;,\; c= 0\)</p>
 <h4>  Définition </h4>
 <p>\(a\left[\left(x+\dfrac{b}{2a}\right)^2-\dfrac{b^2 -4ac}{4a^2} \right]\) est la forme canonique de \(ax^2+bx+c\).</p>
-<p><b>Exemple :</b></p>
+<p><b> Méthode sur un exemple :</b></p>
 <p>Déterminons la forme canonique de \(2x^2-3x+5\).</p>
 <p>\(2x^2-3x+5 =2\left(x^2 -\dfrac{3}{2}x+\dfrac{5}{2}\right)\)</p>
 <p>Or \(x^2 -\dfrac{3}{2}x=\left(x-\dfrac{3}{4}\right)^2-\dfrac{9}{16}\)</p>
@@ -25,8 +25,7 @@ List<Map<String, String>> getCours_equation() {
     {
       'titre': """Résolution d'une équation du second degré""",
       'contenu': r"""<h4>Définition</h4>
-<p>On appelle équation du second degré à une inconnue toute équation qui peut s'écrire :</p>
-<p>\(ax^2+bx+c=0\)</p>
+<p>On appelle équation du second degré à une inconnue toute équation qui peut s'écrire : \(\; ax^2+bx+c=0\)</p>
 <p>où \(a\), \(b\) et \(c\) sont des réels avec \(a\neq 0\).</p>
 <h4>Méthode</h4>
 <p>Pour résoudre l'équation \(ax^2+bx+c=0\) :</p>
@@ -42,42 +41,67 @@ List<Map<String, String>> getCours_equation() {
 <p>L'équation admet deux solutions :</p>
 <p>\(x_1=\dfrac{3+\sqrt{25}}{4}=\dfrac{3+5}{4}=2\) et \(x_2=\dfrac{3-5}{4}=-\dfrac{1}{2}\)</p>
 <p>Donc \(S=\left\{-\dfrac{1}{2}\;;\;2\right\}\).</p>
-<p><b>Exemple 2</b> \((\Delta = 0)\): Résoudre \(x^2-6x+9=0\)</p><br>
+<p><b>Exemple 2</b> \((\Delta = 0)\): Résoudre \(x^2-6x+9=0\)</p>
 <p>On a \(a=1\), \(b=-6\), \(c=9\).</p>
 <p>\(\Delta=(-6)^2-4\times 1\times 9=36-36=0\)</p>
 <p>L'équation admet une unique solution : \(x_0=-\dfrac{-6}{2}=3\)</p>
-<p>Donc \(S=\{3\}\).</p><br>
+<p>Donc \(S=\{3\}\).</p>
 <p><b>Exemple 3</b> \((\Delta < 0)\): Résoudre \(x^2+x+1=0\)</p>
 <p>On a \(a=1\), \(b=1\), \(c=1\).</p>
 <p>\(\Delta=1^2-4\times 1\times 1=1-4=-3 < 0\)</p>
-<p>L'équation n'admet pas de solution réelle. Donc \(S=\emptyset\).</p>""",
+<p>L'équation n'admet pas de solution réelle. Donc \(S=\emptyset\).</p>
+<h4>Trouver deux nombres connaissant leur somme et leur produit</h4>
+<p><b>Problème :</b> on cherche deux réels \(x_1\) et \(x_2\) dont on connaît la somme \(S=x_1+x_2\) et le produit \(P=x_1x_2\).</p>
+<p><b>Idée :</b> si \(x_1\) et \(x_2\) sont ces deux nombres, alors</p>
+<p>\((X-x_1)(X-x_2)=X^2-(x_1+x_2)X+x_1x_2=X^2-SX+P\)</p>
+<p>Les nombres \(x_1\) et \(x_2\) sont donc les solutions de l'équation \(X^2-SX+P=0\).</p>
+<p><b>Propriété :</b> les deux nombres de somme \(S\) et de produit \(P\) existent si et seulement si l'équation \(X^2-SX+P=0\) a des solutions. Ces solutions sont alors les deux nombres cherchés.</p>
+<p><b>Méthode :</b></p>
+<p><b>1)</b> On écrit l'équation \(X^2-SX+P=0\) (attention au signe : \(-S\) devant \(X\), et \(+P\)).</p>
+<p><b>2)</b> On calcule le discriminant \(\Delta=S^2-4P\).</p>
+<p><b>3)</b> Si \(\Delta\lt0\), il n'y a pas de solution : de tels nombres n'existent pas. Si \(\Delta\geq0\), on calcule les solutions \(X=\dfrac{S\pm\sqrt{\Delta}}{2}\).</p>
+<p><b>4)</b> On vérifie que la somme vaut \(S\) et que le produit vaut \(P\).</p>
+<h4>Exemples</h4>
+<p><b>Exemple 1 :</b> trouver deux nombres de somme \(7\) et de produit \(12\).</p>
+<p>On résout \(X^2-7X+12=0\). \(\Delta=49-48=1\), donc \(X=\dfrac{7-1}{2}=3\) ou \(X=\dfrac{7+1}{2}=4\).</p>
+<p>Les nombres sont \(3\) et \(4\). Vérification : \(3+4=7\) ✓ et \(3\times4=12\) ✓</p>
+<p><b>Exemple 2 :</b> trouver deux nombres de somme \(5\) et de produit \(-6\).</p>
+<p>On résout \(X^2-5X-6=0\). \(\Delta=25+24=49\), donc \(X=\dfrac{5-7}{2}=-1\) ou \(X=\dfrac{5+7}{2}=6\).</p>
+<p>Les nombres sont \(-1\) et \(6\). Vérification : \(-1+6=5\) ✓ et \((-1)\times6=-6\) ✓</p>
+<p><b>Exemple 3 :</b> existe-t-il deux nombres de somme \(2\) et de produit \(5\) ?</p>
+<p>On étudie \(X^2-2X+5=0\). \(\Delta=4-20=-16\lt0\) : l'équation n'a pas de solution.</p>
+<p>Il n'existe donc pas deux réels de somme \(2\) et de produit \(5\).</p>
+<p><b>Exemple 4 (problème) :</b> un terrain rectangulaire a un périmètre de \(28\) m et une aire de \(40\) m². Quelles sont ses dimensions ?</p>
+<p>Soient \(L\) et \(l\) la longueur et la largeur. Le demi-périmètre donne \(L+l=14\) et l'aire donne \(L\times l=40\).</p>
+<p>On résout \(X^2-14X+40=0\). \(\Delta=196-160=36\), donc \(X=\dfrac{14-6}{2}=4\) ou \(X=\dfrac{14+6}{2}=10\).</p>
+<p>Le terrain mesure \(10\) m de long et \(4\) m de large. Vérification : \(2\times(10+4)=28\) ✓ et \(10\times4=40\) ✓</p>""",
     },
     {
       'titre': """Factorisation de ax²+bx+c""",
       'contenu':
-          r"""<p>Soit le trinôme du second degré \(T=ax^2+bx+c\).</p><br>
-<p>\(\bullet\) Si \(\Delta < 0\) alors on ne peut pas factoriser \(T\).</p><br>
+          r"""<p>Soit le trinôme du second degré \(T=ax^2+bx+c\).</p>
+<p>\(\bullet\) Si \(\Delta < 0\) alors on ne peut pas factoriser \(T\).</p>
 <p>\(\bullet\) Si \(\Delta = 0\) alors \(T\) admet une seule racine \(-\dfrac{b}{2a}\)</p>
-<p>et on a \(T= a\left(x+\dfrac{b}{2a}\right)^2\)</p><br>
+<p>et on a \(T= a\left(x+\dfrac{b}{2a}\right)^2\)</p>
 <p>\(\bullet\) Si \(\Delta > 0\) alors \(T\) admet deux racines distinctes \(x_1\) et \(x_2\)</p>
 <p>et on a \(T=a(x-x_1)(x-x_2)\)</p>""",
     },
     {
       'titre': """Signe de ax²+bx+c""",
       'contenu':
-          r"""<p>Soit le trinôme du second degré \(T=ax^2+bx+c\).</p><br>
-<p>\(\bullet\) Si \(\Delta < 0\) alors \(T\) est du signe de \(a\) pour tout \(x\in\mathbb{R}\).</p><br>
+          r"""<p>Soit le trinôme du second degré \(T=ax^2+bx+c\).</p>
+<p>\(\bullet\) Si \(\Delta < 0\) alors \(T\) est du signe de \(a\) pour tout \(x\in\mathbb{R}\).</p>
 <p>\(\begin{array}{|c|ccc|}\hline
 x & -\infty \qquad\qquad & \quad\quad & \qquad\qquad +\infty \\\hline
 T & & \text{signe de } a & \\\hline
-\end{array}\)</p><br>
-<p>\(\bullet\) Si \(\Delta = 0\) alors \(T\) est du signe de \(a\) et s'annule en \(-\dfrac{b}{2a}\).</p><br>
+\end{array}\)</p>
+<p>\(\bullet\) Si \(\Delta = 0\) alors \(T\) est du signe de \(a\) et s'annule en \(-\dfrac{b}{2a}\).</p>
 <p>\(\begin{array}{|c|ccc|}\hline
 x & -\infty \qquad\qquad & \quad -\tfrac{b}{2a} \quad & \qquad\qquad +\infty \\\hline
 T & \text{signe de } a & 0 & \text{signe de } a \\\hline
-\end{array}\)</p><br>
+\end{array}\)</p>
 <p>\(\bullet\) Si \(\Delta > 0\) alors \(T\) est du signe de \(a\) à l'extérieur des racines</p>
-<p>et du signe de \({-a}\) à l'intérieur des racines.</p><br>
+<p>et du signe de \({-a}\) à l'intérieur des racines.</p>
 <p>\(\begin{array}{|c|ccc|}\hline
 x & -\infty \qquad\qquad x_1 & \quad\quad & x_2 \qquad\qquad +\infty \\\hline
 T & \text{signe de } a & \text{signe de } {-a} & \text{signe de } a \\\hline
@@ -91,33 +115,45 @@ List<Map<String, String>> getExos_equation() {
     {
       'titre': """Exercice 1""",
       'contenu':
-          r"""<p> Mettre sous forme canonique les trinômes ci-dessous en déduire une factorisation.</p><br>
-<p> \(A = -3x^2 + 4x - 1\) </p><br>
-<p>\(B = \dfrac{t^2}{5} -5t -1\) </p><br>
-<p> \(C = 2v^2 + v - \dfrac{3}{2}\) </p><br>
-<p> \(D= \sqrt{8}u^2 +14u -\sqrt{8}\) </p>""",
+          r"""<p> Mettre sous forme canonique les trinômes ci-dessous en déduire une factorisation.</p>
+<p> \(A = -3x^2 + 4x - 1\) </p>
+<p>\(B = \dfrac{t^2}{5} -5t -1\) </p>
+<p> \(C = 2v^2 + v - \dfrac{3}{2}\) </p>
+<p> \(D= \sqrt{8}u^2 +14u -\sqrt{8}\) </p>
+<p>\(E=3x^2+6x+2\)</p>""",
       'corrige': r"""<h4>Corrigé Exercice 1</h4>
 <p><b>A)</b> \(A=-3x^2+4x-1\)</p>
-<p>\(=-3\left(x^2-\dfrac{4}{3}x+\dfrac{1}{3}\right)=-3\left[\left(x-\dfrac{2}{3}\right)^2-\dfrac{4}{9}+\dfrac{1}{3}\right]\)</p>
-<p>\(=-3\left[\left(x-\dfrac{2}{3}\right)^2-\dfrac{1}{9}\right]\)</p>
+<p>\(=-3\left(x^2-\dfrac{4}{3}x+\dfrac{1}{3}\right)\)</p>
+<p>\(=-3\left[\left(x-\dfrac{2}{3}\right)^2-\dfrac{4}{9}+\dfrac{1}{3}\right]=-3\left[\left(x-\dfrac{2}{3}\right)^2-\dfrac{1}{9}\right]\)</p>
 <p>Forme canonique : \(\boxed{A=-3\left(x-\dfrac{2}{3}\right)^2+\dfrac{1}{3}}\)</p>
-<p>\(\Delta=16-12=4>0\) ; \(x_1=\dfrac{-4+2}{-6}=\dfrac{1}{3}\) ; \(x_2=\dfrac{-4-2}{-6}=1\)</p>
-<p>\(\boxed{A=-3\left(x-\dfrac{1}{3}\right)(x-1)}\)</p><br>
-<p><b>B)</b> \(B=\dfrac{t^2}{5}-5t-1=\dfrac{1}{5}(t^2-25t-5)\)</p>
+<p>Factorisation : \(\dfrac{1}{9}=\left(\dfrac{1}{3}\right)^2\), donc</p>
+<p>\(A=-3\left[\left(x-\dfrac{2}{3}\right)^2-\left(\dfrac{1}{3}\right)^2\right]=-3\left(x-\dfrac{2}{3}-\dfrac{1}{3}\right)\left(x-\dfrac{2}{3}+\dfrac{1}{3}\right)\)</p>
+<p>\(\boxed{A=-3\left(x-1\right)\left(x-\dfrac{1}{3}\right)}\)</p><br>
+<p><b>B)</b> \(B=\dfrac{t^2}{5}-5t-1=\dfrac{1}{5}\left(t^2-25t-5\right)\)</p>
 <p>\(=\dfrac{1}{5}\left[\left(t-\dfrac{25}{2}\right)^2-\dfrac{625}{4}-5\right]=\dfrac{1}{5}\left[\left(t-\dfrac{25}{2}\right)^2-\dfrac{645}{4}\right]\)</p>
 <p>Forme canonique : \(\boxed{B=\dfrac{1}{5}\left(t-\dfrac{25}{2}\right)^2-\dfrac{129}{4}}\)</p>
-<p>\(\Delta=625+\dfrac{4}{5}=\dfrac{3129}{5}\) ; les racines sont \(t_{1,2}=\dfrac{25\pm\sqrt{\frac{3129}{5}}}{2}\)</p><br>
-<p><b>C)</b> \(C=2v^2+v-\dfrac{3}{2}=2\left(v^2+\dfrac{v}{2}-\dfrac{3}{4}\right)=2\left[\left(v+\dfrac{1}{4}\right)^2-\dfrac{1}{16}-\dfrac{3}{4}\right]\)</p>
-<p>\(=2\left[\left(v+\dfrac{1}{4}\right)^2-\dfrac{13}{16}\right]\)</p>
+<p>Factorisation : \(\dfrac{645}{4}=\left(\dfrac{\sqrt{645}}{2}\right)^2\), donc</p>
+<p>\(B=\dfrac{1}{5}\left(t-\dfrac{25}{2}-\dfrac{\sqrt{645}}{2}\right)\left(t-\dfrac{25}{2}+\dfrac{\sqrt{645}}{2}\right)\)</p>
+<p>\(\boxed{B=\dfrac{1}{5}\left(t-\dfrac{25+\sqrt{645}}{2}\right)\left(t-\dfrac{25-\sqrt{645}}{2}\right)}\)</p><br>
+<p><b>C)</b> \(C=2v^2+v-\dfrac{3}{2}=2\left(v^2+\dfrac{1}{2}v-\dfrac{3}{4}\right)\)</p>
+<p>\(=2\left[\left(v+\dfrac{1}{4}\right)^2-\dfrac{1}{16}-\dfrac{3}{4}\right]=2\left[\left(v+\dfrac{1}{4}\right)^2-\dfrac{13}{16}\right]\)</p>
 <p>Forme canonique : \(\boxed{C=2\left(v+\dfrac{1}{4}\right)^2-\dfrac{13}{8}}\)</p>
-<p>\(\Delta=1+12=13\) ; \(v_1=\dfrac{-1+\sqrt{13}}{4}\) ; \(v_2=\dfrac{-1-\sqrt{13}}{4}\)</p>
+<p>Factorisation : \(\dfrac{13}{16}=\left(\dfrac{\sqrt{13}}{4}\right)^2\), donc</p>
+<p>\(C=2\left(v+\dfrac{1}{4}-\dfrac{\sqrt{13}}{4}\right)\left(v+\dfrac{1}{4}+\dfrac{\sqrt{13}}{4}\right)\)</p>
 <p>\(\boxed{C=2\left(v-\dfrac{-1+\sqrt{13}}{4}\right)\left(v-\dfrac{-1-\sqrt{13}}{4}\right)}\)</p><br>
-<p><b>D)</b> \(D=\sqrt{8}u^2+14u-\sqrt{8}=2\sqrt{2}u^2+14u-2\sqrt{2}\)</p>
-<p>\(\Delta=196+4\times2\sqrt{2}\times2\sqrt{2}=196+64=260\)</p>
-<p>\(u_1=\dfrac{-14+\sqrt{260}}{4\sqrt{2}}=\dfrac{-14+2\sqrt{65}}{4\sqrt{2}}\) ; \(u_2=\dfrac{-14-2\sqrt{65}}{4\sqrt{2}}\)</p>
-<p>On remarque que \(u=\dfrac{\sqrt{2}}{2}\) est racine évidente :</p>
-<p>\(D=2\sqrt{2}\left(u-\dfrac{\sqrt{2}}{2}\right)\left(u+\dfrac{1}{\sqrt{2}}\cdot\dfrac{?}{?}\right)\)...</p>
-<p>Par Horner ou identification : \(\boxed{D=2\sqrt{2}\left(u-\dfrac{\sqrt{2}}{2}\right)\left(u+\dfrac{\sqrt{2}}{2}\cdot k\right)}\) avec les racines ci-dessus.</p>""",
+<p><b>D)</b> \(D=\sqrt{8}u^2+14u-\sqrt{8}\) avec \(\sqrt{8}=2\sqrt{2}\).</p>
+<p>\(D=2\sqrt{2}\left(u^2+\dfrac{14}{2\sqrt{2}}u-1\right)=2\sqrt{2}\left(u^2+\dfrac{7\sqrt{2}}{2}u-1\right)\)</p>
+<p>La moitié du coefficient de \(u\) est \(\dfrac{7\sqrt{2}}{4}\), et son carré vaut \(\dfrac{49\times2}{16}=\dfrac{49}{8}\).</p>
+<p>\(D=2\sqrt{2}\left[\left(u+\dfrac{7\sqrt{2}}{4}\right)^2-\dfrac{49}{8}-1\right]=2\sqrt{2}\left[\left(u+\dfrac{7\sqrt{2}}{4}\right)^2-\dfrac{57}{8}\right]\)</p>
+<p>Forme canonique : \(\boxed{D=2\sqrt{2}\left(u+\dfrac{7\sqrt{2}}{4}\right)^2-\dfrac{57\sqrt{2}}{4}}\)</p>
+<p>Factorisation : \(\dfrac{57}{8}=\dfrac{114}{16}=\left(\dfrac{\sqrt{114}}{4}\right)^2\), donc</p>
+<p>\(D=2\sqrt{2}\left(u+\dfrac{7\sqrt{2}}{4}-\dfrac{\sqrt{114}}{4}\right)\left(u+\dfrac{7\sqrt{2}}{4}+\dfrac{\sqrt{114}}{4}\right)\)</p>
+<p>\(\boxed{D=2\sqrt{2}\left(u-\dfrac{-7\sqrt{2}+\sqrt{114}}{4}\right)\left(u-\dfrac{-7\sqrt{2}-\sqrt{114}}{4}\right)}\)</p><br>
+<p><b>E)</b> \(E=3x^2+6x+2=3\left(x^2+2x\right)+2\)</p>
+<p>\(=3\left[(x+1)^2-1\right]+2=3(x+1)^2-1\)</p>
+<p>Forme canonique : \(\boxed{E=3(x+1)^2-1}\)</p>
+<p>Factorisation : \(E=3\left[(x+1)^2-\dfrac{1}{3}\right]\) et \(\dfrac{1}{3}=\left(\dfrac{\sqrt{3}}{3}\right)^2\), donc</p>
+<p>\(\boxed{E=3\left(x+1-\dfrac{\sqrt{3}}{3}\right)\left(x+1+\dfrac{\sqrt{3}}{3}\right)}\)</p>""",
     },
     {
       'titre': """Exercice 2""",
@@ -324,8 +360,43 @@ List<Map<String, String>> getExos_equation() {
 <p>Si \(x+y=-4\) et \(x-y=-6\) : \(x=-5, y=1\)</p>
 <p>\(\boxed{(x,y)\in\{(5,-1),(-1,5),(1,-5),(-5,1)\}}\)</p>""",
     },
+        {
+      'titre': """Exercice 7""",
+      'contenu':
+          r"""<p>Résoudre dans \(\mathbb{R}\) chacune des équations suivantes, en se ramenant à une équation du second degré :</p>
+<p>\(1)\) \(x^4-5x^2+4=0\)</p>
+<p>\(2)\) \(\dfrac{1}{x-1}+\dfrac{3}{x+1}=2\)</p>
+<p>\(3)\) \((x^2+x)^2-8(x^2+x)+12=0\)</p>
+<p>\(4)\) \(x^2-3|x|-4=0\)</p>""",
+      'corrige': r"""<h4>Corrigé Exercice 7</h4>
+<p><b>1) Équation bicarrée : changement de variable \(X=x^2\).</b></p>
+<p>On pose \(X=x^2\) (avec \(X\geq0\)). L'équation devient \(X^2-5X+4=0\).</p>
+<p>\(\Delta=25-16=9\), donc \(X=\dfrac{5-3}{2}=1\) ou \(X=\dfrac{5+3}{2}=4\). Les deux valeurs sont positives.</p>
+<p>\(x^2=1\iff x=-1\) ou \(x=1\) ; \(x^2=4\iff x=-2\) ou \(x=2\).</p>
+<p>\(\boxed{S=\{-2\;;\;-1\;;\;1\;;\;2\}}\)</p><br>
+<p><b>2) Équation avec fractions : on réduit au même dénominateur.</b></p>
+<p>Valeurs interdites : \(x=1\) et \(x=-1\). L'équation est définie pour \(x\in\mathbb{R}\setminus\{-1\;;\;1\}\).</p>
+<p>\(\dfrac{(x+1)+3(x-1)}{(x-1)(x+1)}=2\iff4x-2=2(x^2-1)\iff2x^2-4x=0\iff2x(x-2)=0\)</p>
+<p>Donc \(x=0\) ou \(x=2\). Ces deux valeurs sont autorisées.</p>
+<p>\(\boxed{S=\{0\;;\;2\}}\)</p>
+<p>Vérification : pour \(x=2\), \(1+1=2\) ✓ ; pour \(x=0\), \(-1+3=2\) ✓</p><br>
+<p><b>3) Changement de variable \(X=x^2+x\).</b></p>
+<p>On pose \(X=x^2+x\). L'équation devient \(X^2-8X+12=0\).</p>
+<p>\(\Delta=64-48=16\), donc \(X=\dfrac{8-4}{2}=2\) ou \(X=\dfrac{8+4}{2}=6\).</p>
+<p>On revient à \(x\) :</p>
+<p>\(\bullet\) \(x^2+x=2\iff x^2+x-2=0\). \(\Delta=1+8=9\), donc \(x=\dfrac{-1-3}{2}=-2\) ou \(x=\dfrac{-1+3}{2}=1\).</p>
+<p>\(\bullet\) \(x^2+x=6\iff x^2+x-6=0\). \(\Delta=1+24=25\), donc \(x=\dfrac{-1-5}{2}=-3\) ou \(x=\dfrac{-1+5}{2}=2\).</p>
+<p>\(\boxed{S=\{-3\;;\;-2\;;\;1\;;\;2\}}\)</p>
+<p>Vérification pour \(x=2\) : \(x^2+x=6\), puis \(36-48+12=0\) ✓</p><br>
+<p><b>4) Équation avec valeur absolue : changement de variable \(X=|x|\).</b></p>
+<p>On a \(x^2=|x|^2\). On pose \(X=|x|\) (avec \(X\geq0\)) : \(X^2-3X-4=0\).</p>
+<p>\(\Delta=9+16=25\), donc \(X=\dfrac{3-5}{2}=-1\) ou \(X=\dfrac{3+5}{2}=4\).</p>
+<p>\(X=-1\) est rejeté car \(X\geq0\). Reste \(|x|=4\iff x=-4\) ou \(x=4\).</p>
+<p>\(\boxed{S=\{-4\;;\;4\}}\)</p>
+<p>Vérification pour \(x=4\) : \(16-12-4=0\) ✓</p>""",
+    },
     {
-      'titre': """Exercice 7 (Problèmes)""",
+      'titre': """Exercice 8 (Problèmes)""",
       'contenu':
           r"""<p>  <b>1) </b> Un jardin rectangulaire a pour périmètre 52 m et pour aire 160 m\(^2\) . Déterminer la longueur et la largeur
 de ce jardin. </p><br> 
@@ -352,7 +423,7 @@ calculer son périmètre.</p><br>
 <p>\(\boxed{x\approx6{,}91\%}\)</p>""",
     },
     {
-      'titre': """Exercice 8""",
+      'titre': """Exercice 9""",
       'contenu':
           r"""<p>  Discuter suivant les valeurs du paramètre réel \(m\) le nombre de solutions des équations suivantes.</p><br>   
        <p>  \(1)\  x^2 -2x + 3m=0\).</p><br>
@@ -384,7 +455,7 @@ calculer son périmètre.</p><br>
     },
     
     {
-      'titre': """Exercice 9""",
+      'titre': """Exercice 10""",
       'contenu': r"""<p>Lors d’une visite d’entreprise, les élèves d’une classe de Première scientifique ont été informés que le coût de production de \(q\) objets, frais d’entretien compris, est donné en milliers de francs CFA par :</p>
 
 <p>\[

@@ -10,7 +10,7 @@ List<Map<String, String>> getCours_polynome() {
 <p>\(\bullet\) On appelle <b>polynôme</b> une somme finie de monômes.</p>
 <h4>Exemples</h4>
 <p>\(\bullet \; -4x^3\) est un monôme de coefficient \(-4\) et de degré \(3\).</p>
-<p>\(\bullet \; 2x^4+3x^3-x^2+x+7\) est un polynôme de 5 monômes. Son degré est \(4\).</p>
+<p>\(\bullet \; 2x^4+3x^3-x^2+x+7\) est un polynôme de 5 monômes. Son degré est \(4\)</p>
 <p>\(\bullet\) Le degré d'un polynôme est égal à celui de son monôme de plus haut degré.</p>
 <p>Si \(P\) est un polynôme de degré \(n\) on note \(\deg P=n\).</p>
 <h4>Différentes écritures d'un polynôme</h4>
@@ -34,20 +34,24 @@ List<Map<String, String>> getCours_polynome() {
       'titre': """Racines d'un polynôme et factorisation""",
       'contenu': r"""<h4>Définition</h4>
 <p>On appelle <b>racine</b> ou <b>zéro</b> d'un polynôme \(P\) tout réel \(\alpha\) tel que \(P(\alpha)=0\).</p>
-<p>Autrement dit, \(\alpha\) est solution de l'équation \(P(x)=0\).</p><br>
-<p>Exemple : les racines de \(P(x)=5(x-1)(x+3)(x-2)\) sont \(-3\), \(1\) et \(2\).</p>
+<p>Autrement dit, \(\alpha\) est solution de l'équation \(P(x)=0\).</p>
+<p>Exemple : soit \(P(x)=5x^3-35x+30\).</p>
+<p>\(P(-3)=5\times(-27)-35\times(-3)+30=-135+105+30=0\)</p>
+<p>\(P(1)=5\times1-35\times1+30=5-35+30=0\)</p>
+<p>\(P(2)=5\times8-35\times2+30=40-70+30=0\)</p>
+<p>Donc \(-3\), \(1\) et \(2\) sont des racines de \(P(x)\).</p>
 <h4>Factorisation d'un polynôme</h4>
 <h4>Théorème</h4>
 <p>Si un polynôme \(P\) de degré \(n\) a une racine \(\alpha\) alors :</p>
 <p>\(P(x)=(x-\alpha)Q(x)\) où \(Q(x)\) est un polynôme de degré \(n-1\).</p>
-<p><b>NB :</b> \(\alpha\) est une racine de \(P(x) \iff P(x)\) est divisible par \((x-\alpha)\).</p>
+<p><b>NB :</b> \(\alpha\) est une racine de \(P(x) \iff P(x)\) est  factorisable (ou divisible)  par \((x-\alpha)\).</p>
 <h4>Méthode</h4>
 <p>Il existe trois méthodes pour déterminer le polynôme quotient \(Q(x)\) :</p>
 <p>\(\bullet\) identification des coefficients,</p>
 <p>\(\bullet\) division euclidienne,</p>
 <p>\(\bullet\) méthode de Horner.</p>
 <h4>Exemple — identification des coefficients</h4>
-<p>\(-1\) est racine de \(P(x)=2x^3-x^2+11x-14\).</p>
+<p>\(-1\) est une racine de \(P(x)=2x^3-x^2+11x-14\).</p>
 <p>Donc il existe \(Q\) de degré \(2\) tel que :</p>
 <p>\(P(x)=(x+1)(ax^2+bx+c)=ax^3+(a+b)x^2+(b+c)x+c\)</p>
 <p>Par identification des coefficients :</p>
@@ -57,7 +61,7 @@ List<Map<String, String>> getCours_polynome() {
     },
     {
       'titre': """Division euclidienne""",
-      'contenu': r"""<h4>Division euclidienne d'un polynôme par \((x-a)\)</h4>
+      'contenu': r"""<h4>Division euclidienne d'un polynôme par (x-a)</h4>
 <p><b>Exemple :</b></p>
 <p>\(1\) est une racine de \(P(x)=x^3-6x^2+11x-6\).</p>
 <p>Donc \(P(x)\) est divisible par \((x-1)\).</p>
@@ -65,10 +69,18 @@ List<Map<String, String>> getCours_polynome() {
 <p>\(\begin{array}{rrrr|l} x^3 & -6x^2 & +11x & -6 & x-1 \\\hline -x^3 & +x^2 & & & x^2-5x+6 \\ & -5x^2 & +11x & -6 & \\ & +5x^2 & -5x & & \\ & & +6x & -6 & \\ & & -6x & +6 & \\ & & 0 & 0 & \end{array}\)</p>
 <p>Conclusion : \(P(x)=(x-1)(x^2-5x+6)\)</p>
 <h4>Méthode de Horner</h4>
-<p>\(\qquad\begin{array}{|c|r|r|r|r|} & x^3 & x^2 & x^1 & x^0 \\\hline & 1 & -6 & 11 & -6 \\\hline {\color{red}1} & \downarrow & 1 & -5 & 6 \\\hline & 1 & -5 & 6 & {\color{blue}0} \end{array}\)</p>
+<p>\(\qquad\begin{array}{|c|r|r|r|r|} \hline & 1 & -6 & 11 & -6 \\\hline {\color{red}1} & \downarrow & 1 & -5 & 6 \\\hline & 1 & -5 & 6 & {\color{blue}0} \\\hline\end{array}\)</p>
 <p><b>Remarques :</b></p>
 <p>\(\bullet\) Si \(P(x)\) est divisible par \(Q(x)\) alors les racines de \(Q(x)\) sont aussi celles de \(P(x)\).</p>
-<p>\(\bullet\) Si \(P(x)\) a pour racines \(a\) et \(b\) alors il est divisible par \((x-a)(x-b)\).</p>""",
+<p>\(\bullet\) Si \(P(x)\) a pour racines \(a\) et \(b\) alors il est divisible par \((x-a)(x-b)\).</p>
+<h4>Théorème</h4>
+<p>Soit \(P(x)=a_nx^n+\cdots+a_1x+a_0\) un polynôme de degré \(n\) (avec \(a_n\neq0\)).</p>
+<p>Si \(P\) admet \(n\) racines distinctes \(x_1\), \(x_2\), \(\ldots\), \(x_n\), alors pour tout réel \(x\) :</p>
+<p>\(P(x)=a_n(x-x_1)(x-x_2)\cdots(x-x_n)\)</p>
+<p>où \(a_n\) est le coefficient du terme de plus haut degré.</p>
+<h4>Exemple</h4>
+<p>Soit \(P(x)=5x^3-35x+30\), de degré \(3\) et de coefficient dominant \(a_3=5\).</p>
+<p>Or \(-3\), \(1\) et \(2\) sont des racines de \(P(x)\). On a bien \(P(x)=5(x+3)(x-1)(x-2)\).</p>""",
     },
     {
       'titre': """Notion de fraction rationnelle""",
@@ -78,18 +90,92 @@ List<Map<String, String>> getCours_polynome() {
 <h4>Exemple</h4>
 <p>\(f(x)=\dfrac{2x^3+5x^2+3x+2}{x^2+x-2}\)</p>
 <h4>Condition d'existence</h4>
-<p>Soit \(f(x)=\dfrac{P(x)}{Q(x)}\) une fraction rationnelle.</p>
-<p>\(f(x)\) existe si et seulement si \(Q(x)\neq 0\).</p>
-<p>L'ensemble des réels pour lesquels \(f(x)\) existe est appelé domaine de définition de \(f\), noté \(D_f\).</p><br>
+<p>Une <b>fraction rationnelle</b> est une fraction dont le numérateur et le dénominateur sont des polynômes : \(f(x)=\dfrac{P(x)}{Q(x)}\).</p>
+<p> \(f(x)\) existe si et seulement si le dénominateur n'est pas nul : \(Q(x)\neq0\).</p>
+<p>Les valeurs de \(x\) qui annulent \(Q(x)\) sont appelées <b>valeurs interdites</b>.</p>
+<p>L'ensemble de tous les réels pour lesquels \(f(x)\) existe s'appelle le <b>domaine de définition</b> de \(f\). On le note \(D_f\).</p>
+<p>\(D_f=\mathbb{R}\) privé des valeurs interdites.</p>
+<p><b>Méthode :</b></p>
+<p><b>1)</b> On écrit l'équation \(Q(x)=0\).</p>
+<p><b>2)</b> On la résout : ses solutions sont les valeurs interdites.</p>
+<p><b>3)</b> On les retire de \(\mathbb{R}\).</p>
+<p><b>Exemple :</b> déterminer le domaine de définition de \(f(x)=\dfrac{2x+3}{x^2+x-2}\).</p>
+<p>On cherche les valeurs interdites : \(x^2+x-2=0\).</p>
+<p>On factorise : \(x^2+x-2=(x-1)(x+2)\).</p>
+<p>Un produit est nul si l'un de ses facteurs est nul : \(x-1=0\) ou \(x+2=0\), donc \(x=1\) ou \(x=-2\).</p>
+<p>Les valeurs interdites sont \(-2\) et \(1\).</p>
 <p>Dans l'exemple : \(D_f=\mathbb{R}\setminus\{-2\;;\;1\}\)</p>
 <h4>Simplification d'une fraction rationnelle</h4>
-<p>Simplifier \(f(x)=\dfrac{P(x)}{Q(x)}\) c'est l'écrire, pour tout \(x\in D_f\), sous la forme :</p>
-<p>\(f(x)=\dfrac{m(x)}{n(x)}\) où \(m(x)\) et \(n(x)\) divisent respectivement \(P(x)\) et \(Q(x)\).</p><br>
-<p>Dans l'exemple : \(f(x)=\dfrac{2x^2+x+1}{x-1}\)</p>
+<p>Une fraction rationnelle \(f(x)=\dfrac{A(x)}{B(x)}\) se simplifie lorsque \(A(x)\) et \(B(x)\) ont un facteur commun.</p>
+<p><b>Méthode :</b></p>
+<p><b>1)</b> On détermine l'ensemble de définition de \(f\) : les racines de \(B\) sont des valeurs interdites. On le fait <b>avant</b> de simplifier.</p>
+<p><b>2)</b> On factorise \(A(x)\) et \(B(x)\) (facteur commun, identités remarquables, trinôme, racine évidente puis division ou Hörner).</p>
+<p><b>3)</b> On simplifie les facteurs communs, valables pour \(x\) dans l'ensemble de définition.</p>
+<p><b>Propriété :</b> pour \(C(x)\neq0\), \(\dfrac{A(x)\,C(x)}{B(x)\,C(x)}=\dfrac{A(x)}{B(x)}\).</p>
+<p><b>Attention :</b> on simplifie des <b>facteurs</b> (des produits), jamais des termes d'une somme. Par exemple, \(\dfrac{x+3}{x+2}\) n'est pas égal à \(\dfrac{3}{2}\).</p>
+<p><b>Remarque :</b> après simplification, les valeurs interdites du départ restent interdites, même si elles ne figurent plus dans l'expression simplifiée.</p>
+<h4>Exemples</h4>
+<p><b>Exemple 1 :</b> simplifier \(f(x)=\dfrac{x^2-9}{x^2-x-6}\).</p>
+<p>\(x^2-x-6=(x-3)(x+2)\), donc \(x^2-x-6=0\iff x=3\) ou \(x=-2\) : \(D_f=\mathbb{R}\setminus\{-2\,;\,3\}\).</p>
+<p>\(x^2-9=(x-3)(x+3)\)</p>
+<p>\(f(x)=\dfrac{(x-3)(x+3)}{(x-3)(x+2)}=\dfrac{x+3}{x+2}\) pour \(x\neq-2\) et \(x\neq3\).</p>
+<p><b>Exemple 2 :</b> simplifier \(g(x)=\dfrac{x^3-x^2-4x+4}{x^2+x-2}\).</p>
+<p>Numérateur : \(x^3-x^2-4x+4=x^2(x-1)-4(x-1)=(x-1)(x^2-4)=(x-1)(x-2)(x+2)\)</p>
+<p>Dénominateur : \(x^2+x-2=(x-1)(x+2)\)</p>
+<p>Valeurs interdites : \(1\) et \(-2\), donc \(D_g=\mathbb{R}\setminus\{-2\,;\,1\}\).</p>
+<p>\(g(x)=\dfrac{(x-1)(x-2)(x+2)}{(x-1)(x+2)}=x-2\) pour \(x\neq1\) et \(x\neq-2\).</p>
+<p>Ici, la courbe de \(g\) est la droite d'équation \(y=x-2\) privée des points d'abscisses \(-2\) et \(1\).</p>
+<p><b>Exemple 3 :</b> simplifier \(h(x)=\dfrac{x^3-x}{x^2+2x+1}\)</p>
+<p>Numérateur : \(x^3-x=x(x^2-1)=x(x-1)(x+1)\)</p>
+<p>Dénominateur : \(x^2+2x+1=(x+1)^2\). La seule valeur interdite est \(-1\)</p>
+<p>\(h(x)=\dfrac{x(x-1)(x+1)}{(x+1)(x+1)}=\dfrac{x(x-1)}{x+1}\) pour \(x\neq-1\)</p>
+<!-- BLOC 1 : Décomposition (remplace l'ancien paragraphe) -->
 <h4>Décomposition d'une fraction rationnelle</h4>
-<p>Décomposer \(f(x)=\dfrac{A(x)}{B(x)}\) c'est l'écrire sous la forme :</p>
-<p>\(f(x)=Q(x)+\dfrac{R(x)}{B(x)}\) où \(\deg R(x)<\deg B(x)\).</p>
-<p>Dans l'exemple : \(f(x)=2x+3+\dfrac{4}{x-1}\)</p>""",
+<p>Soit \(f(x)=\dfrac{A(x)}{B(x)}\) une fraction rationnelle avec \(\deg A\geq\deg B\).</p>
+<p>La division euclidienne de \(A(x)\) par \(B(x)\) donne : \(A(x)=B(x)\,Q(x)+R(x)\) avec \(\deg R\lt\deg B\).</p>
+<p>En divisant les deux membres par \(B(x)\) (pour \(B(x)\neq0\)), on obtient :</p>
+<p>\(f(x)=\dfrac{A(x)}{B(x)}=Q(x)+\dfrac{R(x)}{B(x)}\) où \(\deg R(x)\lt\deg B(x)\).</p>
+<p><b>Méthode :</b> on divise \(A\) par \(B\) en cherchant les termes du quotient un par un, du plus haut degré au plus bas. On s'arrête quand le reste est de degré strictement inférieur à celui de \(B\).</p>
+<p><b>Exemple :</b> décomposer \(f(x)=\dfrac{2x^2+x+1}{x-1}\) pour \(x\neq1\).</p>
+<p>On pose la division euclidienne de \(2x^2+x+1\) par \(x-1\) :</p>
+<p>\(\begin{array}{rrr|l}
+2x^2 & +x & +1 & \underline{x-1\phantom{+3}}\\
+\underline{-2x^2} & \underline{+2x} & & 2x+3\\
+ & 3x & +1 & \\
+ & \underline{-3x} & \underline{+3} & \\
+ & & 4 &
+\end{array}\)</p>
+<p>\(\bullet\) Le reste \(4\) est de degré \(0\lt1=\deg(x-1)\) : on s'arrête.</p>
+<p>Le quotient est \(Q(x)=2x+3\) et le reste est \(R(x)=4\), donc :</p>
+<p>\(2x^2+x+1=(x-1)(2x+3)+4\)</p>
+<p>En divisant par \(x-1\) :</p>
+<p>On a : \(f(x)=2x+3+\dfrac{4}{x-1}\)</p>
+
+<!-- BLOC 2 : Étude du signe (nouveau paragraphe) -->
+<h4>Étude du signe d'une fraction rationnelle</h4>
+<p>Pour étudier le signe d'une fraction \(f(x)=\dfrac{N(x)}{D(x)}\) (par exemple \(N\) de degré \(3\) et \(D\) de degré \(2\)) :</p>
+<p><b>1)</b> On détermine l'ensemble de définition : les racines de \(D\) sont des valeurs interdites.</p>
+<p><b>2)</b> On factorise \(N\) et \(D\) en produits de facteurs </p>
+<p><b>3)</b> On dresse un tableau de signes : une ligne par facteur, et une dernière ligne pour \(f(x)\) obtenue par la règle des signes. On met \(0\) sous les racines de \(N\) et une double barre \(||\) sous les valeurs interdites (racines de \(D\)).</p>
+<p><b>4)</b> On lit le signe de \(f(x)\) et on en déduit les ensembles solutions.</p>
+<p><b>Exemple :</b> étudier le signe de \(f(x)=\dfrac{x^3-3x^2-x+3}{x^2-4}\).</p>
+<p>\(\bullet\) <b>Ensemble de définition :</b> \(x^2-4=0\iff x=-2\) ou \(x=2\), donc \(D_f=\mathbb{R}\setminus\{-2\,;\,2\}\).</p>
+<p>\(\bullet\) <b>Factorisation du numérateur :</b> on factorise par groupement, en s'arrêtant à un facteur du premier degré et un facteur du second degré.</p>
+<p>\(x^3-3x^2-x+3=x^2(x-3)-(x-3)\)</p>
+<p>\(=(x-3)(x^2-1)\)</p>
+<p>\(f(x)=\dfrac{(x-3)(x^2-1)}{x^2-4}\)</p>
+<p>\(\bullet\) <b>Signe de chaque facteur :</b></p>
+<p>\(x-3\) s'annule en \(3\) : négatif avant \(3\), positif après.</p>
+<p>\(x^2-1\) s'annule en \(-1\) et \(1\). Comme le coefficient de \(x^2\) est positif, il est positif à l'extérieur des racines et négatif entre elles.</p>
+<p>\(x^2-4\) s'annule en \(-2\) et \(2\). Pour la même raison, il est positif à l'extérieur des racines et négatif entre elles.</p>
+<p>\(\bullet\) <b>Tableau de signes :</b> les valeurs qui annulent un facteur, rangées dans l'ordre croissant, sont \(-2\;;\;-1\;;\;1\;;\;2\;;\;3\).</p>
+<svg viewBox="0 0 420 160" width="100%" xmlns="http://www.w3.org/2000/svg" style="display:block;max-width:420px;margin:8px auto;" role="img" aria-label="Tableau de signes de f"><rect x="0" y="0" width="420" height="160" fill="#ffffff" rx="8"/><path d="M0,8 Q0,0 8,0 H412 Q420,0 420,8 V32 H0 Z" fill="#E3EEFB"/><path d="M0,128 H420 V152 Q420,160 412,160 H8 Q0,160 0,152 Z" fill="#E8F5E9"/><rect x="0.6" y="0.6" width="418" height="158" fill="none" stroke="#64748b" stroke-width="1.2" rx="8"/><line x1="0" y1="32" x2="420" y2="32" stroke="#64748b" stroke-width="1"/><line x1="0" y1="64" x2="420" y2="64" stroke="#64748b" stroke-width="1"/><line x1="0" y1="96" x2="420" y2="96" stroke="#64748b" stroke-width="1"/><line x1="0" y1="128" x2="420" y2="128" stroke="#64748b" stroke-width="1"/><line x1="70" y1="0" x2="70" y2="160" stroke="#64748b" stroke-width="1.4"/><line x1="126.7" y1="0" x2="126.7" y2="160" stroke="#d5dde8" stroke-width="1"/><line x1="183.3" y1="0" x2="183.3" y2="160" stroke="#d5dde8" stroke-width="1"/><line x1="240.0" y1="0" x2="240.0" y2="160" stroke="#d5dde8" stroke-width="1"/><line x1="296.7" y1="0" x2="296.7" y2="160" stroke="#d5dde8" stroke-width="1"/><line x1="353.3" y1="0" x2="353.3" y2="160" stroke="#d5dde8" stroke-width="1"/><text x="35" y="21.0" font-family="Georgia,serif" font-size="15" font-style="italic" text-anchor="middle" fill="#111">x</text><text x="76.0" y="21.0" font-family="Georgia,serif" font-size="13" text-anchor="start" fill="#111">−∞</text><text x="406.0" y="21.0" font-family="Georgia,serif" font-size="13" text-anchor="end" fill="#111">+∞</text><line x1="126.7" y1="0" x2="126.7" y2="32" stroke="#475569" stroke-width="1.4"/><rect x="116.9" y="7.0" width="19.6" height="18" fill="#E3EEFB"/><text x="126.7" y="21.0" font-family="Georgia,serif" font-size="12.5" text-anchor="middle" fill="#111">−2</text><line x1="183.3" y1="0" x2="183.3" y2="32" stroke="#475569" stroke-width="1.4"/><rect x="173.5" y="7.0" width="19.6" height="18" fill="#E3EEFB"/><text x="183.3" y="21.0" font-family="Georgia,serif" font-size="12.5" text-anchor="middle" fill="#111">−1</text><line x1="240.0" y1="0" x2="240.0" y2="32" stroke="#475569" stroke-width="1.4"/><rect x="233.6" y="7.0" width="12.8" height="18" fill="#E3EEFB"/><text x="240.0" y="21.0" font-family="Georgia,serif" font-size="12.5" text-anchor="middle" fill="#111">1</text><line x1="296.7" y1="0" x2="296.7" y2="32" stroke="#475569" stroke-width="1.4"/><rect x="290.3" y="7.0" width="12.8" height="18" fill="#E3EEFB"/><text x="296.7" y="21.0" font-family="Georgia,serif" font-size="12.5" text-anchor="middle" fill="#111">2</text><line x1="353.3" y1="0" x2="353.3" y2="32" stroke="#475569" stroke-width="1.4"/><rect x="346.9" y="7.0" width="12.8" height="18" fill="#E3EEFB"/><text x="353.3" y="21.0" font-family="Georgia,serif" font-size="12.5" text-anchor="middle" fill="#111">3</text><text x="8" y="52.5" font-family="Georgia,serif" font-size="13.5" fill="#111">x − 3</text><text x="98.3" y="54.5" font-family="Georgia,serif" font-size="19" font-weight="bold" text-anchor="middle" fill="#C62828">−</text><text x="155.0" y="54.5" font-family="Georgia,serif" font-size="19" font-weight="bold" text-anchor="middle" fill="#C62828">−</text><text x="211.7" y="54.5" font-family="Georgia,serif" font-size="19" font-weight="bold" text-anchor="middle" fill="#C62828">−</text><text x="268.3" y="54.5" font-family="Georgia,serif" font-size="19" font-weight="bold" text-anchor="middle" fill="#C62828">−</text><text x="325.0" y="54.5" font-family="Georgia,serif" font-size="19" font-weight="bold" text-anchor="middle" fill="#C62828">−</text><text x="381.7" y="54.5" font-family="Georgia,serif" font-size="19" font-weight="bold" text-anchor="middle" fill="#2E7D32">+</text><line x1="126.7" y1="32" x2="126.7" y2="64" stroke="#475569" stroke-width="1.4"/><line x1="183.3" y1="32" x2="183.3" y2="64" stroke="#475569" stroke-width="1.4"/><line x1="240.0" y1="32" x2="240.0" y2="64" stroke="#475569" stroke-width="1.4"/><line x1="296.7" y1="32" x2="296.7" y2="64" stroke="#475569" stroke-width="1.4"/><line x1="353.3" y1="32" x2="353.3" y2="64" stroke="#475569" stroke-width="1.4"/><rect x="345.3" y="40.0" width="16" height="16" fill="#ffffff" rx="3"/><text x="353.3" y="52.5" font-family="Georgia,serif" font-size="13" text-anchor="middle" fill="#111">0</text><text x="8" y="84.5" font-family="Georgia,serif" font-size="13.5" fill="#111">x² − 1</text><text x="98.3" y="86.5" font-family="Georgia,serif" font-size="19" font-weight="bold" text-anchor="middle" fill="#2E7D32">+</text><text x="155.0" y="86.5" font-family="Georgia,serif" font-size="19" font-weight="bold" text-anchor="middle" fill="#2E7D32">+</text><text x="211.7" y="86.5" font-family="Georgia,serif" font-size="19" font-weight="bold" text-anchor="middle" fill="#C62828">−</text><text x="268.3" y="86.5" font-family="Georgia,serif" font-size="19" font-weight="bold" text-anchor="middle" fill="#2E7D32">+</text><text x="325.0" y="86.5" font-family="Georgia,serif" font-size="19" font-weight="bold" text-anchor="middle" fill="#2E7D32">+</text><text x="381.7" y="86.5" font-family="Georgia,serif" font-size="19" font-weight="bold" text-anchor="middle" fill="#2E7D32">+</text><line x1="126.7" y1="64" x2="126.7" y2="96" stroke="#475569" stroke-width="1.4"/><line x1="183.3" y1="64" x2="183.3" y2="96" stroke="#475569" stroke-width="1.4"/><rect x="175.3" y="72.0" width="16" height="16" fill="#ffffff" rx="3"/><text x="183.3" y="84.5" font-family="Georgia,serif" font-size="13" text-anchor="middle" fill="#111">0</text><line x1="240.0" y1="64" x2="240.0" y2="96" stroke="#475569" stroke-width="1.4"/><rect x="232.0" y="72.0" width="16" height="16" fill="#ffffff" rx="3"/><text x="240.0" y="84.5" font-family="Georgia,serif" font-size="13" text-anchor="middle" fill="#111">0</text><line x1="296.7" y1="64" x2="296.7" y2="96" stroke="#475569" stroke-width="1.4"/><line x1="353.3" y1="64" x2="353.3" y2="96" stroke="#475569" stroke-width="1.4"/><text x="8" y="116.5" font-family="Georgia,serif" font-size="13.5" fill="#111">x² − 4</text><text x="98.3" y="118.5" font-family="Georgia,serif" font-size="19" font-weight="bold" text-anchor="middle" fill="#2E7D32">+</text><text x="155.0" y="118.5" font-family="Georgia,serif" font-size="19" font-weight="bold" text-anchor="middle" fill="#C62828">−</text><text x="211.7" y="118.5" font-family="Georgia,serif" font-size="19" font-weight="bold" text-anchor="middle" fill="#C62828">−</text><text x="268.3" y="118.5" font-family="Georgia,serif" font-size="19" font-weight="bold" text-anchor="middle" fill="#C62828">−</text><text x="325.0" y="118.5" font-family="Georgia,serif" font-size="19" font-weight="bold" text-anchor="middle" fill="#2E7D32">+</text><text x="381.7" y="118.5" font-family="Georgia,serif" font-size="19" font-weight="bold" text-anchor="middle" fill="#2E7D32">+</text><line x1="126.7" y1="96" x2="126.7" y2="128" stroke="#475569" stroke-width="1.4"/><rect x="118.7" y="104.0" width="16" height="16" fill="#ffffff" rx="3"/><text x="126.7" y="116.5" font-family="Georgia,serif" font-size="13" text-anchor="middle" fill="#111">0</text><line x1="183.3" y1="96" x2="183.3" y2="128" stroke="#475569" stroke-width="1.4"/><line x1="240.0" y1="96" x2="240.0" y2="128" stroke="#475569" stroke-width="1.4"/><line x1="296.7" y1="96" x2="296.7" y2="128" stroke="#475569" stroke-width="1.4"/><rect x="288.7" y="104.0" width="16" height="16" fill="#ffffff" rx="3"/><text x="296.7" y="116.5" font-family="Georgia,serif" font-size="13" text-anchor="middle" fill="#111">0</text><line x1="353.3" y1="96" x2="353.3" y2="128" stroke="#475569" stroke-width="1.4"/><text x="8" y="148.5" font-family="Georgia,serif" font-size="13.5" fill="#111" font-weight="bold">f(x)</text><text x="98.3" y="150.5" font-family="Georgia,serif" font-size="19" font-weight="bold" text-anchor="middle" fill="#C62828">−</text><text x="155.0" y="150.5" font-family="Georgia,serif" font-size="19" font-weight="bold" text-anchor="middle" fill="#2E7D32">+</text><text x="211.7" y="150.5" font-family="Georgia,serif" font-size="19" font-weight="bold" text-anchor="middle" fill="#C62828">−</text><text x="268.3" y="150.5" font-family="Georgia,serif" font-size="19" font-weight="bold" text-anchor="middle" fill="#2E7D32">+</text><text x="325.0" y="150.5" font-family="Georgia,serif" font-size="19" font-weight="bold" text-anchor="middle" fill="#C62828">−</text><text x="381.7" y="150.5" font-family="Georgia,serif" font-size="19" font-weight="bold" text-anchor="middle" fill="#2E7D32">+</text><line x1="124.3" y1="128" x2="124.3" y2="160" stroke="#475569" stroke-width="1.4"/><line x1="129.1" y1="128" x2="129.1" y2="160" stroke="#475569" stroke-width="1.4"/><line x1="183.3" y1="128" x2="183.3" y2="160" stroke="#475569" stroke-width="1.4"/><rect x="175.3" y="136.0" width="16" height="16" fill="#E8F5E9" rx="3"/><text x="183.3" y="148.5" font-family="Georgia,serif" font-size="13" text-anchor="middle" fill="#111">0</text><line x1="240.0" y1="128" x2="240.0" y2="160" stroke="#475569" stroke-width="1.4"/><rect x="232.0" y="136.0" width="16" height="16" fill="#E8F5E9" rx="3"/><text x="240.0" y="148.5" font-family="Georgia,serif" font-size="13" text-anchor="middle" fill="#111">0</text><line x1="294.3" y1="128" x2="294.3" y2="160" stroke="#475569" stroke-width="1.4"/><line x1="299.1" y1="128" x2="299.1" y2="160" stroke="#475569" stroke-width="1.4"/><line x1="353.3" y1="128" x2="353.3" y2="160" stroke="#475569" stroke-width="1.4"/><rect x="345.3" y="136.0" width="16" height="16" fill="#E8F5E9" rx="3"/><text x="353.3" y="148.5" font-family="Georgia,serif" font-size="13" text-anchor="middle" fill="#111">0</text></svg>
+<p>\(\bullet\) <b>Conclusion :</b></p>
+<p>\(f(x)\gt0\iff x\in]-2\,;\,-1[\;\cup\;]1\,;\,2[\;\cup\;]3\,;\,+\infty[\)</p>
+<p>\(f(x)\geq0\iff x\in]-2\,;\,-1]\;\cup\;[1\,;\,2[\;\cup\;[3\,;\,+\infty[\)</p>
+<p>\(f(x)\lt0\iff x\in]-\infty\,;\,-2[\;\cup\;]-1\,;\,1[\;\cup\;]2\,;\,3[\)</p>
+<p>\(f(x)\leq0\iff x\in]-\infty\,;\,-2[\;\cup\;[-1\,;\,1]\;\cup\;]2\,;\,3]\)</p>
+<p><b>Remarque :</b> les valeurs interdites \(-2\) et \(2\) sont toujours exclues (crochets ouverts), même pour \(\geq\) et \(\leq\).</p>""",
     },
   ];
 }
@@ -100,8 +186,10 @@ List<Map<String, String>> getExos_polynome() {
       'titre': """Exercice 1""",
       'contenu': r"""<p>On considère le polynôme \(P(x)=-2x^3+x^2+x+3\)</p>
 <p>\(1)\) Vérifier que \(\dfrac{3}{2}\) est une racine de \(P(x)\)</p>
-<p>\(2)\) Résoudre dans \(\mathbb{R} \;:\; P(x)=0\)</p>
-<p>\(3)\) Résoudre dans \(\mathbb{R} \;:\; \dfrac{-2x^3+x^2+x+3}{x^2-3x+2}>0\)</p>""",
+<p>\(2)\) Factoriser \(\; P(x)\)</p>
+<p>\(3)\) Résoudre dans \(\mathbb{R} \;:\; P(x)=0\)</p>
+<p>\(4)\) Résoudre dans \(\mathbb{R} :\)</p>
+<p>  \( \dfrac{-2x^3+x^2+x+3}{x^2-3x+2}>0\)</p>""",
       'corrige': r"""<h4>Corrigé Exercice 1</h4>
 <p><b>1)</b> \(P\!\left(\dfrac{3}{2}\right)=-2\times\dfrac{27}{8}+\dfrac{9}{4}+\dfrac{3}{2}+3=-\dfrac{27}{4}+\dfrac{9}{4}+\dfrac{6}{4}+\dfrac{12}{4}=\dfrac{-27+9+6+12}{4}=\dfrac{0}{4}=0\) ✓</p>
 <p>Donc \(\dfrac{3}{2}\) est bien une racine de \(P(x)\).</p><br>
@@ -109,9 +197,9 @@ List<Map<String, String>> getExos_polynome() {
 <p>Par la méthode de Horner avec \(\alpha=\dfrac{3}{2}\) :</p>
 <p>\(\begin{array}{|c|r|r|r|r|} & -2 & 1 & 1 & 3 \\\hline \frac{3}{2} & \downarrow & -3 & -3 & -3 \\\hline & -2 & -2 & -2 & 0 \end{array}\)</p>
 <p>Donc \(P(x)=\left(x-\dfrac{3}{2}\right)(-2x^2-2x-2)=(2x-3)(-x^2-x-1)\)</p>
-<p>Discriminant de \(-x^2-x-1\) : \(\Delta=1-4=-3<0\) → pas de racine réelle.</p>
+<p> 3)  Discriminant de \(-x^2-x-1\) : \(\Delta=1-4=-3<0\) → pas de racine réelle.</p>
 <p>\(\boxed{S=\left\{\dfrac{3}{2}\right\}}\)</p><br>
-<p><b>3)</b> \(\dfrac{P(x)}{x^2-3x+2}>0\)</p>
+<p><b>4)</b> \(\dfrac{P(x)}{x^2-3x+2}>0\)</p>
 <p>\(x^2-3x+2=(x-1)(x-2)\) et \(P(x)=(2x-3)(-x^2-x-1)\)</p>
 <p>Comme \(-x^2-x-1<0\) toujours (\(\Delta<0\), \(a<0\)) :</p>
 <p>\(\dfrac{(2x-3)\times(\text{négatif})}{(x-1)(x-2)}>0 \iff \dfrac{2x-3}{(x-1)(x-2)}<0\)</p>
@@ -228,13 +316,13 @@ List<Map<String, String>> getExos_polynome() {
 <p>\(c)\) Déterminer \(a,b,c\) tels que \(\dfrac{P(x)}{x^2-1}=ax+b+\dfrac{c}{x^2-1}\)</p>""",
       'corrige': r"""<h4>Corrigé Exercice 5</h4>
 <p><b>1)</b> \(P(-1)=-3(-1)^3+2(-1)^2+3(-1)-2=3+2-3-2=0\) ✓</p>
-<p>Donc \(P(x)\) est divisible par \((x+1)\).</p><br>
+<p>Donc \(P(x)\) est divisible par \((x+1)\).</p>
 <p><b>2)</b> Par Horner avec \(\alpha=-1\) :</p>
 <p>\(\begin{array}{|c|r|r|r|r|} & -3 & 2 & 3 & -2 \\\hline -1 & \downarrow & 3 & -5 & 2 \\\hline & -3 & 5 & -2 & 0 \end{array}\)</p>
 <p>\(P(x)=(x+1)(-3x^2+5x-2)\)</p>
 <p>\(-3x^2+5x-2=0\) : \(\Delta=25-24=1\), \(x_1=1\), \(x_2=\dfrac{2}{3}\)</p>
 <p>\(-3x^2+5x-2=-3\left(x-1\right)\left(x-\dfrac{2}{3}\right)=-(3x-2)(x-1)\)</p>
-<p>\(\boxed{P(x)=-(x+1)(3x-2)(x-1)}\)</p><br>
+<p>\(\boxed{P(x)=-(x+1)(3x-2)(x-1)}\)</p>
 <p><b>3)</b> \(P(x)\geq0 \iff -(x+1)(3x-2)(x-1)\geq0\)</p>
 <p>Tableau de signes (le signe « \(-\) » devant le produit est déjà pris en compte dans la dernière ligne) :</p>
 <svg viewBox="0 0 372 160" width="100%" xmlns="http://www.w3.org/2000/svg" style="display:block;max-width:420px;margin:8px auto;" role="img" aria-label="Tableau de signes de P(x)"><rect x="0" y="0" width="372" height="160" fill="#ffffff" rx="8"/><path d="M0,8 Q0,0 8,0 H364 Q372,0 372,8 V32 H0 Z" fill="#E3EEFB"/><path d="M0,128 H372 V152 Q372,160 364,160 H8 Q0,160 0,152 Z" fill="#E8F5E9"/><rect x="0.6" y="0.6" width="370" height="158" fill="none" stroke="#64748b" stroke-width="1.2" rx="8"/><line x1="0" y1="32" x2="372" y2="32" stroke="#64748b" stroke-width="1"/><line x1="0" y1="64" x2="372" y2="64" stroke="#64748b" stroke-width="1"/><line x1="0" y1="96" x2="372" y2="96" stroke="#64748b" stroke-width="1"/><line x1="0" y1="128" x2="372" y2="128" stroke="#64748b" stroke-width="1"/><line x1="114" y1="0" x2="114" y2="160" stroke="#64748b" stroke-width="1.4"/><line x1="176.0" y1="0" x2="176.0" y2="160" stroke="#d5dde8" stroke-width="1"/><line x1="238.0" y1="0" x2="238.0" y2="160" stroke="#d5dde8" stroke-width="1"/><line x1="300.0" y1="0" x2="300.0" y2="160" stroke="#d5dde8" stroke-width="1"/><text x="57" y="21.0" font-family="Georgia,serif" font-size="15" font-style="italic" text-anchor="middle" fill="#111">x</text><text x="120.0" y="21.0" font-family="Georgia,serif" font-size="13" text-anchor="start" fill="#111">−∞</text><text x="358.0" y="21.0" font-family="Georgia,serif" font-size="13" text-anchor="end" fill="#111">+∞</text><line x1="176.0" y1="0" x2="176.0" y2="32" stroke="#475569" stroke-width="1.4"/><rect x="166.2" y="7.0" width="19.6" height="18" fill="#E3EEFB"/><text x="176.0" y="21.0" font-family="Georgia,serif" font-size="12.5" text-anchor="middle" fill="#111">−1</text><line x1="238.0" y1="0" x2="238.0" y2="32" stroke="#475569" stroke-width="1.4"/><rect x="224.8" y="7.0" width="26.4" height="18" fill="#E3EEFB"/><text x="238.0" y="21.0" font-family="Georgia,serif" font-size="12.5" text-anchor="middle" fill="#111">2/3</text><line x1="300.0" y1="0" x2="300.0" y2="32" stroke="#475569" stroke-width="1.4"/><rect x="293.6" y="7.0" width="12.8" height="18" fill="#E3EEFB"/><text x="300.0" y="21.0" font-family="Georgia,serif" font-size="12.5" text-anchor="middle" fill="#111">1</text><text x="8" y="52.5" font-family="Georgia,serif" font-size="13.5" fill="#111">x+1</text><text x="145.0" y="54.5" font-family="Georgia,serif" font-size="19" font-weight="bold" text-anchor="middle" fill="#C62828">−</text><text x="207.0" y="54.5" font-family="Georgia,serif" font-size="19" font-weight="bold" text-anchor="middle" fill="#2E7D32">+</text><text x="269.0" y="54.5" font-family="Georgia,serif" font-size="19" font-weight="bold" text-anchor="middle" fill="#2E7D32">+</text><text x="331.0" y="54.5" font-family="Georgia,serif" font-size="19" font-weight="bold" text-anchor="middle" fill="#2E7D32">+</text><line x1="176.0" y1="32" x2="176.0" y2="64" stroke="#475569" stroke-width="1.4"/><rect x="168.0" y="40.0" width="16" height="16" fill="#ffffff" rx="3"/><text x="176.0" y="52.5" font-family="Georgia,serif" font-size="13" text-anchor="middle" fill="#111">0</text><line x1="238.0" y1="32" x2="238.0" y2="64" stroke="#475569" stroke-width="1.4"/><line x1="300.0" y1="32" x2="300.0" y2="64" stroke="#475569" stroke-width="1.4"/><text x="8" y="84.5" font-family="Georgia,serif" font-size="13.5" fill="#111">3x−2</text><text x="145.0" y="86.5" font-family="Georgia,serif" font-size="19" font-weight="bold" text-anchor="middle" fill="#C62828">−</text><text x="207.0" y="86.5" font-family="Georgia,serif" font-size="19" font-weight="bold" text-anchor="middle" fill="#C62828">−</text><text x="269.0" y="86.5" font-family="Georgia,serif" font-size="19" font-weight="bold" text-anchor="middle" fill="#2E7D32">+</text><text x="331.0" y="86.5" font-family="Georgia,serif" font-size="19" font-weight="bold" text-anchor="middle" fill="#2E7D32">+</text><line x1="176.0" y1="64" x2="176.0" y2="96" stroke="#475569" stroke-width="1.4"/><line x1="238.0" y1="64" x2="238.0" y2="96" stroke="#475569" stroke-width="1.4"/><rect x="230.0" y="72.0" width="16" height="16" fill="#ffffff" rx="3"/><text x="238.0" y="84.5" font-family="Georgia,serif" font-size="13" text-anchor="middle" fill="#111">0</text><line x1="300.0" y1="64" x2="300.0" y2="96" stroke="#475569" stroke-width="1.4"/><text x="8" y="116.5" font-family="Georgia,serif" font-size="13.5" fill="#111">x−1</text><text x="145.0" y="118.5" font-family="Georgia,serif" font-size="19" font-weight="bold" text-anchor="middle" fill="#C62828">−</text><text x="207.0" y="118.5" font-family="Georgia,serif" font-size="19" font-weight="bold" text-anchor="middle" fill="#C62828">−</text><text x="269.0" y="118.5" font-family="Georgia,serif" font-size="19" font-weight="bold" text-anchor="middle" fill="#C62828">−</text><text x="331.0" y="118.5" font-family="Georgia,serif" font-size="19" font-weight="bold" text-anchor="middle" fill="#2E7D32">+</text><line x1="176.0" y1="96" x2="176.0" y2="128" stroke="#475569" stroke-width="1.4"/><line x1="238.0" y1="96" x2="238.0" y2="128" stroke="#475569" stroke-width="1.4"/><line x1="300.0" y1="96" x2="300.0" y2="128" stroke="#475569" stroke-width="1.4"/><rect x="292.0" y="104.0" width="16" height="16" fill="#ffffff" rx="3"/><text x="300.0" y="116.5" font-family="Georgia,serif" font-size="13" text-anchor="middle" fill="#111">0</text><text x="8" y="148.5" font-family="Georgia,serif" font-size="13.5" fill="#111" font-weight="bold">P(x)</text><text x="145.0" y="150.5" font-family="Georgia,serif" font-size="19" font-weight="bold" text-anchor="middle" fill="#2E7D32">+</text><text x="207.0" y="150.5" font-family="Georgia,serif" font-size="19" font-weight="bold" text-anchor="middle" fill="#C62828">−</text><text x="269.0" y="150.5" font-family="Georgia,serif" font-size="19" font-weight="bold" text-anchor="middle" fill="#2E7D32">+</text><text x="331.0" y="150.5" font-family="Georgia,serif" font-size="19" font-weight="bold" text-anchor="middle" fill="#C62828">−</text><line x1="176.0" y1="128" x2="176.0" y2="160" stroke="#475569" stroke-width="1.4"/><rect x="168.0" y="136.0" width="16" height="16" fill="#E8F5E9" rx="3"/><text x="176.0" y="148.5" font-family="Georgia,serif" font-size="13" text-anchor="middle" fill="#111">0</text><line x1="238.0" y1="128" x2="238.0" y2="160" stroke="#475569" stroke-width="1.4"/><rect x="230.0" y="136.0" width="16" height="16" fill="#E8F5E9" rx="3"/><text x="238.0" y="148.5" font-family="Georgia,serif" font-size="13" text-anchor="middle" fill="#111">0</text><line x1="300.0" y1="128" x2="300.0" y2="160" stroke="#475569" stroke-width="1.4"/><rect x="292.0" y="136.0" width="16" height="16" fill="#E8F5E9" rx="3"/><text x="300.0" y="148.5" font-family="Georgia,serif" font-size="13" text-anchor="middle" fill="#111">0</text></svg>
@@ -244,14 +332,14 @@ List<Map<String, String>> getExos_polynome() {
 <p>\(\boxed{f(x)=2-3x \text{ pour } x\notin\{-1\;;\;1\}}\)</p><br>
 <p><b>4b)</b> \(f(x)\geq0 \iff 2-3x\geq0 \iff x\leq\dfrac{2}{3}\)</p>
 <p>Tableau de signes (valeurs interdites : \(-1\) et \(1\)) :</p>
-<svg viewBox="0 0 372 128" width="100%" xmlns="http://www.w3.org/2000/svg" style="display:block;max-width:420px;margin:8px auto;" role="img" aria-label="Tableau de signes de f(x)"><rect x="0" y="0" width="372" height="128" fill="#ffffff" rx="8"/><path d="M0,8 Q0,0 8,0 H364 Q372,0 372,8 V32 H0 Z" fill="#E3EEFB"/><path d="M0,96 H372 V120 Q372,128 364,128 H8 Q0,128 0,120 Z" fill="#E8F5E9"/><rect x="0.6" y="0.6" width="370" height="126" fill="none" stroke="#64748b" stroke-width="1.2" rx="8"/><line x1="0" y1="32" x2="372" y2="32" stroke="#64748b" stroke-width="1"/><line x1="0" y1="64" x2="372" y2="64" stroke="#64748b" stroke-width="1"/><line x1="0" y1="96" x2="372" y2="96" stroke="#64748b" stroke-width="1"/><line x1="114" y1="0" x2="114" y2="128" stroke="#64748b" stroke-width="1.4"/><line x1="176.0" y1="0" x2="176.0" y2="128" stroke="#d5dde8" stroke-width="1"/><line x1="238.0" y1="0" x2="238.0" y2="128" stroke="#d5dde8" stroke-width="1"/><line x1="300.0" y1="0" x2="300.0" y2="128" stroke="#d5dde8" stroke-width="1"/><text x="57" y="21.0" font-family="Georgia,serif" font-size="15" font-style="italic" text-anchor="middle" fill="#111">x</text><text x="120.0" y="21.0" font-family="Georgia,serif" font-size="13" text-anchor="start" fill="#111">−∞</text><text x="358.0" y="21.0" font-family="Georgia,serif" font-size="13" text-anchor="end" fill="#111">+∞</text><line x1="176.0" y1="0" x2="176.0" y2="32" stroke="#475569" stroke-width="1.4"/><rect x="166.2" y="7.0" width="19.6" height="18" fill="#E3EEFB"/><text x="176.0" y="21.0" font-family="Georgia,serif" font-size="12.5" text-anchor="middle" fill="#111">−1</text><line x1="238.0" y1="0" x2="238.0" y2="32" stroke="#475569" stroke-width="1.4"/><rect x="224.8" y="7.0" width="26.4" height="18" fill="#E3EEFB"/><text x="238.0" y="21.0" font-family="Georgia,serif" font-size="12.5" text-anchor="middle" fill="#111">2/3</text><line x1="300.0" y1="0" x2="300.0" y2="32" stroke="#475569" stroke-width="1.4"/><rect x="293.6" y="7.0" width="12.8" height="18" fill="#E3EEFB"/><text x="300.0" y="21.0" font-family="Georgia,serif" font-size="12.5" text-anchor="middle" fill="#111">1</text><text x="8" y="52.5" font-family="Georgia,serif" font-size="13.5" fill="#111">P(x)</text><text x="145.0" y="54.5" font-family="Georgia,serif" font-size="19" font-weight="bold" text-anchor="middle" fill="#2E7D32">+</text><text x="207.0" y="54.5" font-family="Georgia,serif" font-size="19" font-weight="bold" text-anchor="middle" fill="#C62828">−</text><text x="269.0" y="54.5" font-family="Georgia,serif" font-size="19" font-weight="bold" text-anchor="middle" fill="#2E7D32">+</text><text x="331.0" y="54.5" font-family="Georgia,serif" font-size="19" font-weight="bold" text-anchor="middle" fill="#C62828">−</text><line x1="176.0" y1="32" x2="176.0" y2="64" stroke="#475569" stroke-width="1.4"/><rect x="168.0" y="40.0" width="16" height="16" fill="#ffffff" rx="3"/><text x="176.0" y="52.5" font-family="Georgia,serif" font-size="13" text-anchor="middle" fill="#111">0</text><line x1="238.0" y1="32" x2="238.0" y2="64" stroke="#475569" stroke-width="1.4"/><rect x="230.0" y="40.0" width="16" height="16" fill="#ffffff" rx="3"/><text x="238.0" y="52.5" font-family="Georgia,serif" font-size="13" text-anchor="middle" fill="#111">0</text><line x1="300.0" y1="32" x2="300.0" y2="64" stroke="#475569" stroke-width="1.4"/><rect x="292.0" y="40.0" width="16" height="16" fill="#ffffff" rx="3"/><text x="300.0" y="52.5" font-family="Georgia,serif" font-size="13" text-anchor="middle" fill="#111">0</text><text x="8" y="84.5" font-family="Georgia,serif" font-size="13.5" fill="#111">x²−1</text><text x="145.0" y="86.5" font-family="Georgia,serif" font-size="19" font-weight="bold" text-anchor="middle" fill="#2E7D32">+</text><text x="207.0" y="86.5" font-family="Georgia,serif" font-size="19" font-weight="bold" text-anchor="middle" fill="#C62828">−</text><text x="269.0" y="86.5" font-family="Georgia,serif" font-size="19" font-weight="bold" text-anchor="middle" fill="#C62828">−</text><text x="331.0" y="86.5" font-family="Georgia,serif" font-size="19" font-weight="bold" text-anchor="middle" fill="#2E7D32">+</text><line x1="176.0" y1="64" x2="176.0" y2="96" stroke="#475569" stroke-width="1.4"/><rect x="168.0" y="72.0" width="16" height="16" fill="#ffffff" rx="3"/><text x="176.0" y="84.5" font-family="Georgia,serif" font-size="13" text-anchor="middle" fill="#111">0</text><line x1="238.0" y1="64" x2="238.0" y2="96" stroke="#475569" stroke-width="1.4"/><line x1="300.0" y1="64" x2="300.0" y2="96" stroke="#475569" stroke-width="1.4"/><rect x="292.0" y="72.0" width="16" height="16" fill="#ffffff" rx="3"/><text x="300.0" y="84.5" font-family="Georgia,serif" font-size="13" text-anchor="middle" fill="#111">0</text><text x="8" y="116.5" font-family="Georgia,serif" font-size="13.5" fill="#111" font-weight="bold">f(x)</text><text x="145.0" y="118.5" font-family="Georgia,serif" font-size="19" font-weight="bold" text-anchor="middle" fill="#2E7D32">+</text><text x="207.0" y="118.5" font-family="Georgia,serif" font-size="19" font-weight="bold" text-anchor="middle" fill="#2E7D32">+</text><text x="269.0" y="118.5" font-family="Georgia,serif" font-size="19" font-weight="bold" text-anchor="middle" fill="#C62828">−</text><text x="331.0" y="118.5" font-family="Georgia,serif" font-size="19" font-weight="bold" text-anchor="middle" fill="#C62828">−</text><line x1="173.6" y1="96" x2="173.6" y2="128" stroke="#475569" stroke-width="1.4"/><line x1="178.4" y1="96" x2="178.4" y2="128" stroke="#475569" stroke-width="1.4"/><line x1="238.0" y1="96" x2="238.0" y2="128" stroke="#475569" stroke-width="1.4"/><rect x="230.0" y="104.0" width="16" height="16" fill="#E8F5E9" rx="3"/><text x="238.0" y="116.5" font-family="Georgia,serif" font-size="13" text-anchor="middle" fill="#111">0</text><line x1="297.6" y1="96" x2="297.6" y2="128" stroke="#475569" stroke-width="1.4"/><line x1="302.4" y1="96" x2="302.4" y2="128" stroke="#475569" stroke-width="1.4"/></svg>
-<p>\(\boxed{S=\left]-\infty\;;\;\dfrac{2}{3}\right]\setminus\{-1\}}\)</p><br>
+<svg viewBox="0 0 372 128" width="100%" xmlns="http://www.w3.org/2000/svg" style="display:block;max-width:420px;margin:8px auto;" role="img" aria-label="Tableau de signes de f(x)"><rect x="0" y="0" width="372" height="128" fill="#ffffff" rx="8"/><path d="M0,8 Q0,0 8,0 H364 Q372,0 372,8 V32 H0 Z" fill="#E3EEFB"/><path d="M0,96 H372 V120 Q372,128 364,128 H8 Q0,128 0,120 Z" fill="#E8F5E9"/><rect x="0.6" y="0.6" width="370" height="126" fill="none" stroke="#64748b" stroke-width="1.2" rx="8"/><line x1="0" y1="32" x2="372" y2="32" stroke="#64748b" stroke-width="1"/><line x1="0" y1="64" x2="372" y2="64" stroke="#64748b" stroke-width="1"/><line x1="0" y1="96" x2="372" y2="96" stroke="#64748b" stroke-width="1"/><line x1="114" y1="0" x2="114" y2="128" stroke="#64748b" stroke-width="1.4"/><line x1="176.0" y1="0" x2="176.0" y2="128" stroke="#d5dde8" stroke-width="1"/><line x1="238.0" y1="0" x2="238.0" y2="128" stroke="#d5dde8" stroke-width="1"/><line x1="300.0" y1="0" x2="300.0" y2="128" stroke="#d5dde8" stroke-width="1"/><text x="57" y="21.0" font-family="Georgia,serif" font-size="15" font-style="italic" text-anchor="middle" fill="#111">x</text><text x="120.0" y="21.0" font-family="Georgia,serif" font-size="13" text-anchor="start" fill="#111">−∞</text><text x="358.0" y="21.0" font-family="Georgia,serif" font-size="13" text-anchor="end" fill="#111">+∞</text><line x1="176.0" y1="0" x2="176.0" y2="32" stroke="#475569" stroke-width="1.4"/><rect x="166.2" y="7.0" width="19.6" height="18" fill="#E3EEFB"/><text x="176.0" y="21.0" font-family="Georgia,serif" font-size="12.5" text-anchor="middle" fill="#111">−1</text><line x1="238.0" y1="0" x2="238.0" y2="32" stroke="#475569" stroke-width="1.4"/><rect x="224.8" y="7.0" width="26.4" height="18" fill="#E3EEFB"/><text x="238.0" y="21.0" font-family="Georgia,serif" font-size="12.5" text-anchor="middle" fill="#111">2/3</text><line x1="300.0" y1="0" x2="300.0" y2="32" stroke="#475569" stroke-width="1.4"/><rect x="293.6" y="7.0" width="12.8" height="18" fill="#E3EEFB"/><text x="300.0" y="21.0" font-family="Georgia,serif" font-size="12.5" text-anchor="middle" fill="#111">1</text><text x="8" y="52.5" font-family="Georgia,serif" font-size="13.5" fill="#111">P(x)</text><text x="145.0" y="54.5" font-family="Georgia,serif" font-size="19" font-weight="bold" text-anchor="middle" fill="#2E7D32">+</text><text x="207.0" y="54.5" font-family="Georgia,serif" font-size="19" font-weight="bold" text-anchor="middle" fill="#C62828">−</text><text x="269.0" y="54.5" font-family="Georgia,serif" font-size="19" font-weight="bold" text-anchor="middle" fill="#2E7D32">+</text><text x="331.0" y="54.5" font-family="Georgia,serif" font-size="19" font-weight="bold" text-anchor="middle" fill="#C62828">−</text><line x1="176.0" y1="32" x2="176.0" y2="64" stroke="#475569" stroke-width="1.4"/><rect x="168.0" y="40.0" width="16" height="16" fill="#ffffff" rx="3"/><text x="176.0" y="52.5" font-family="Georgia,serif" font-size="13" text-anchor="middle" fill="#111">0</text><line x1="238.0" y1="32" x2="238.0" y2="64" stroke="#475569" stroke-width="1.4"/><rect x="230.0" y="40.0" width="16" height="16" fill="#ffffff" rx="3"/><text x="238.0" y="52.5" font-family="Georgia,serif" font-size="13" text-anchor="middle" fill="#111">0</text><line x1="300.0" y1="32" x2="300.0" y2="64" stroke="#475569" stroke-width="1.4"/><rect x="292.0" y="40.0" width="16" height="16" fill="#ffffff" rx="3"/><text x="300.0" y="52.5" font-family="Georgia,serif" font-size="13" text-anchor="middle" fill="#111">0</text><text x="8" y="84.5" font-family="Georgia,serif" font-size="13.5" fill="#111">x²−1</text><text x="145.0" y="86.5" font-family="Georgia,serif" font-size="19" font-weight="bold" text-anchor="middle" fill="#2E7D32">+</text><text x="207.0" y="86.5" font-family="Georgia,serif" font-size="19" font-weight="bold" text-anchor="middle" fill="#C62828">−</text><text x="269.0" y="86.5" font-family="Georgia,serif" font-size="19" font-weight="bold" text-anchor="middle" fill="#C62828">−</text><text x="331.0" y="86.5" font-family="Georgia,serif" font-size="19" font-weight="bold" text-anchor="middle" fill="#2E7D32">+</text><line x1="176.0" y1="64" x2="176.0" y2="96" stroke="#475569" stroke-width="1.4"/><rect x="168.0" y="72.0" width="16" height="16" fill="#ffffff" rx="3"/><text x="176.0" y="84.5" font-family="Georgia,serif" font-size="13" text-anchor="middle" fill="#111">0</text><line x1="238.0" y1="64" x2="238.0" y2="96" stroke="#475569" stroke-width="1.4"/><line x1="300.0" y1="64" x2="300.0" y2="96" stroke="#475569" stroke-width="1.4"/><rect x="292.0" y="72.0" width="16" height="16" fill="#ffffff" rx="3"/><text x="300.0" y="84.5" font-family="Georgia,serif" font-size="13" text-anchor="middle" fill="#111">0</text><text x="8" y="116.5" font-family="Georgia,serif" font-size="13.5" fill="#111" font-weight="bold">f(x)</text><text x="145.0" y="118.5" font-family="Georgia,serif" font-size="19" font-weight="bold" text-anchor="middle" fill="#2E7D32">+</text><text x="207.0" y="118.5" font-family="Georgia,serif" font-size="19" font-weight="bold" text-anchor="middle" fill="#2E7D32">+</text><text x="269.0" y="118.5" font-family="Georgia,serif" font-size="19" font-weight="bold" text-anchor="middle" fill="#C62828">−</text><text x="331.0" y="118.5" font-family="Georgia,serif" font-size="19" font-weight="bold" text-anchor="middle" fill="#C62828">−</text><line x1="173.6" y1="96" x2="173.6" y2="128" stroke="#475569" stroke-width="1.4"/><line x1="178.4" y1="96" x2="178.4" y2="128" stroke="#475569" stroke-width="1.4"/><line x1="238.0" y1="96" x2="238.0" y2="128" stroke="#475569" stroke-width="1.4"/><rect x="230.0" y="104.0" width="16" height="16" fill="#E8F5E9" rx="3"/><text x="238.0" y="116.5" font-family="Georgia,serif" font-size="13" text-anchor="middle" fill="#111">0</text><line x1="297.6" y1="96" x2="297.6" y2="128" stroke="#475569" stroke-width="1.4"/><line x1="302.4" y1="96" x2="302.4" y2="128" stroke="#475569" stroke-width="1.4"/></svg><br>
+<p>\(\boxed{S=\left]-\infty\;;\;\dfrac{2}{3}\right]\setminus\{-1\}}\)</p>
 <p><b>4c)</b> On cherche \(a,b,c\) tels que \(\dfrac{P(x)}{x^2-1}=ax+b+\dfrac{c}{x^2-1}\)</p>
 <p>\(P(x)=(ax+b)(x^2-1)+c=-3x^3+2x^2+3x-2\)</p>
 <p>\((ax+b)(x^2-1)=ax^3-ax+bx^2-b\)</p>
-<p>Identification : \(a=-3\), \(b=2\), \(-a+c=3 \implies c=3-3=0\), \(-b+0=-2\) ✓</p>
+<p>Identification : \(a=-3\), \(b=2\), \(-a+c=3 \implies c=3-3=0\), \(-b+0=-2\) </p>
 <p>\(\boxed{a=-3\;;\;b=2\;;\;c=0}\)</p>
-<p>Donc \(f(x)=-3x+2=2-3x\) ✓</p>""",
+<p>Donc \(f(x)=-3x+2=2-3x\) </p>""",
     },
     {
       'titre': """Exercice 6""",
@@ -263,20 +351,20 @@ List<Map<String, String>> getExos_polynome() {
 <p>\(b)\) Poser \(X=x+\dfrac{1}{x}\) puis résoudre \(6X^2+5X-50=0\)</p>
 <p>\(c)\) En déduire les solutions de (E)</p>""",
       'corrige': r"""<h4>Corrigé Exercice 6</h4>
-<p><b>1)</b> \(P(0)=6\neq0\) donc \(0\) n'est pas racine. ✓</p><br>
+<p><b>1)</b> \(P(0)=6\neq0\) donc \(0\) n'est pas racine.</p>
 <p><b>2)</b> Soit \(\alpha\neq0\) une racine : \(6\alpha^4+5\alpha^3-38\alpha^2+5\alpha+6=0\)</p>
 <p>On divise par \(\alpha^4\neq0\) :</p>
 <p>\(6+\dfrac{5}{\alpha}-\dfrac{38}{\alpha^2}+\dfrac{5}{\alpha^3}+\dfrac{6}{\alpha^4}=0\)</p>
 <p>\(\iff 6\left(\dfrac{1}{\alpha}\right)^4+5\left(\dfrac{1}{\alpha}\right)^3-38\left(\dfrac{1}{\alpha}\right)^2+5\left(\dfrac{1}{\alpha}\right)+6=0\)</p>
-<p>Donc \(\dfrac{1}{\alpha}\) est aussi racine de \(P(x)\). ✓</p><br>
+<p>Donc \(\dfrac{1}{\alpha}\) est aussi racine de \(P(x)\). ✓</p>
 <p><b>3a)</b> Pour \(x\neq0\), on divise (E) par \(x^2\) :</p>
 <p>\(6x^2+5x-38+\dfrac{5}{x}+\dfrac{6}{x^2}=0\)</p>
 <p>\(\iff 6\left(x^2+\dfrac{1}{x^2}\right)+5\left(x+\dfrac{1}{x}\right)-38=0\)</p>
 <p>Or \(X^2=\left(x+\dfrac{1}{x}\right)^2=x^2+2+\dfrac{1}{x^2}\) donc \(x^2+\dfrac{1}{x^2}=X^2-2\)</p>
-<p>\(\iff 6(X^2-2)+5X-38=0 \iff \boxed{6X^2+5X-50=0}\) ✓</p><br>
+<p>\(\iff 6(X^2-2)+5X-38=0 \iff \boxed{6X^2+5X-50=0}\) </p>
 <p><b>3b)</b> \(6X^2+5X-50=0\)</p>
 <p>\(\Delta=25+1200=1225=35^2\)</p>
-<p>\(X_1=\dfrac{-5+35}{12}=\dfrac{30}{12}=\dfrac{5}{2}\) et \(X_2=\dfrac{-5-35}{12}=\dfrac{-40}{12}=-\dfrac{10}{3}\)</p><br>
+<p>\(X_1=\dfrac{-5+35}{12}=\dfrac{30}{12}=\dfrac{5}{2}\) et \(X_2=\dfrac{-5-35}{12}=\dfrac{-40}{12}=-\dfrac{10}{3}\)</p>
 <p><b>3c)</b> Si \(X=\dfrac{5}{2}\) : \(x+\dfrac{1}{x}=\dfrac{5}{2} \iff 2x^2-5x+2=0\)</p>
 <p>\(\Delta=25-16=9\) ; \(x_1=2\) ; \(x_2=\dfrac{1}{2}\)</p>
 <p>Si \(X=-\dfrac{10}{3}\) : \(x+\dfrac{1}{x}=-\dfrac{10}{3} \iff 3x^2+10x+3=0\)</p>

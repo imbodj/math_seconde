@@ -229,5 +229,65 @@ List<QuizQuestion> getQuizOrdre() {
 <p>\(\dfrac{1}{2}\leq\dfrac{1}{a+1}\leq1\)</p>
 <p>Donc \(\dfrac{1}{a+1}\in\boxed{\left[\dfrac{1}{2}\;;\;1\right]}\)</p>""",
     ),
+        QuizQuestion(
+      statement:
+          r"""<h4>Un ordre de grandeur du réel \(x=0{,}00067\) est :</h4>""",
+      correctOptionId: 'id_2',
+      options: [
+        QuizOption('id_1', r"""<h4>\(6\times10^{-4}\)</h4>"""),
+        QuizOption('id_2', r"""<h4>\(7\times10^{-4}\)</h4>"""),
+        QuizOption('id_3', r"""<h4>\(7\times10^{-3}\)</h4>"""),
+      ],
+      explanation: r"""<h4>✅ Explication</h4>
+<p><b>Étape 1 : écriture scientifique.</b> \(0{,}00067=6{,}7\times10^{-4}\), avec \(a=6{,}7\) et \(p=-4\).</p>
+<p><b>Étape 2 : arrondi d'ordre 0 de \(a\).</b> \(6{,}7\) a pour premier chiffre après la virgule \(7\), qui est au moins \(5\) : on arrondit par excès, donc \(\alpha=7\).</p>
+<p><b>Étape 3 :</b> un ordre de grandeur de \(x\) est \(\alpha\times10^p\).</p>
+<p>\(\boxed{7\times10^{-4}}\)</p>
+<p>Attention : \(6\times10^{-4}\) est une troncature (on a coupé au lieu d'arrondir), et \(7\times10^{-3}\) a un mauvais exposant.</p>""",
+    ),
+        QuizQuestion(
+      statement:
+          r"""<h4>Soient \(x\), \(a\) deux réels et \(\varepsilon\gt0\). « \(a\) est une valeur approchée de \(x\) à \(\varepsilon\) près » signifie que :</h4>""",
+      correctOptionId: 'id_2',
+      options: [
+        QuizOption('id_1', r"""<h4>\(|x-a|\geq\varepsilon\)</h4>"""),
+        QuizOption('id_2', r"""<h4>\(|x-a|\leq\varepsilon\)</h4>"""),
+        QuizOption('id_3', r"""<h4>\(|x+a|\leq\varepsilon\)</h4>"""),
+      ],
+      explanation: r"""<h4>✅ Explication</h4>
+<p>\(a\) est une valeur approchée de \(x\) à \(\varepsilon\) près lorsque la distance entre \(x\) et \(a\) est au plus \(\varepsilon\) :</p>
+<p>\(\boxed{|x-a|\leq\varepsilon}\), c'est-à-dire \(a-\varepsilon\leq x\leq a+\varepsilon\).</p>
+<p>Exemple : \(3{,}14\) est une valeur approchée de \(\pi\) à \(0{,}01\) près, car \(|\pi-3{,}14|\leq0{,}01\).</p>""",
+    ),
+    QuizQuestion(
+      statement:
+          r"""<h4>Soient \(x\), \(b\) deux réels et \(\varepsilon\gt0\). « \(b\) est une valeur approchée par excès de \(x\) à \(\varepsilon\) près » signifie que :</h4>""",
+      correctOptionId: 'id_3',
+      options: [
+        QuizOption('id_1', r"""<h4>\(x-\varepsilon\leq b\leq x\)</h4>"""),
+        QuizOption('id_2', r"""<h4>\(b\geq x+\varepsilon\)</h4>"""),
+        QuizOption('id_3', r"""<h4>\(x\leq b\leq x+\varepsilon\)</h4>"""),
+      ],
+      explanation: r"""<h4>✅ Explication</h4>
+<p>Par excès signifie que \(b\) est plus grand que \(x\) (ou égal), et qu'il en est éloigné d'au plus \(\varepsilon\) :</p>
+<p>\(\boxed{x\leq b\leq x+\varepsilon}\), c'est-à-dire \(b-\varepsilon\leq x\leq b\).</p>
+<p>Exemple : \(3{,}15\) est une valeur approchée par excès de \(\pi\) à \(0{,}01\) près, car \(\pi\leq3{,}15\leq\pi+0{,}01\).</p>
+<p>Attention : \(x-\varepsilon\leq b\leq x\) décrit une valeur approchée par défaut.</p>""",
+    ),
+    QuizQuestion(
+      statement:
+          r"""<h4>Soient \(x\), \(c\) deux réels et \(\varepsilon\gt0\). « \(c\) est une valeur approchée par défaut de \(x\) à \(\varepsilon\) près » signifie que :</h4>""",
+      correctOptionId: 'id_1',
+      options: [
+        QuizOption('id_1', r"""<h4>\(c\leq x\leq c+\varepsilon\)</h4>"""),
+        QuizOption('id_2', r"""<h4>\(c-\varepsilon\leq x\leq c\)</h4>"""),
+        QuizOption('id_3', r"""<h4>\(c\geq x\)</h4>"""),
+      ],
+      explanation: r"""<h4>✅ Explication</h4>
+<p>Par défaut signifie que \(c\) est plus petit que \(x\) (ou égal), et qu'il en est éloigné d'au plus \(\varepsilon\) :</p>
+<p>\(\boxed{c\leq x\leq c+\varepsilon}\), c'est-à-dire \(x-\varepsilon\leq c\leq x\).</p>
+<p>Exemple : \(3{,}14\) est une valeur approchée par défaut de \(\pi\) à \(0{,}01\) près, car \(3{,}14\leq\pi\leq3{,}14+0{,}01\).</p>
+<p>Attention : \(c-\varepsilon\leq x\leq c\) décrit une valeur approchée par excès.</p>""",
+    ),
   ];
 }

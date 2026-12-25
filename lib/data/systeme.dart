@@ -100,29 +100,29 @@ List<Map<String, String>> getCours_systeme() {
     {
       'titre': """Systèmes d'inéquations du 1ᵉʳ degré à deux inconnues""",
       'contenu': r"""<h4>Exemple</h4>
-<p>Soit à résoudre le système d'inéquations :</p><br>
-<p>\(\begin{cases} 2x-5y+6<0 \\ -3x+2y+2\geq0 \end{cases}\)</p><br>
-<p>Ce système est formé de deux inéquations du premier degré à deux inconnues.</p><br>
+<p>Soit à résoudre le système d'inéquations :</p>
+<p>\(\begin{cases} 2x-5y+6<0 \\ -3x+2y+2\geq0 \end{cases}\)</p>
+<p>Ce système est formé de deux inéquations du premier degré à deux inconnues.</p>
 <h4>Méthode</h4>
 <p>\(\bullet\) On commence par tracer les droites frontières :</p>
-<p>\(D_1 : 2x-5y+6=0\) et \(D_2 : -3x+2y+2=0\)</p><br>
+<p>\(D_1 : 2x-5y+6=0\) et \(D_2 : -3x+2y+2=0\)</p>
 <p>\(\bullet\) Chaque droite partage le plan en deux demi-plans.</p><br>
-<p>\(\bullet\) Pour savoir quel demi-plan choisir, on teste un point, souvent l'origine \(O(0\;;\;0)\).</p><br>
+<p>\(\bullet\) Pour savoir quel demi-plan choisir, on teste un point, souvent l'origine \(O(0\;;\;0)\).</p>
 <p>\(\bullet\) Si le point vérifie l'inéquation, alors le demi-plan solution contient ce point.</p>
-<p>\(\bullet\) Sinon, on prend l'autre demi-plan.</p><br>
+<p>\(\bullet\) Sinon, on prend l'autre demi-plan.</p>
 <p>\(\bullet\) Si l'inégalité est stricte \((<\) ou \(>)\), la droite est en pointillés.</p>
 <p>\(\bullet\) Si l'inégalité est large \((\leq\) ou \(\geq)\), la droite est en trait plein.</p>
 <h4>Application</h4>
-<p>Dans un repère \((O\;;\;\overrightarrow{i},\overrightarrow{j})\) :</p><br>
+<p>Dans un repère \((O\;;\;\overrightarrow{i},\overrightarrow{j})\) :</p>
 <p>\(\bullet\) Pour \(2x-5y+6<0\):</p>
 <p>On teste \((0\;;\;0) : \; 2\times0-5\times0+6=6>0\)</p>
 <p>Donc \((0\;;\;0)\) ne vérifie pas l'inéquation.</p>
-<p>Le demi-plan solution \(P_1\) ne contient pas l'origine.</p><br>
+<p>Le demi-plan solution \(P_1\) ne contient pas l'origine.</p>
 <p>\(\bullet\) Pour \(-3x+2y+2\geq0\):</p>
 <p>On teste \((0\;;\;0) : \; -3\times0+2\times0+2=2\geq0\)</p>
 <p>Donc \((0\;;\;0)\) vérifie l'inéquation.</p>
 <p>Le demi-plan solution \(P_2\) contient l'origine.</p>
-<p>Résoudre le système revient à chercher les points communs à \(P_1\) et \(P_2\).</p><br>
+<p>Résoudre le système revient à chercher les points communs à \(P_1\) et \(P_2\).</p>
 <p style="text-align:center;">
 <svg width="270" height="230" viewBox="0 0 270 230" xmlns="http://www.w3.org/2000/svg">
   <polygon points="110,150 203,10 10,10 10,190"
@@ -165,20 +165,20 @@ List<Map<String, String>> getExos_systeme() {
     {
       'titre': """Exercice 1""",
       'contenu':
-          r"""<p>Résoudre dans \(\mathbb{R}^2\), en appliquant la méthode indiquée, les systèmes suivants :</p><br>
-<p>\(\begin{cases} 2x+y=-1 \\ -5x-3y=1 \end{cases}\) Méthode d'addition</p><br>
-<p>\(\begin{cases} 3x-y=-5 \\ -6x+2y=10 \end{cases}\) Méthode de comparaison</p><br>
+          r"""<p>Résoudre dans \(\mathbb{R}^2\), en appliquant la méthode indiquée, les systèmes suivants :</p>
+<p>\(\begin{cases} 2x+y=-1 \\ -5x-3y=1 \end{cases}\) Méthode d'addition</p>
+<p>\(\begin{cases} 3x-y=-5 \\ -6x+2y=10 \end{cases}\) Méthode de comparaison</p>
 <p>\(\begin{cases} 3x+6y-1=0 \\ x+2y+5=0 \end{cases}\) Méthode de substitution</p>""",
       'corrige': r"""<h4>Corrigé Exercice 1</h4>
 <p><b>Système 1 — Addition :</b> \(\begin{cases}2x+y=-1\\-5x-3y=1\end{cases}\)</p>
 <p>On multiplie la 1ère par 3 : \(6x+3y=-3\)</p>
 <p>On additionne : \(6x+3y-5x-3y=-3+1 \implies x=-2\)</p>
 <p>Puis \(y=-1-2x=-1+4=3\)</p>
-<p>\(\boxed{(x,y)=(-2\;;\;3)}\)</p><br>
+<p>\(\boxed{(x,y)=(-2\;;\;3)}\)</p>
 <p><b>Système 2 — Comparaison :</b> \(\begin{cases}3x-y=-5\\-6x+2y=10\end{cases}\)</p>
 <p>De la 1ère : \(y=3x+5\). De la 2ème : \(y=3x+5\)</p>
 <p>Les deux expressions sont identiques → droites confondues.</p>
-<p>\(\boxed{E=\{(x,y)\;/\;y=3x+5\}=\{(t,3t+5),\;t\in\mathbb{R}\}}\)</p><br>
+<p>\(\boxed{E=\{(x,y)\;/\;y=3x+5\}=\{(t,3t+5),\;t\in\mathbb{R}\}}\)</p>
 <p><b>Système 3 — Substitution :</b> \(\begin{cases}3x+6y-1=0\\x+2y+5=0\end{cases}\)</p>
 <p>De la 2ème : \(x=-2y-5\). On substitue dans la 1ère :</p>
 <p>\(3(-2y-5)+6y-1=0 \implies -6y-15+6y-1=0 \implies -16=0\)</p>
@@ -188,7 +188,7 @@ List<Map<String, String>> getExos_systeme() {
     {
       'titre': """Exercice 2""",
       'contenu':
-          r"""<p>Résoudre chacun des systèmes suivants par la méthode de Cramer et interpréter graphiquement le résultat.</p><br>
+          r"""<p>Résoudre chacun des systèmes suivants par la méthode de Cramer et interpréter graphiquement le résultat.</p>
 <p>\(1)\; \begin{cases} -3x+3y=1 \\ 2x-6y=-2 \end{cases}\)</p><br>
 <p>\(2)\; \begin{cases} 3x+y+7=0 \\ -x+2y=9 \end{cases}\)</p><br>
 <p>\(3)\; \begin{cases} x-y+4=0 \\ -3x+3y=2 \end{cases}\)</p><br>
@@ -197,16 +197,16 @@ List<Map<String, String>> getExos_systeme() {
 <p><b>1)</b> \(\Delta=\begin{vmatrix}-3&3\\2&-6\end{vmatrix}=(-3)(-6)-3\times2=18-6=12\neq0\)</p>
 <p>\(x_0=\dfrac{\begin{vmatrix}1&3\\-2&-6\end{vmatrix}}{12}=\dfrac{-6+6}{12}=0\)</p>
 <p>\(y_0=\dfrac{\begin{vmatrix}-3&1\\2&-2\end{vmatrix}}{12}=\dfrac{6-2}{12}=\dfrac{1}{3}\)</p>
-<p>\(\boxed{E=\left\{\left(0\;;\;\dfrac{1}{3}\right)\right\}}\) — les droites sont sécantes.</p><br>
+<p>\(\boxed{E=\left\{\left(0\;;\;\dfrac{1}{3}\right)\right\}}\) — les droites sont sécantes.</p>
 <p><b>2)</b> \(\begin{cases}3x+y=-7\\-x+2y=9\end{cases}\)</p>
 <p>\(\Delta=\begin{vmatrix}3&1\\-1&2\end{vmatrix}=6+1=7\neq0\)</p>
 <p>\(x_0=\dfrac{\begin{vmatrix}-7&1\\9&2\end{vmatrix}}{7}=\dfrac{-14-9}{7}=\dfrac{-23}{7}=-\dfrac{23}{7}\)</p>
 <p>\(y_0=\dfrac{\begin{vmatrix}3&-7\\-1&9\end{vmatrix}}{7}=\dfrac{27-7}{7}=\dfrac{20}{7}\)</p>
-<p>\(\boxed{E=\left\{\left(-\dfrac{23}{7}\;;\;\dfrac{20}{7}\right)\right\}}\) — droites sécantes.</p><br>
+<p>\(\boxed{E=\left\{\left(-\dfrac{23}{7}\;;\;\dfrac{20}{7}\right)\right\}}\) — droites sécantes.</p>
 <p><b>3)</b> \(\begin{cases}x-y=-4\\-3x+3y=2\end{cases}\)</p>
 <p>\(\Delta=\begin{vmatrix}1&-1\\-3&3\end{vmatrix}=3-3=0\)</p>
 <p>\(\dfrac{a}{a'}=\dfrac{1}{-3}\) et \(\dfrac{c}{c'}=\dfrac{-4}{2}=-2\) → \(\dfrac{a}{a'}\neq\dfrac{c}{c'}\)</p>
-<p>\(\boxed{E=\emptyset}\) — droites parallèles distinctes.</p><br>
+<p>\(\boxed{E=\emptyset}\) — droites parallèles distinctes.</p>
 <p><b>4)</b> \(\Delta=\begin{vmatrix}3&-1\\-6&2\end{vmatrix}=6-6=0\)</p>
 <p>\(\dfrac{3}{-6}=-\dfrac{1}{2}\) et \(\dfrac{-5}{10}=-\dfrac{1}{2}\) → \(\dfrac{a}{a'}=\dfrac{c}{c'}\)</p>
 <p>\(\boxed{E=\{(x,y)\;/\;3x-y+5=0\}}\) — droites confondues, infinité de solutions.</p>""",
@@ -214,15 +214,15 @@ List<Map<String, String>> getExos_systeme() {
     {
       'titre': """Exercice 3""",
       'contenu':
-          r"""<p>Résoudre dans \(\mathbb{R}^2\) les systèmes suivants :</p><br>
+          r"""<p>Résoudre dans \(\mathbb{R}^2\) les systèmes suivants :</p>
 <p>\(1)\; \begin{cases} 2x+y=7 \\ -x+y=1 \\ -3x+2y=0 \end{cases}\)</p><br>
 <p>\(2)\; \begin{cases} x-y=3 \\ -2x+2y=-6 \\ 3x-y=1 \end{cases}\)</p><br>
 <p>\(3)\; \begin{cases} 3x+5y=2 \\ -6x-10y=-7 \\ -4x+2y=\dfrac{3}{2} \end{cases}\)</p><br>
 <p>\(4)\; \begin{cases} x+2y=5 \\ -x+y=4 \\ 2x-y=-2 \end{cases}\)</p>""",
       'corrige': r"""<h4>Corrigé Exercice 3</h4>
-<p><b>1)</b> On résout \(\begin{cases}2x+y=7\\-x+y=1\end{cases}\)</p>
+<p><b>1)</b> On résout \(\begin{cases}2x+y=7\\-x+y=1\end{cases}\)</p><br>
 <p>Soustraction : \(3x=6 \implies x=2\), puis \(y=3\)</p>
-<p>Vérification dans la 3ème : \(-3(2)+2(3)=-6+6=0\) ✓</p>
+<p>Vérification dans la 3ème : \(-3(2)+2(3)=-6+6=0\) </p>
 <p>\(\boxed{E=\{(2\;;\;3)\}}\)</p><br>
 <p><b>2)</b> On résout \(\begin{cases}x-y=3\\-2x+2y=-6\end{cases}\)</p>
 <p>La 2ème est \(-2\times\) la 1ère → droites confondues → infinité de solutions \((t,t-3)\).</p>
@@ -240,7 +240,7 @@ List<Map<String, String>> getExos_systeme() {
     {
       'titre': """Exercice 4""",
       'contenu':
-          r"""<p>Résoudre graphiquement chacun des systèmes d'inéquations ci-dessous.</p><br>
+          r"""<p>Résoudre graphiquement chacun des systèmes d'inéquations ci-dessous.</p>
 <p>\(1)\; \begin{cases} x+y\geq0 \\ 2x-y+1\leq0 \\ 3x+2y-2\leq0 \end{cases}\)</p><br>
 <p>\(2)\; \begin{cases} 2x+y+3<0 \\ -x+y+8>0 \\ 2x-3y-12<0 \end{cases}\)</p><br>
 <p>\(3)\; \begin{cases} x\geq0 \\ y\geq0 \\ x+y-4\geq0 \end{cases}\)</p><br>
@@ -333,6 +333,53 @@ List<Map<String, String>> getExos_systeme() {
 <p>\(p=5\times6+4=34\)</p>
 <p>\(\boxed{t=6 \text{ places par table et } p=34 \text{ personnes}}\)</p>
 <p>Vérification : \(6\times6-2=34\) ✓</p>""",
+    },
+        {
+      'titre': """Exercice 7 (Problèmes)""",
+      'contenu':
+          r"""<p>Pour le Grand Magal de Touba, une association affrète des minibus de 18 places et des cars de 45 places. Elle utilise 12 véhicules, tous complets, et transporte 351 pèlerins.</p>
+<p><b>1)</b> Calculer le nombre \(x\) de minibus et le nombre \(y\) de cars utilisés.</p>
+<p><b>2)</b> La location d'un minibus coûte 60 000 FCFA et celle d'un car 120 000 FCFA. Calculer le coût total de la location.</p>
+<p><b>3)</b> Le trésorier ne dispose que de 1 000 000 FCFA. Si l'association utilise toujours 12 véhicules, quel est le nombre maximal de cars qu'elle peut louer ?</p>""",
+      'corrige': r"""<h4>Corrigé Exercice 7</h4>
+<p><b>1)</b> 12 véhicules : \(x+y=12\). Nombre de pèlerins : \(18x+45y=351\).</p>
+<p>\(\begin{cases}x+y=12\\18x+45y=351\end{cases}\)</p>
+<p>On divise la deuxième équation par \(9\) : \(2x+5y=39\).</p>
+<p>De la première, \(x=12-y\). Donc \(2(12-y)+5y=39 \implies 24+3y=39 \implies y=5\).</p>
+<p>\(x=12-5=7\)</p>
+<p>\(\boxed{7 \text{ minibus et } 5 \text{ cars}}\)</p>
+<p>Vérification : \(7+5=12\) ✓ et \(18\times7+45\times5=126+225=351\) </p><br>
+<p><b>2)</b> Coût : \(7\times60\,000+5\times120\,000=420\,000+600\,000\)</p>
+<p>\(\boxed{1\,020\,000 \text{ FCFA}}\)</p><br>
+<p><b>3)</b> Avec \(y\) cars et \(12-y\) minibus, le coût est :</p>
+<p>\(60\,000(12-y)+120\,000y=720\,000+60\,000y\)</p>
+<p>On veut \(720\,000+60\,000y\leq1\,000\,000 \iff 60\,000y\leq280\,000 \iff y\leq\dfrac{14}{3}\approx4{,}67\)</p>
+<p>\(y\) est un entier, donc \(\boxed{y_{\max}=4}\) : l'association peut louer au maximum 4 cars (et 8 minibus).</p>
+<p>Remarque : la solution de la question 1 (5 cars, \(1\,020\,000\) FCFA) dépasse bien le budget de \(1\,000\,000\) FCFA.</p>""",
+    },
+    {
+      'titre': """Exercice 8 (Problèmes)""",
+      'contenu':
+          r"""<p>Un commerçant de Kaolack mélange deux qualités d'arachide : la qualité A à 400 FCFA le kilogramme et la qualité B à 250 FCFA le kilogramme. Il prépare 90 kg de mélange.</p>
+<p><b>1)</b> Le mélange revient à 300 FCFA le kilogramme. Quelles quantités \(x\) (qualité A) et \(y\) (qualité B) a-t-il utilisées ?</p>
+<p><b>2)</b> Il veut vendre le mélange avec un bénéfice de 20 % sur le prix de revient. À quel prix doit-il vendre le kilogramme ? Quel bénéfice total réalise-t-il sur les 90 kg ?</p>
+<p><b>3)</b> Un client lui dit que le mélange est trop cher et lui demande un mélange de 90 kg revenant à 320 FCFA le kilogramme au plus. Quelle quantité maximale de qualité A le commerçant peut-il utiliser ?</p>""",
+      'corrige': r"""<h4>Corrigé Exercice 8</h4>
+<p><b>1)</b> Masse totale : \(x+y=90\). Coût total : \(400x+250y=300\times90=27\,000\).</p>
+<p>\(\begin{cases}x+y=90\\400x+250y=27\,000\end{cases}\)</p>
+<p>De la première, \(y=90-x\). Donc \(400x+250(90-x)=27\,000 \implies 150x+22\,500=27\,000 \implies x=30\).</p>
+<p>\(y=90-30=60\)</p>
+<p>\(\boxed{30\text{ kg de qualité A et }60\text{ kg de qualité B}}\)</p>
+<p>Vérification : \(400\times30+250\times60=12\,000+15\,000=27\,000\) ✓</p><br>
+<p><b>2)</b> Prix de vente du kilogramme : \(300\times1{,}2=360\) FCFA.</p>
+<p>Bénéfice par kilogramme : \(360-300=60\) FCFA, donc bénéfice total : \(60\times90=5\,400\) FCFA.</p>
+<p>\(\boxed{\text{Prix de vente }360\text{ FCFA/kg ; bénéfice total }5\,400\text{ FCFA}}\)</p><br>
+<p><b>3)</b> Avec \(x\) kg de qualité A et \(90-x\) kg de qualité B, le coût total est :</p>
+<p>\(400x+250(90-x)=150x+22\,500\)</p>
+<p>On veut un prix de revient d'au plus \(320\) FCFA/kg, soit un coût total d'au plus \(320\times90=28\,800\) :</p>
+<p>\(150x+22\,500\leq28\,800 \iff 150x\leq6\,300 \iff x\leq42\)</p>
+<p>\(\boxed{x_{\max}=42\text{ kg de qualité A}}\) (et alors \(48\) kg de qualité B).</p>
+<p>Vérification : \(400\times42+250\times48=16\,800+12\,000=28\,800=320\times90\) ✓</p>""",
     },
   ];
 }

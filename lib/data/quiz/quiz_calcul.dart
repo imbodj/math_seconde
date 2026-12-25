@@ -253,5 +253,52 @@ List<QuizQuestion> getQuizCalcul() {
 <p>⚠️ Réponse 1 : ce n'est pas impossible, juste conditionné à \(x\leq0\).</p>
 <p>⚠️ Réponse 3 : si \(x\geq0\), alors \(-x\leq0\), donc \(\sqrt{-x}\) n'existerait pas (sauf \(x=0\)).</p>""",
     ),
+        QuizQuestion(
+      statement:
+          r"""<h4>Sachant que \(|x|=1\) et \(|y|=2\), on peut affirmer que :</h4>""",
+      correctOptionId: 'id_2',
+      options: [
+        QuizOption('id_1', r"""<h4>\(|2x-3y|=8\)</h4>"""),
+        QuizOption('id_2', r"""<h4>\(|2x-3y|\leq8\)</h4>"""),
+        QuizOption('id_3', r"""<h4>\(|2x-3y|\leq4\)</h4>"""),
+      ],
+      explanation: r"""<h4>✅ Explication</h4>
+<p>On applique l'inégalité triangulaire \(|a+b|\leq|a|+|b|\) à \(a=2x\) et \(b=-3y\) :</p>
+<p>\(|2x-3y|\leq|2x|+|-3y|=2|x|+3|y|=2\times1+3\times2=8\)</p>
+<p>\(\boxed{|2x-3y|\leq8}\)</p>
+<p>L'égalité n'est pas toujours vraie : si \(x=1\) et \(y=2\), alors \(|2-6|=4\) ; si \(x=1\) et \(y=-2\), alors \(|2+6|=8\). Mais \(|2x-3y|\) peut valoir \(8\), donc la majoration \(\leq4\) est fausse.</p>""",
+    ),
+        QuizQuestion(
+      statement:
+          r"""<h4>Parmi les équivalences suivantes, laquelle est vraie pour tout réel \(a\) ?</h4>""",
+      correctOptionId: 'id_3',
+      options: [
+        QuizOption('id_1', r"""<h4>\(|a|=3\iff a=3\)</h4>"""),
+        QuizOption('id_2', r"""<h4>\(a^2=4\iff a=2\)</h4>"""),
+        QuizOption('id_3', r"""<h4>\(|a|=0\iff a=0\)</h4>"""),
+      ],
+      explanation: r"""<h4>✅ Explication</h4>
+<p>Deux affirmations \(A\) et \(B\) sont équivalentes (\(A\iff B\)) quand on a à la fois \(A\Rightarrow B\) et \(B\Rightarrow A\).</p>
+<p>\(\bullet\) \(|a|=0\iff a=0\) : si \(|a|=0\), alors \(a=0\) ; et si \(a=0\), alors \(|a|=0\). Les deux sens sont vrais.</p>
+<p>\(\bullet\) \(|a|=3\iff a=3\) est fausse : si \(a=3\), alors \(|a|=3\) (vrai), mais \(a=-3\) vérifie aussi \(|a|=3\) sans être égal à \(3\).</p>
+<p>\(\bullet\) \(a^2=4\iff a=2\) est fausse : \(a=-2\) vérifie \(a^2=4\) sans être égal à \(2\).</p>
+<p>\(\boxed{|a|=0\iff a=0}\)</p>""",
+    ),
+        QuizQuestion(
+      statement:
+          r"""<h4>Parmi les implications suivantes, laquelle est vraie pour tout réel \(a\) ?</h4>""",
+      correctOptionId: 'id_1',
+      options: [
+        QuizOption('id_1', r"""<h4>Si \(a=2\), alors \(a^2=4\)</h4>"""),
+        QuizOption('id_2', r"""<h4>Si \(a^2=4\), alors \(a=2\)</h4>"""),
+        QuizOption('id_3', r"""<h4>Si \(|a|=3\), alors \(a=3\)</h4>"""),
+      ],
+      explanation: r"""<h4>✅ Explication</h4>
+<p>Une implication « si \(A\), alors \(B\) » est vraie quand, chaque fois que \(A\) est vraie, \(B\) est aussi vraie. Il suffit d'un contre-exemple pour la rendre fausse.</p>
+<p>\(\bullet\) Si \(a=2\), alors \(a^2=2\times2=4\). L'implication est vraie.</p>
+<p>\(\bullet\) Si \(a^2=4\), alors \(a=2\) est faux : \(a=-2\) vérifie \(a^2=4\) mais pas \(a=2\).</p>
+<p>\(\bullet\) Si \(|a|=3\), alors \(a=3\) est faux : \(a=-3\) vérifie \(|a|=3\) mais pas \(a=3\).</p>
+<p>\(\boxed{\text{Si }a=2\text{, alors }a^2=4}\)</p>""",
+    ),
   ];
 }

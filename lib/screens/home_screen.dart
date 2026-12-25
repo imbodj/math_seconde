@@ -82,9 +82,9 @@ class HomeScreen extends StatelessWidget {
               Padding(
                 padding: const EdgeInsets.symmetric(horizontal: 24),
                 child: Row(children: [
-                  _statCard('11', 'Chapitres'),
+                  _statCard('13', 'Chapitres'),
                   const SizedBox(width: 12),
-                  _statCard('165', 'Questions'),
+                  _statCard('200+', 'Questions'),
                   const SizedBox(width: 12),
                   _statCard('∞', 'Révisions'),
                 ]),

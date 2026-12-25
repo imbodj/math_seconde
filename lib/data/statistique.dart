@@ -5,36 +5,36 @@ List<Map<String, String>> getCours_statistique() {
     {
       'titre': """Les paramètres de position""",
       'contenu':
-          r"""<p>Les paramètres de position sont : le mode, la moyenne, la médiane et les quartiles.</p><br>
+          r"""<p>Les paramètres de position sont : le mode, la moyenne, la médiane et les quartiles.</p>
 <p>Soit une série statistique donnant les valeurs du caractère étudié \(x_i\)</p>
-<p>rangées dans l'ordre croissant, et les effectifs \(n_i\) de ces valeurs :</p><br>
+<p>rangées dans l'ordre croissant, et les effectifs \(n_i\) de ces valeurs :</p>
 <p>\(\begin{array}{|c|c|c|c|c|}\hline
 \text{Modalités} & x_1 & x_2 & \cdots & x_k \\\hline
 \text{Effectifs} & n_1 & n_2 & \cdots & n_k \\\hline
-\end{array}\)</p><br>
-<p>où \(k\) représente le nombre de valeurs prises par le caractère.</p><br>
+\end{array}\)</p>
+<p>où \(k\) représente le nombre de valeurs prises par le caractère.</p>
 <p><b>Remarque :</b></p>
 <p>À la place des effectifs \(n_i\), on peut utiliser les fréquences \(f_i=\dfrac{n_i}{N}\)</p>
 <p>où \(N\) est l'effectif total, ou les fréquences en pourcentage \(f_i=\dfrac{n_i}{N}\times 100\).</p>
 <h4>Définitions :</h4>
 <p><b>a) Mode</b></p>
-<p>C'est la valeur (ou les valeurs) du caractère dont l'effectif est le plus grand.</p><br>
+<p>C'est la valeur (ou les valeurs) du caractère dont l'effectif est le plus grand.</p>
 <p><b>b) Moyenne</b></p>
 <p>On appelle moyenne d'une série statistique d'effectif total \(N\) le réel :</p><br>
-<p>\(\overline{x}=\dfrac{n_1x_1+n_2x_2+\cdots+n_kx_k}{N}\)</p><br>
+<p>\(\overline{x}=\dfrac{n_1x_1+n_2x_2+\cdots+n_kx_k}{N}\)</p>
 <p>Avec les fréquences, on a : \(\overline{x}=f_1x_1+f_2x_2+\cdots+f_kx_k\)</p><br>
 <p><b>c) Médiane</b></p>
 <p>La médiane est toute valeur \(M\) telle qu'au moins \(50\%\) des individus</p>
-<p>aient une valeur inférieure ou égale à \(M\) et au moins \(50\%\) aient une valeur supérieure ou égale à \(M\).</p><br>
+<p>aient une valeur inférieure ou égale à \(M\) et au moins \(50\%\) aient une valeur supérieure ou égale à \(M\).</p>
 <p><b>Recherche pratique de la médiane :</b></p>
 <p>On range les valeurs dans l'ordre croissant (chaque valeur apparaît autant de fois que son effectif).</p>
 <p>\(\bullet\) Si l'effectif total est impair, la médiane est la valeur située au milieu.</p>
-<p>\(\bullet\) Si l'effectif total est pair, la médiane est la demi-somme des 2 valeurs du milieu.</p><br>
+<p>\(\bullet\) Si l'effectif total est pair, la médiane est la demi-somme des 2 valeurs du milieu.</p>
 <p><b>d) Quartiles</b></p>
 <p>Les quartiles sont trois valeurs qui partagent la population en quatre groupes de même effectif.</p>
 <p>\(\bullet\) Le premier quartile \(Q_1\) est la médiane du premier sous-groupe inférieur.</p>
 <p>\(\bullet\) Le deuxième quartile \(Q_2\) est la médiane de la série.</p>
-<p>\(\bullet\) Le troisième quartile \(Q_3\) est la médiane du deuxième sous-groupe supérieur.</p><br>
+<p>\(\bullet\) Le troisième quartile \(Q_3\) est la médiane du deuxième sous-groupe supérieur.</p>
 <p><b>NB :</b> Ces paramètres n'informent pas suffisamment sur la disposition des modalités les unes par rapport aux autres.</p>
 <h4>Exemple</h4>
 <p>On a demandé à 25 élèves leur nombre de frères et sœurs. On représente la série par un diagramme en bâtons : la hauteur de chaque bâton est proportionnelle à l'effectif.</p>
@@ -49,15 +49,15 @@ List<Map<String, String>> getCours_statistique() {
           r"""<p>Les paramètres de dispersion sont : l'étendue, la variance, l'écart-type et l'écart interquartile.</p>
 <h4>Définitions :</h4>
 <p><b>a) L'étendue</b></p>
-<p>L'étendue est la différence entre la plus grande et la plus petite valeur de la série.</p><br>
+<p>L'étendue est la différence entre la plus grande et la plus petite valeur de la série.</p>
 <p><b>b) Variance et écart-type</b></p>
-<p>On appelle variance d'une série d'effectif total \(N\) et de moyenne \(\overline{x}\) le réel positif :</p><br>
+<p>On appelle variance d'une série d'effectif total \(N\) et de moyenne \(\overline{x}\) le réel positif :</p>
 <p>\(\bullet \; V(X)=\dfrac{n_1(x_1-\overline{x})^2+n_2(x_2-\overline{x})^2+\cdots+n_k(x_k-\overline{x})^2}{N}\)</p>
 <p>(moyenne des carrés des écarts à la moyenne)</p><br>
 <p>On le note aussi : \(V(X)=\displaystyle\sum_{i=1}^{k}\dfrac{n_i(x_i-\overline{x})^2}{N}\)</p><br>
 <p>\(\bullet\) L'écart-type de la série est défini par : \(\sigma(X)=\sqrt{V(X)}\)</p><br>
 <p><b>Autre formule de la variance :</b></p>
-<p>\(V(X)=\dfrac{n_1x_1^2+n_2x_2^2+\cdots+n_kx_k^2}{N}-\overline{x}^2=\displaystyle\sum_{i=1}^{k}\dfrac{n_ix_i^2}{N}-\overline{x}^2\)</p><br>
+<p>\(V(X)=\dfrac{n_1x_1^2+n_2x_2^2+\cdots+n_kx_k^2}{N}-\overline{x}^2=\displaystyle\sum_{i=1}^{k}\dfrac{n_ix_i^2}{N}-\overline{x}^2\)</p>
 <p><b>c) L'écart interquartile</b></p>
 <p>\(\bullet\) C'est la différence entre le troisième quartile \(Q_3\) et le premier quartile \(Q_1\).</p>
 <p>\(\bullet\) Écart interquartile \(= Q_3 - Q_1\)</p>
@@ -73,18 +73,18 @@ List<Map<String, String>> getCours_statistique() {
       'contenu':
           r"""<p>La seule différence par rapport aux caractères discrets est que les valeurs du caractère</p>
 <p>sont regroupées dans des intervalles appelés classes du caractère.</p>
-<p>Dans ce cas, les \(x_i\) sont remplacés par les \(c_i\), centres des classes.</p><br>
+<p>Dans ce cas, les \(x_i\) sont remplacés par les \(c_i\), centres des classes.</p>
 <h4>Représentation graphique</h4>
-<p>Pour un caractère continu, on utilise généralement un histogramme : dans un repère orthogonal,</p>
-<p>on porte en abscisse les bornes des intervalles, puis pour chaque intervalle on trace un rectangle</p>
-<p>dont l'aire est proportionnelle à l'effectif.</p><br>
-<p>\(\bullet\) Afin de calculer certains paramètres, il est utile de calculer les effectifs cumulés (ou fréquences cumulées).</p><br>
+<p>Pour un caractère continu, on utilise généralement un histogramme : dans un repère orthogonal,
+on porte en abscisse les bornes des intervalles, puis pour chaque intervalle on trace un rectangle
+dont l'aire est proportionnelle à l'effectif.</p>
+<p>\(\bullet\) Afin de calculer certains paramètres, il est utile de calculer les effectifs cumulés (ou fréquences cumulées).</p>
 <p>\(\ast\) Graphiquement, le premier quartile \(Q_1\) est l'abscisse du point d'intersection</p>
-<p>de la droite \(y=\dfrac{N}{4}\) et du polygone des effectifs cumulés croissants.</p><br>
+<p>de la droite \(y=\dfrac{N}{4}\) et du polygone des effectifs cumulés croissants.</p>
 <p>\(\ast\) Graphiquement, le troisième quartile \(Q_3\) est l'abscisse du point d'intersection</p>
-<p>de la droite \(y=\dfrac{3N}{4}\) et du polygone des effectifs cumulés croissants.</p><br>
+<p>de la droite \(y=\dfrac{3N}{4}\) et du polygone des effectifs cumulés croissants.</p>
 <p>\(\ast\) Graphiquement, la médiane est l'abscisse du point d'intersection</p>
-<p>de la droite \(y=\dfrac{N}{2}\) et du polygone des effectifs cumulés croissants.</p><br>
+<p>de la droite \(y=\dfrac{N}{2}\) et du polygone des effectifs cumulés croissants.</p>
 <p style="text-align:center;"><img src="/assets/mediane.png" width="300"></p>
 <h4>Exemple</h4>
 <p>Temps de trajet (en minutes) de 40 élèves :</p>
@@ -110,19 +110,19 @@ List<Map<String, String>> getExos_statistique() {
 <p>\(\displaystyle\begin{array}{|l|c|c|c|c|c|c|c|}\hline
 \small\text{Nombre d'enfants} & 0 & 1 & 2 & 3 & 4 & 5 & 6 \\\hline
 \small\text{Effectif (foyers)} & 290 & 170 & 155 & 95 & 43 & 27 & 30 \\\hline
-\end{array}\)</p><br>
+\end{array}\)</p>
 <p>\(1)\) Calculer le nombre moyen d'enfants \(m\) par foyer.</p>
 <p>\(2)\) Calculer l'écart-type \(\sigma\) de la série \(X\).</p>
 <p>\(3)\) Calculer le pourcentage des foyers dont le nombre d'enfants est dans \([m - 2\sigma \;;\; m + 2\sigma]\).</p>""",
       'corrige': r"""<h4>Corrigé Exercice 1</h4>
 <p><b>1)</b> \(N=290+170+155+95+43+27+30=810\)</p>
 <p>\(m=\dfrac{0\times290+1\times170+2\times155+3\times95+4\times43+5\times27+6\times30}{810}\)</p>
-<p>\(=\dfrac{0+170+310+285+172+135+180}{810}=\dfrac{1252}{810}\approx\boxed{1{,}546}\)</p><br>
+<p>\(=\dfrac{0+170+310+285+172+135+180}{810}=\dfrac{1252}{810}\approx\boxed{1{,}546}\)</p>
 <p><b>2)</b> Formule de König-Huygens : \(V=\overline{x^2}-m^2\)</p>
 <p>\(\overline{x^2}=\dfrac{0^2\times290+1^2\times170+2^2\times155+3^2\times95+4^2\times43+5^2\times27+6^2\times30}{810}\)</p>
 <p>\(=\dfrac{0+170+620+855+688+675+1080}{810}=\dfrac{4088}{810}\approx5{,}048\)</p>
 <p>\(V=5{,}048-(1{,}546)^2=5{,}048-2{,}390\approx2{,}658\)</p>
-<p>\(\boxed{\sigma\approx\sqrt{2{,}658}\approx1{,}630}\)</p><br>
+<p>\(\boxed{\sigma\approx\sqrt{2{,}658}\approx1{,}630}\)</p>
 <p><b>3)</b> \([m-2\sigma\;;\;m+2\sigma]=[1{,}546-3{,}260\;;\;1{,}546+3{,}260]=[-1{,}714\;;\;4{,}806]\)</p>
 <p>Comme le nombre d'enfants est entier et positif : \([0\;;\;4]\)</p>
 <p>Effectif concerné : \(290+170+155+95+43=753\)</p>
@@ -133,9 +133,9 @@ List<Map<String, String>> getExos_statistique() {
     {
       'titre': """Exercice 2""",
       'contenu':
-          r"""<p>Les notes des élèves sont présentées comme suit :</p><br>
+          r"""<p>Les notes des élèves sont présentées comme suit :</p>
 <p>\(3 \quad 3 \quad 4 \quad 11 \quad 7 \quad 5 \quad 2 \quad 15 \quad 2 \quad 12 \quad 16 \quad 4 \quad 10 \quad 9\)</p>
-<p>\(2 \quad 2 \quad 0 \quad 0 \quad 0 \quad 0 \quad 14 \quad 3 \quad 7 \quad 11 \quad 13 \quad 11 \quad 5 \quad 7 \quad 6\)</p><br>
+<p>\(2 \quad 2 \quad 0 \quad 0 \quad 0 \quad 0 \quad 14 \quad 3 \quad 7 \quad 11 \quad 13 \quad 11 \quad 5 \quad 7 \quad 6\)</p>
 <p>\(1)\) Tableau avec effectifs partiels et ECC et ECD.</p>
 <p>\(2)\) Regrouper en classes d'amplitude \(5\).</p>
 <p>\(3)\) Tracer l'histogramme des effectifs et le polygone des effectifs cumulés croissants. En déduire une estimation de la médiane.</p>""",
@@ -214,12 +214,12 @@ List<Map<String, String>> getExos_statistique() {
       'contenu': r"""<p>On a relevé la durée (en secondes) de 100 communications téléphoniques :</p>
 <p>\(\begin{array}{|l|c|c|c|c|c|}\hline
 \small\text{Durée} & \small[30;50[ & \small[50;70[ & \small[70;90[ & \small[90;110[ & \small[110;130[ \\\hline
-\small\text{Effectif} & 5 & 10 & 20 & 55 & 10 \\\hline\end{array}\)</p><br>
+\small\text{Effectif} & 5 & 10 & 20 & 55 & 10 \\\hline\end{array}\)</p>
 <p>\(1)\) Compléter le tableau avec les centres des classes et les effectifs cumulés croissants (ECC).</p>
 <p>\(2)\) Tracer le polygone des effectifs cumulés croissants.</p>
 <p>\(3)\) Déterminer, par le calcul ou par lecture graphique :</p>
 <p>\(\quad a)\) le nombre de communications d'au moins \(70\) s ;</p>
-<p>\(\quad b)\) le nombre de communications dont la durée est comprise entre \(50\) s et \(110\) s ;</p>
+<p>\(\quad b)\) le nombre de communications dont la durée est comprise entre \(50\) s et \(110\) s </p>
 <p>\(\quad c)\) la médiane ;</p>
 <p>\(\quad d)\) l'écart interquartile.</p>
 <p>\(4)\) Calculer la durée moyenne d'une communication.</p>
@@ -227,19 +227,19 @@ List<Map<String, String>> getExos_statistique() {
       'corrige': r"""<h4>Corrigé Exercice 5</h4>
 <p><b>1) Tableau complet :</b></p>
 <p>\(\begin{array}{|c|c|c|c|}\hline \text{Durée}&c_i&n_i&\text{ECC}\\\hline [30;50[&40&5&5\\{}[50;70[&60&10&15\\{}[70;90[&80&20&35\\{}[90;110[&100&55&90\\{}[110;130[&120&10&100\\\hline\end{array}\)</p>
-<p>\(N=5+10+20+55+10=100\)</p><br>
+<p>\(N=5+10+20+55+10=100\)</p>
 <p><b>2)</b> Le polygone des ECC passe par les points :</p>
 <p>\((30,0),(50,5),(70,15),(90,35),(110,90),(130,100)\)</p>
 <svg viewBox="0 0 350 225" width="100%" xmlns="http://www.w3.org/2000/svg" style="display:block;max-width:420px;margin:6px auto;" role="img"><rect x="0" y="0" width="350" height="225" fill="#ffffff" rx="10"/><text x="175.0" y="16.0" fill="#6b7280" font-size="13" font-family="Georgia, serif" font-style="normal" font-weight="normal" text-anchor="middle">Histogramme des durées</text><line x1="44.0" y1="189.0" x2="336.0" y2="189.0" stroke="#e5e7eb" stroke-width="1" stroke-linecap="round"/><line x1="44.0" y1="140.0" x2="336.0" y2="140.0" stroke="#e5e7eb" stroke-width="1" stroke-linecap="round"/><line x1="44.0" y1="91.0" x2="336.0" y2="91.0" stroke="#e5e7eb" stroke-width="1" stroke-linecap="round"/><line x1="44.0" y1="42.0" x2="336.0" y2="42.0" stroke="#e5e7eb" stroke-width="1" stroke-linecap="round"/><line x1="44.0" y1="189.0" x2="336.0" y2="189.0" stroke="#111827" stroke-width="1.6" stroke-linecap="round"/><line x1="44.0" y1="189.0" x2="44.0" y2="42.0" stroke="#111827" stroke-width="1.6" stroke-linecap="round"/><line x1="44.0" y1="189.0" x2="44.0" y2="194.0" stroke="#111827" stroke-width="1.4" stroke-linecap="round"/><text x="44.0" y="208.0" fill="#111827" font-size="12" font-family="Georgia, serif" font-style="normal" font-weight="normal" text-anchor="middle">30</text><line x1="102.4" y1="189.0" x2="102.4" y2="194.0" stroke="#111827" stroke-width="1.4" stroke-linecap="round"/><text x="102.4" y="208.0" fill="#111827" font-size="12" font-family="Georgia, serif" font-style="normal" font-weight="normal" text-anchor="middle">50</text><line x1="160.8" y1="189.0" x2="160.8" y2="194.0" stroke="#111827" stroke-width="1.4" stroke-linecap="round"/><text x="160.8" y="208.0" fill="#111827" font-size="12" font-family="Georgia, serif" font-style="normal" font-weight="normal" text-anchor="middle">70</text><line x1="219.2" y1="189.0" x2="219.2" y2="194.0" stroke="#111827" stroke-width="1.4" stroke-linecap="round"/><text x="219.2" y="208.0" fill="#111827" font-size="12" font-family="Georgia, serif" font-style="normal" font-weight="normal" text-anchor="middle">90</text><line x1="277.6" y1="189.0" x2="277.6" y2="194.0" stroke="#111827" stroke-width="1.4" stroke-linecap="round"/><text x="277.6" y="208.0" fill="#111827" font-size="12" font-family="Georgia, serif" font-style="normal" font-weight="normal" text-anchor="middle">110</text><line x1="336.0" y1="189.0" x2="336.0" y2="194.0" stroke="#111827" stroke-width="1.4" stroke-linecap="round"/><text x="336.0" y="208.0" fill="#111827" font-size="12" font-family="Georgia, serif" font-style="normal" font-weight="normal" text-anchor="middle">130</text><line x1="39.0" y1="189.0" x2="44.0" y2="189.0" stroke="#111827" stroke-width="1.4" stroke-linecap="round"/><text x="36.0" y="193.0" fill="#111827" font-size="12" font-family="Georgia, serif" font-style="normal" font-weight="normal" text-anchor="end">0</text><line x1="39.0" y1="140.0" x2="44.0" y2="140.0" stroke="#111827" stroke-width="1.4" stroke-linecap="round"/><text x="36.0" y="144.0" fill="#111827" font-size="12" font-family="Georgia, serif" font-style="normal" font-weight="normal" text-anchor="end">20</text><line x1="39.0" y1="91.0" x2="44.0" y2="91.0" stroke="#111827" stroke-width="1.4" stroke-linecap="round"/><text x="36.0" y="95.0" fill="#111827" font-size="12" font-family="Georgia, serif" font-style="normal" font-weight="normal" text-anchor="end">40</text><line x1="39.0" y1="42.0" x2="44.0" y2="42.0" stroke="#111827" stroke-width="1.4" stroke-linecap="round"/><text x="36.0" y="46.0" fill="#111827" font-size="12" font-family="Georgia, serif" font-style="normal" font-weight="normal" text-anchor="end">60</text><text x="336.0" y="220.0" fill="#6b7280" font-size="12.5" font-family="Georgia, serif" font-style="italic" font-weight="normal" text-anchor="end">durée (s)</text><text x="48.0" y="34.0" fill="#6b7280" font-size="12.5" font-family="Georgia, serif" font-style="italic" font-weight="normal" text-anchor="start">effectif</text><rect x="44.0" y="176.8" width="58.4" height="12.2" fill="rgba(21,101,192,0.18)" stroke="#1565C0" stroke-width="1.6"/><text x="73.2" y="166.9" fill="#1565C0" font-size="12" font-family="Georgia, serif" font-style="normal" font-weight="normal" text-anchor="middle">5</text><rect x="102.4" y="164.5" width="58.4" height="24.5" fill="rgba(21,101,192,0.18)" stroke="#1565C0" stroke-width="1.6"/><text x="131.6" y="154.7" fill="#1565C0" font-size="12" font-family="Georgia, serif" font-style="normal" font-weight="normal" text-anchor="middle">10</text><rect x="160.8" y="140.0" width="58.4" height="49.0" fill="rgba(21,101,192,0.18)" stroke="#1565C0" stroke-width="1.6"/><text x="190.0" y="164.5" fill="#1565C0" font-size="12" font-family="Georgia, serif" font-style="normal" font-weight="normal" text-anchor="middle">20</text><rect x="219.2" y="54.2" width="58.4" height="134.8" fill="rgba(21,101,192,0.18)" stroke="#1565C0" stroke-width="1.6"/><text x="248.4" y="121.6" fill="#1565C0" font-size="12" font-family="Georgia, serif" font-style="normal" font-weight="normal" text-anchor="middle">55</text><rect x="277.6" y="164.5" width="58.4" height="24.5" fill="rgba(21,101,192,0.18)" stroke="#1565C0" stroke-width="1.6"/><text x="306.8" y="154.7" fill="#1565C0" font-size="12" font-family="Georgia, serif" font-style="normal" font-weight="normal" text-anchor="middle">10</text></svg><svg viewBox="0 0 350 255" width="100%" xmlns="http://www.w3.org/2000/svg" style="display:block;max-width:420px;margin:6px auto;" role="img"><rect x="0" y="0" width="350" height="255" fill="#ffffff" rx="10"/><text x="175.0" y="16.0" fill="#6b7280" font-size="13" font-family="Georgia, serif" font-style="normal" font-weight="normal" text-anchor="middle">Polygone des effectifs cumulés croissants</text><line x1="44.0" y1="219.0" x2="336.0" y2="219.0" stroke="#e5e7eb" stroke-width="1" stroke-linecap="round"/><line x1="44.0" y1="174.8" x2="336.0" y2="174.8" stroke="#e5e7eb" stroke-width="1" stroke-linecap="round"/><line x1="44.0" y1="130.5" x2="336.0" y2="130.5" stroke="#e5e7eb" stroke-width="1" stroke-linecap="round"/><line x1="44.0" y1="86.2" x2="336.0" y2="86.2" stroke="#e5e7eb" stroke-width="1" stroke-linecap="round"/><line x1="44.0" y1="42.0" x2="336.0" y2="42.0" stroke="#e5e7eb" stroke-width="1" stroke-linecap="round"/><line x1="44.0" y1="219.0" x2="336.0" y2="219.0" stroke="#111827" stroke-width="1.6" stroke-linecap="round"/><line x1="44.0" y1="219.0" x2="44.0" y2="42.0" stroke="#111827" stroke-width="1.6" stroke-linecap="round"/><line x1="44.0" y1="219.0" x2="44.0" y2="224.0" stroke="#111827" stroke-width="1.4" stroke-linecap="round"/><text x="44.0" y="238.0" fill="#111827" font-size="12" font-family="Georgia, serif" font-style="normal" font-weight="normal" text-anchor="middle">30</text><line x1="102.4" y1="219.0" x2="102.4" y2="224.0" stroke="#111827" stroke-width="1.4" stroke-linecap="round"/><text x="102.4" y="238.0" fill="#111827" font-size="12" font-family="Georgia, serif" font-style="normal" font-weight="normal" text-anchor="middle">50</text><line x1="160.8" y1="219.0" x2="160.8" y2="224.0" stroke="#111827" stroke-width="1.4" stroke-linecap="round"/><text x="160.8" y="238.0" fill="#111827" font-size="12" font-family="Georgia, serif" font-style="normal" font-weight="normal" text-anchor="middle">70</text><line x1="219.2" y1="219.0" x2="219.2" y2="224.0" stroke="#111827" stroke-width="1.4" stroke-linecap="round"/><text x="219.2" y="238.0" fill="#111827" font-size="12" font-family="Georgia, serif" font-style="normal" font-weight="normal" text-anchor="middle">90</text><line x1="277.6" y1="219.0" x2="277.6" y2="224.0" stroke="#111827" stroke-width="1.4" stroke-linecap="round"/><text x="277.6" y="238.0" fill="#111827" font-size="12" font-family="Georgia, serif" font-style="normal" font-weight="normal" text-anchor="middle">110</text><line x1="336.0" y1="219.0" x2="336.0" y2="224.0" stroke="#111827" stroke-width="1.4" stroke-linecap="round"/><text x="336.0" y="238.0" fill="#111827" font-size="12" font-family="Georgia, serif" font-style="normal" font-weight="normal" text-anchor="middle">130</text><line x1="39.0" y1="219.0" x2="44.0" y2="219.0" stroke="#111827" stroke-width="1.4" stroke-linecap="round"/><text x="36.0" y="223.0" fill="#111827" font-size="12" font-family="Georgia, serif" font-style="normal" font-weight="normal" text-anchor="end">0</text><line x1="39.0" y1="174.8" x2="44.0" y2="174.8" stroke="#111827" stroke-width="1.4" stroke-linecap="round"/><text x="36.0" y="178.8" fill="#111827" font-size="12" font-family="Georgia, serif" font-style="normal" font-weight="normal" text-anchor="end">25</text><line x1="39.0" y1="130.5" x2="44.0" y2="130.5" stroke="#111827" stroke-width="1.4" stroke-linecap="round"/><text x="36.0" y="134.5" fill="#111827" font-size="12" font-family="Georgia, serif" font-style="normal" font-weight="normal" text-anchor="end">50</text><line x1="39.0" y1="86.2" x2="44.0" y2="86.2" stroke="#111827" stroke-width="1.4" stroke-linecap="round"/><text x="36.0" y="90.2" fill="#111827" font-size="12" font-family="Georgia, serif" font-style="normal" font-weight="normal" text-anchor="end">75</text><line x1="39.0" y1="42.0" x2="44.0" y2="42.0" stroke="#111827" stroke-width="1.4" stroke-linecap="round"/><text x="36.0" y="46.0" fill="#111827" font-size="12" font-family="Georgia, serif" font-style="normal" font-weight="normal" text-anchor="end">100</text><text x="336.0" y="250.0" fill="#6b7280" font-size="12.5" font-family="Georgia, serif" font-style="italic" font-weight="normal" text-anchor="end">durée (s)</text><text x="48.0" y="34.0" fill="#6b7280" font-size="12.5" font-family="Georgia, serif" font-style="italic" font-weight="normal" text-anchor="start">ECC</text><line x1="44.0" y1="219.0" x2="102.4" y2="210.2" stroke="#E65100" stroke-width="2.4" stroke-linecap="round"/><line x1="102.4" y1="210.2" x2="160.8" y2="192.4" stroke="#E65100" stroke-width="2.4" stroke-linecap="round"/><line x1="160.8" y1="192.4" x2="219.2" y2="157.1" stroke="#E65100" stroke-width="2.4" stroke-linecap="round"/><line x1="219.2" y1="157.1" x2="277.6" y2="59.7" stroke="#E65100" stroke-width="2.4" stroke-linecap="round"/><line x1="277.6" y1="59.7" x2="336.0" y2="42.0" stroke="#E65100" stroke-width="2.4" stroke-linecap="round"/><circle cx="44.0" cy="219.0" r="3.4" fill="#E65100"/><circle cx="102.4" cy="210.2" r="3.4" fill="#E65100"/><circle cx="160.8" cy="192.4" r="3.4" fill="#E65100"/><circle cx="219.2" cy="157.1" r="3.4" fill="#E65100"/><circle cx="277.6" cy="59.7" r="3.4" fill="#E65100"/><circle cx="336.0" cy="42.0" r="3.4" fill="#E65100"/><line x1="44.0" y1="174.8" x2="190.0" y2="174.8" stroke="#2E7D32" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="5 4"/><line x1="190.0" y1="174.8" x2="190.0" y2="219.0" stroke="#2E7D32" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="5 4"/><circle cx="190.0" cy="174.8" r="3.8" fill="#2E7D32"/><line x1="44.0" y1="130.5" x2="235.1" y2="130.5" stroke="#2E7D32" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="5 4"/><line x1="235.1" y1="130.5" x2="235.1" y2="219.0" stroke="#2E7D32" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="5 4"/><circle cx="235.1" cy="130.5" r="3.8" fill="#2E7D32"/><line x1="44.0" y1="86.2" x2="261.5" y2="86.2" stroke="#2E7D32" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="5 4"/><line x1="261.5" y1="86.2" x2="261.5" y2="219.0" stroke="#2E7D32" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="5 4"/><circle cx="261.5" cy="86.2" r="3.8" fill="#2E7D32"/><text x="192.9" y="213.7" fill="#2E7D32" font-size="13" font-family="Georgia, serif" font-style="italic" font-weight="normal" text-anchor="start">Q₁</text><text x="238.2" y="213.7" fill="#2E7D32" font-size="13" font-family="Georgia, serif" font-style="italic" font-weight="normal" text-anchor="start">Me</text><text x="264.5" y="213.7" fill="#2E7D32" font-size="13" font-family="Georgia, serif" font-style="italic" font-weight="normal" text-anchor="start">Q₃</text></svg><br>
-<p><b>3a)</b> Durée \(\geq70\) s : \(N-\mathrm{ECC}(70)=100-15=\boxed{85\text{ communications}}\)</p><br>
-<p><b>3b)</b> Entre 50 et 110 s : \(\mathrm{ECC}(110)-\mathrm{ECC}(50)=90-5=\boxed{85\text{ communications}}\)</p><br>
+<p><b>3a)</b> Durée \(\geq70\) s : \(N-\mathrm{ECC}(70)=100-15=\boxed{85\text{ communications}}\)</p>
+<p><b>3b)</b> Entre 50 et 110 s : \(\mathrm{ECC}(110)-\mathrm{ECC}(50)=90-5=\boxed{85\text{ communications}}\)</p>
 <p><b>3c) Médiane :</b> \(\dfrac{N}{2}=50\). La droite \(y=50\) coupe dans \([90;110[\) (entre ECC=35 et ECC=90).</p>
-<p>\(Me=90+\dfrac{50-35}{55}\times20=90+\dfrac{300}{55}\approx90+5{,}45\approx\boxed{95{,}45\text{ s}}\)</p><br>
+<p>\(Me=90+\dfrac{50-35}{55}\times20=90+\dfrac{300}{55}\approx90+5{,}45\approx\boxed{95{,}45\text{ s}}\)</p>
 <p><b>3d) Écart interquartile :</b></p>
 <p>\(Q_1\) : \(y=25\) → dans \([70;90[\) : \(Q_1=70+\dfrac{25-15}{20}\times20=70+10=\boxed{80\text{ s}}\)</p>
 <p>\(Q_3\) : \(y=75\) → dans \([90;110[\) : \(Q_3=90+\dfrac{75-35}{55}\times20=90+\dfrac{800}{55}\approx90+14{,}5\approx\boxed{104{,}5\text{ s}}\)</p>
-<p>Écart interquartile \(=Q_3-Q_1\approx104{,}5-80=\boxed{24{,}5\text{ s}}\)</p><br>
-<p><b>4)</b> \(\bar{x}=\dfrac{5\times40+10\times60+20\times80+55\times100+10\times120}{100}=\dfrac{200+600+1600+5500+1200}{100}=\dfrac{9100}{100}=\boxed{91\text{ s}}\)</p><br>
+<p>Écart interquartile \(=Q_3-Q_1\approx104{,}5-80=\boxed{24{,}5\text{ s}}\)</p>
+<p><b>4)</b> \(\bar{x}=\dfrac{5\times40+10\times60+20\times80+55\times100+10\times120}{100}=\dfrac{200+600+1600+5500+1200}{100}=\dfrac{9100}{100}=\boxed{91\text{ s}}\)</p>
 <p><b>5)</b> \(\overline{x^2}=\dfrac{5\times1600+10\times3600+20\times6400+55\times10000+10\times14400}{100}\)</p>
 <p>\(=\dfrac{8000+36000+128000+550000+144000}{100}=\dfrac{866000}{100}=8660\)</p>
 <p>\(V=8660-91^2=8660-8281=379\)</p>
@@ -249,22 +249,60 @@ List<Map<String, String>> getExos_statistique() {
     {
       'titre': """Exercice 6""",
       'contenu':
-          r"""<p>On considère quatre entiers \(a, b, c\) et \(d\) tels que \(a \leq b \leq c \leq d\).</p><br>
-<p>La moyenne est \(4\); le mode est \(3\); la médiane est \(3\); l'étendue est \(6\).</p><br>
+          r"""<p>On considère quatre entiers \(a, b, c\) et \(d\) tels que \(a \leq b \leq c \leq d\).</p>
+<p>La moyenne est \(4\); le mode est \(3\); la médiane est \(3\); l'étendue est \(6\).</p>
 <p>Trouver les valeurs de \(a, \; b, \; c\) et \(d\).</p>""",
       'corrige': r"""<h4>Corrigé Exercice 6</h4>
 <p><b>Conditions :</b></p>
 <p>\(\bullet\) Moyenne \(=4\) : \(\dfrac{a+b+c+d}{4}=4 \implies a+b+c+d=16\)</p>
 <p>\(\bullet\) Mode \(=3\) : 3 est la valeur la plus fréquente → au moins deux valeurs égales à 3</p>
 <p>\(\bullet\) Médiane \(=3\) : \(\dfrac{b+c}{2}=3 \implies b+c=6\)</p>
-<p>\(\bullet\) Étendue \(=6\) : \(d-a=6\)</p><br>
+<p>\(\bullet\) Étendue \(=6\) : \(d-a=6\)</p>
 <p><b>Résolution :</b></p>
 <p>De \(b+c=6\) et le mode est 3 : au moins deux valeurs égales à 3, donc \(b=c=3\).</p>
 <p>De \(a+b+c+d=16\) : \(a+3+3+d=16 \implies a+d=10\)</p>
 <p>De \(d-a=6\) et \(a+d=10\) : \(d=8\) et \(a=2\)</p>
-<p>Vérification : \(a\leq b\leq c\leq d \iff 2\leq3\leq3\leq8\) ✓</p>
-<p>Mode \(=3\) (valeur la plus fréquente, apparaît 2 fois) ✓</p>
+<p>Vérification : \(a\leq b\leq c\leq d \iff 2\leq3\leq3\leq8\) </p>
+<p>Mode \(=3\) (valeur la plus fréquente, apparaît 2 fois) </p>
 <p>\(\boxed{a=2\;;\;b=3\;;\;c=3\;;\;d=8}\)</p>""",
+    },
+    
+        {
+      'titre': """Exercice 7""",
+      'contenu':
+          r"""<p>Lors d'un contrôle de vitesse sur une partie de l'autoroute à péage limitée à \(100\text{ km/h}\), on a relevé les résultats donnés dans le tableau ci-dessous :</p>
+<table style="border-collapse:collapse;width:100%;background:#fff;box-shadow:none;border-radius:0;">
+<tr><td style="border:1px solid #000;background:#fff;color:#000;padding:6px 2px;text-align:center;font-size:13px;width:17%;">Vitesse en km/h</td><td style="border:1px solid #000;background:#fff;color:#000;padding:6px 2px;text-align:center;font-size:13px;">\([80\,;\,90[\)</td><td style="border:1px solid #000;background:#fff;color:#000;padding:6px 2px;text-align:center;font-size:13px;">\([90\,;\,100[\)</td><td style="border:1px solid #000;background:#fff;color:#000;padding:6px 2px;text-align:center;font-size:13px;">\([100\,;\,110[\)</td><td style="border:1px solid #000;background:#fff;color:#000;padding:6px 2px;text-align:center;font-size:13px;">\([110\,;\,120[\)</td><td style="border:1px solid #000;background:#fff;color:#000;padding:6px 2px;text-align:center;font-size:13px;">\([120\,;\,130[\)</td></tr>
+<tr><td style="border:1px solid #000;background:#fff;color:#000;padding:6px 2px;text-align:center;font-size:13px;width:17%;">Nombre de voitures</td><td style="border:1px solid #000;background:#fff;color:#000;padding:6px 2px;text-align:center;font-size:13px;">\(25\)</td><td style="border:1px solid #000;background:#fff;color:#000;padding:6px 2px;text-align:center;font-size:13px;">\(47\)</td><td style="border:1px solid #000;background:#fff;color:#000;padding:6px 2px;text-align:center;font-size:13px;">\(10\)</td><td style="border:1px solid #000;background:#fff;color:#000;padding:6px 2px;text-align:center;font-size:13px;">\(13\)</td><td style="border:1px solid #000;background:#fff;color:#000;padding:6px 2px;text-align:center;font-size:13px;">\(5\)</td></tr>
+</table>
+<p>Lors du contrôle, aucune voiture n'a roulé à \(100\text{ km/h}\).</p>
+<p>\(1)\) Calculer le pourcentage de voitures qui ont respecté la limite de vitesse.</p>
+<p>\(2)\) Calculer l'écart-type \(\sigma\) de cette série. Interpréter ce résultat.</p>
+<p>\(3)\) Déterminer les quartiles de cette série. Interpréter chacun de ces résultats.</p>
+<p>\(4)\) Les propriétaires des voitures qui n'ont pas respecté la limite de vitesse doivent payer une contravention de \(25\,000\text{ FCFA}\) à la société de surveillance des routes (SSR). Quel montant cette dernière aura-t-elle reçu ?</p>""",
+      'corrige': r"""<h4>Corrigé Exercice 7</h4>
+<p><b>Effectif total :</b> \(N=25+47+10+13+5=100\)</p>
+<p><b>1)</b> Les voitures qui ont respecté la limite roulaient à moins de \(100\text{ km/h}\), donc dans les deux premières classes : \(25+47=72\) voitures.</p>
+<p>\(\dfrac{72}{100}=0{,}72\), soit \(\boxed{72\,\%}\) des voitures.</p><br>
+<p><b>2)</b> Centres des classes : \(85\;;\;95\;;\;105\;;\;115\;;\;125\).</p>
+<p>Moyenne : \(\bar{x}=\dfrac{25\times85+47\times95+10\times105+13\times115+5\times125}{100}=\dfrac{9760}{100}=97{,}6\)</p>
+<p>Variance : \(V=\dfrac{25\times85^2+47\times95^2+10\times105^2+13\times115^2+5\times125^2}{100}-\bar{x}^2\)</p>
+<p>\(V=\dfrac{965\,100}{100}-97{,}6^2=9651-9525{,}76=125{,}24\)</p>
+<p>\(\boxed{\sigma=\sqrt{125{,}24}\approx11{,}2\text{ km/h}}\)</p>
+<p><i>Interprétation :</i> les vitesses s'écartent en moyenne d'environ \(11{,}2\text{ km/h}\) de la vitesse moyenne \(97{,}6\text{ km/h}\). Plus \(\sigma\) est grand, plus les vitesses sont dispersées.</p><br>
+<p><b>3)</b> Effectifs cumulés croissants : \(25\;;\;72\;;\;82\;;\;95\;;\;100\) (aux bornes \(90\;;\;100\;;\;110\;;\;120\;;\;130\)).</p>
+<p>\(\bullet\) \(Q_1\) correspond à \(25\,\%\) de l'effectif, soit \(25\) voitures : on l'atteint exactement à la borne \(90\). \(\boxed{Q_1=90}\)</p>
+<p>\(\bullet\) La médiane correspond à \(50\) voitures, dans la classe \([90\,;\,100[\). Par interpolation linéaire :</p>
+<p>\(Me=90+\dfrac{50-25}{72-25}\times10=90+\dfrac{250}{47}\approx\boxed{95{,}3}\)</p>
+<p>\(\bullet\) \(Q_3\) correspond à \(75\) voitures, dans la classe \([100\,;\,110[\) :</p>
+<p>\(Q_3=100+\dfrac{75-72}{82-72}\times10=\boxed{103}\)</p>
+<p><i>Interprétation :</i></p>
+<p>\(\bullet\) \(25\,\%\) des voitures roulaient à moins de \(90\text{ km/h}\).</p>
+<p>\(\bullet\) La moitié des voitures roulaient à moins de \(95{,}3\text{ km/h}\) (et l'autre moitié à plus).</p>
+<p>\(\bullet\) \(75\,\%\) des voitures roulaient à moins de \(103\text{ km/h}\), donc \(25\,\%\) roulaient à plus de \(103\text{ km/h}\).</p>
+<p><b>4)</b> Voitures en infraction : \(100-72=28\).</p>
+<p>Montant reçu par la SSR : \(28\times25\,000=700\,000\).</p>
+<p>\(\boxed{700\,000\text{ FCFA}}\)</p>""",
     },
   ];
 }

@@ -146,10 +146,10 @@ List<QuizQuestion> getQuizProduitScalaire() {
       correctOptionId: 'id_3',
       options: [
         QuizOption('id_1',
-            r"""<h4>\(\overrightarrow{MA}\cdot\overrightarrow{MB}>0\)</h4>"""),
-        QuizOption('id_2', r"""<h4>\(MA=2MB\)</h4>"""),
+            r"""<h4>\(\overrightarrow{MA}=\overrightarrow{MB}\)</h4>"""),
+        QuizOption('id_2', r"""<h4>\(\overrightarrow{MA}\cdot\overrightarrow{MB}=0\)</h4>"""),
         QuizOption('id_3',
-            r"""<h4>\(\overrightarrow{MA}\cdot\overrightarrow{MB}=0\) ou \(MA=MB\)</h4>"""),
+            r"""<h4> \(MA=MB\)</h4>"""),
       ],
       explanation: r"""<h4>✅ Explication</h4>
 <p>La médiatrice de \([AB]\) est l'ensemble des points équidistants de \(A\) et \(B\) :</p>
@@ -212,6 +212,20 @@ List<QuizQuestion> getQuizProduitScalaire() {
       explanation: r"""<h4>✅ Explication</h4>
 <p>C'est l'identité remarquable \((a-b)(a+b)=a^2-b^2\) appliquée aux vecteurs :</p>
 <p>\((\overrightarrow{u}-\overrightarrow{v})\cdot(\overrightarrow{u}+\overrightarrow{v})=\overrightarrow{u}^2-\overrightarrow{v}^2=\|\overrightarrow{u}\|^2-\|\overrightarrow{v}\|^2\)</p>""",
+    ),
+      QuizQuestion(
+      statement:
+          r"""<h4>L'équation d'un cercle de centre \(O(0,0)\) et de rayon \(5\) est :</h4>""",
+      correctOptionId: 'id_2',
+      options: [
+        QuizOption('id_1', r"""<h4>\(x+y=5\)</h4>"""),
+        QuizOption('id_2', r"""<h4>\(x^2+y^2=25\)</h4>"""),
+        QuizOption('id_3', r"""<h4>\(x^2+y^2=5\)</h4>"""),
+      ],
+      explanation: r"""<h4>✅ Explication</h4>
+<p>Un cercle de centre \(\Omega(a,b)\) et de rayon \(R\) a pour équation :</p>
+<p>\((x-a)^2+(y-b)^2=R^2\)</p>
+<p>Ici \(\Omega=(0,0)\) et \(R=5\) : \(\boxed{x^2+y^2=25}\)</p>""",
     ),
   ];
 }

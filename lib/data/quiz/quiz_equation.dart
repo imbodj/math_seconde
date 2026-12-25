@@ -217,5 +217,38 @@ List<QuizQuestion> getQuizEquation() {
 <p>\(\Delta=(k+2)^2-8k=k^2+4k+4-8k=k^2-4k+4=(k-2)^2\)</p>
 <p>\(\Delta=0 \iff (k-2)^2=0 \iff \boxed{k=2}\)</p>""",
     ),
+        QuizQuestion(
+      statement:
+          r"""<h4>Pour trouver deux nombres de somme \(8\) et de produit \(15\), on résout l'équation :</h4>""",
+      correctOptionId: 'id_2',
+      options: [
+        QuizOption('id_1', r"""<h4>\(X^2+8X+15=0\)</h4>"""),
+        QuizOption('id_2', r"""<h4>\(X^2-8X+15=0\)</h4>"""),
+        QuizOption('id_3', r"""<h4>\(X^2-15X+8=0\)</h4>"""),
+      ],
+      explanation: r"""<h4>✅ Explication</h4>
+<p>Si deux nombres ont pour somme \(S\) et pour produit \(P\), ils sont les solutions de \(X^2-SX+P=0\), car \((X-x_1)(X-x_2)=X^2-(x_1+x_2)X+x_1x_2\).</p>
+<p>Ici \(S=8\) et \(P=15\) : \(\boxed{X^2-8X+15=0}\)</p>
+<p>\(\Delta=64-60=4\), donc \(X=\dfrac{8-2}{2}=3\) ou \(X=\dfrac{8+2}{2}=5\).</p>
+<p>Vérification : \(3+5=8\) ✓ et \(3\times5=15\) ✓</p>
+<p>Attention : le coefficient de \(X\) est \(-S\) (et non \(+S\)), et le terme constant est \(P\) (et non \(S\)).</p>""",
+    ),
+        QuizQuestion(
+      statement:
+          r"""<h4>On résout l'équation \(x^4-10x^2+9=0\) en posant \(X=x^2\). L'ensemble des solutions dans \(\mathbb{R}\) est :</h4>""",
+      correctOptionId: 'id_2',
+      options: [
+        QuizOption('id_1', r"""<h4>\(\{1\;;\;9\}\)</h4>"""),
+        QuizOption('id_2', r"""<h4>\(\{-3\;;\;-1\;;\;1\;;\;3\}\)</h4>"""),
+        QuizOption('id_3', r"""<h4>\(\{-3\;;\;3\}\)</h4>"""),
+      ],
+      explanation: r"""<h4>✅ Explication</h4>
+<p>Comme \(x^4=(x^2)^2\), on pose \(X=x^2\) (avec \(X\geq0\)). L'équation devient du second degré en \(X\) :</p>
+<p>\(X^2-10X+9=0\)</p>
+<p>\(\Delta=100-36=64\), donc \(X=\dfrac{10-8}{2}=1\) ou \(X=\dfrac{10+8}{2}=9\). Les deux valeurs sont positives.</p>
+<p>On revient à \(x\) : \(x^2=1\iff x=\pm1\) et \(x^2=9\iff x=\pm3\).</p>
+<p>\(\boxed{S=\{-3\;;\;-1\;;\;1\;;\;3\}}\)</p>
+<p>Attention : \(1\) et \(9\) sont les valeurs de \(X\), pas de \(x\). Chaque valeur positive de \(X\) donne deux valeurs de \(x\).</p>""",
+    ),
   ];
 }

@@ -5,12 +5,12 @@ List<Map<String, String>> getCours_vecteur() {
     {
       'titre': """Notion de vecteur""",
       'contenu': r"""<h4>1) Définition</h4>
-<p>Un vecteur non nul est caractérisé par sa direction, son sens et sa norme.</p>
+<p>Un vecteur non nul est caractérisé par sa direction, son sens et sa longueur.</p>
 <h4>2) Propriété fondamentale</h4>
-<p>Pour tout point \(A\) et tout vecteur \(\overrightarrow{u}\), il existe un unique point \(M\) tel que : \(\overrightarrow{u}=\overrightarrow{AM}\).</p>
+<p>Pour tout point \(A\) et tout vecteur \(\overrightarrow{u}\), il existe un unique point \(B\) tel que : \(\overrightarrow{u}=\overrightarrow{AB}\).</p>
 <h4>3) Norme d'un vecteur</h4>
-<p>On appelle norme du vecteur \(\overrightarrow{u}=\overrightarrow{AB}\) le réel positif \(AB\).</p>
-<p>On la note \(\lVert\overrightarrow{u}\rVert\) et on a : \(\lVert\overrightarrow{u}\rVert=\lVert\overrightarrow{AB}\rVert=AB\)</p><br>
+<p>On appelle norme du vecteur \(\overrightarrow{u}=\overrightarrow{AB}\), le réel positif \(AB\).</p>
+<p>On la note \(\lVert\overrightarrow{u}\rVert\) et on a : \(\lVert\overrightarrow{u}\rVert=\lVert\overrightarrow{AB}\rVert=AB\)</p>
 <p><b>NB :</b> La norme d'un vecteur est aussi appelée la longueur du vecteur.</p>
 <h4>4) Égalité de deux vecteurs</h4>
 <p>Deux vecteurs non nuls \(\overrightarrow{AB}\) et \(\overrightarrow{CD}\) sont égaux lorsqu'ils ont même direction, même sens et même norme.</p>
@@ -23,25 +23,26 @@ List<Map<String, String>> getCours_vecteur() {
 <p style="text-align:center;"><img src="/assets/vecte.jpeg" width="250"></p><br>
 <p>Pour tous points \(A\), \(B\) et \(C\), on a la relation de Chasles :</p>
 <p>\(\overrightarrow{AB}+\overrightarrow{BC}=\overrightarrow{AC}\)</p><br>
-<p><b>Point méthode :</b></p>
+<p><b>Méthode  de construction:</b></p>
 <p>\(\bullet\) Pour construire \(\overrightarrow{u}+\overrightarrow{v}\), on dessine un représentant de \(\overrightarrow{u}\) et un de \(\overrightarrow{v}\) de même origine ;</p>
 <p>\(\overrightarrow{u}+\overrightarrow{v}\) est alors l'une des diagonales du parallélogramme construit sur \(\overrightarrow{u}\) et \(\overrightarrow{v}\).</p>
-<svg viewBox="0 0 348.0 227.4" width="100%" xmlns="http://www.w3.org/2000/svg" style="display:block;max-width:420px;margin:6px auto;" role="img"><rect x="0" y="0" width="348.0" height="227.4" fill="#ffffff" rx="10"/><polygon points="56.2,147.4 189.2,147.4 246.2,56.2 113.2,56.2" fill="rgba(21,101,192,0.07)" stroke="none" stroke-width="1"/><line x1="189.2" y1="147.4" x2="246.2" y2="56.2" stroke="#6b7280" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="5 4"/><line x1="113.2" y1="56.2" x2="246.2" y2="56.2" stroke="#6b7280" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="5 4"/><line x1="56.2" y1="147.4" x2="180.2" y2="147.4" stroke="#1565C0" stroke-width="2.4" stroke-linecap="round"/><polygon points="189.2,147.4 180.2,151.2 180.2,143.6" fill="#1565C0" stroke="none" stroke-width="1"/><line x1="56.2" y1="147.4" x2="108.4" y2="63.8" stroke="#2E7D32" stroke-width="2.4" stroke-linecap="round"/><polygon points="113.2,56.2 111.6,65.8 105.2,61.8" fill="#2E7D32" stroke="none" stroke-width="1"/><line x1="56.2" y1="147.4" x2="238.1" y2="60.1" stroke="#E65100" stroke-width="2.8" stroke-linecap="round"/><polygon points="246.2,56.2 239.7,63.5 236.5,56.7" fill="#E65100" stroke="none" stroke-width="1"/><circle cx="56.2" cy="147.4" r="3.4" fill="#111827"/><text x="46.2" y="166.4" fill="#111827" font-size="17" font-family="Georgia, serif" font-style="italic" font-weight="normal" text-anchor="middle">A</text><circle cx="189.2" cy="147.4" r="3.4" fill="#111827"/><text x="191.2" y="169.4" fill="#111827" font-size="17" font-family="Georgia, serif" font-style="italic" font-weight="normal" text-anchor="middle">B</text><circle cx="113.2" cy="56.2" r="3.4" fill="#111827"/><text x="107.2" y="49.2" fill="#111827" font-size="17" font-family="Georgia, serif" font-style="italic" font-weight="normal" text-anchor="middle">D</text><circle cx="246.2" cy="56.2" r="3.4" fill="#111827"/><text x="258.2" y="55.2" fill="#111827" font-size="17" font-family="Georgia, serif" font-style="italic" font-weight="normal" text-anchor="middle">C</text><text x="122.7" y="169.4" fill="#1565C0" font-size="16" font-family="Georgia, serif" font-style="italic" font-weight="normal" text-anchor="middle">u</text><line x1="118.0" y1="154.2" x2="127.5" y2="154.2" stroke="#1565C0" stroke-width="1.3" stroke-linecap="round"/><polygon points="130.4,154.2 125.5,151.7 125.5,156.7" fill="#1565C0" stroke="none" stroke-width="1"/><text x="68.7" y="101.8" fill="#2E7D32" font-size="16" font-family="Georgia, serif" font-style="italic" font-weight="normal" text-anchor="middle">v</text><line x1="63.9" y1="86.6" x2="73.4" y2="86.6" stroke="#2E7D32" stroke-width="1.3" stroke-linecap="round"/><polygon points="76.4,86.6 71.4,84.1 71.4,89.1" fill="#2E7D32" stroke="none" stroke-width="1"/><text x="159.2" y="87.8" fill="#E65100" font-size="16" font-family="Georgia, serif" font-style="italic" font-weight="normal" text-anchor="middle">u + v</text><line x1="145.4" y1="72.6" x2="172.9" y2="72.6" stroke="#E65100" stroke-width="1.3" stroke-linecap="round"/><polygon points="175.9,72.6 170.9,70.1 170.9,75.1" fill="#E65100" stroke="none" stroke-width="1"/><text x="174.0" y="219.4" fill="#111827" font-size="13" font-family="Georgia, serif" font-style="normal" font-weight="normal" text-anchor="middle">Somme : règle du parallélogramme et relation de Chasles</text></svg>
-<p>\(\bullet\) Une autre méthode consiste à placer un représentant de \(\overrightarrow{v}\) à l'extrémité de \(\overrightarrow{u}\).</p><br>
+<svg viewBox="0 0 348.0 227.4" width="100%" xmlns="http://www.w3.org/2000/svg" style="display:block;max-width:420px;margin:6px auto;" role="img"><rect x="0" y="0" width="348.0" height="227.4" fill="#ffffff" rx="10"/><polygon points="56.2,147.4 189.2,147.4 246.2,56.2 113.2,56.2" fill="rgba(21,101,192,0.07)" stroke="none" stroke-width="1"/><line x1="189.2" y1="147.4" x2="246.2" y2="56.2" stroke="#6b7280" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="5 4"/><line x1="113.2" y1="56.2" x2="246.2" y2="56.2" stroke="#6b7280" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="5 4"/><line x1="56.2" y1="147.4" x2="180.2" y2="147.4" stroke="#1565C0" stroke-width="2.4" stroke-linecap="round"/><polygon points="189.2,147.4 180.2,151.2 180.2,143.6" fill="#1565C0" stroke="none" stroke-width="1"/><line x1="56.2" y1="147.4" x2="108.4" y2="63.8" stroke="#2E7D32" stroke-width="2.4" stroke-linecap="round"/><polygon points="113.2,56.2 111.6,65.8 105.2,61.8" fill="#2E7D32" stroke="none" stroke-width="1"/><line x1="56.2" y1="147.4" x2="238.1" y2="60.1" stroke="#E65100" stroke-width="2.8" stroke-linecap="round"/><polygon points="246.2,56.2 239.7,63.5 236.5,56.7" fill="#E65100" stroke="none" stroke-width="1"/><circle cx="56.2" cy="147.4" r="3.4" fill="#111827"/><text x="46.2" y="166.4" fill="#111827" font-size="17" font-family="Georgia, serif" font-style="italic" font-weight="normal" text-anchor="middle">A</text><circle cx="189.2" cy="147.4" r="3.4" fill="#111827"/><text x="191.2" y="169.4" fill="#111827" font-size="17" font-family="Georgia, serif" font-style="italic" font-weight="normal" text-anchor="middle">B</text><circle cx="113.2" cy="56.2" r="3.4" fill="#111827"/><text x="107.2" y="49.2" fill="#111827" font-size="17" font-family="Georgia, serif" font-style="italic" font-weight="normal" text-anchor="middle">D</text><circle cx="246.2" cy="56.2" r="3.4" fill="#111827"/><text x="258.2" y="55.2" fill="#111827" font-size="17" font-family="Georgia, serif" font-style="italic" font-weight="normal" text-anchor="middle">C</text><text x="122.7" y="169.4" fill="#1565C0" font-size="16" font-family="Georgia, serif" font-style="italic" font-weight="normal" text-anchor="middle">u</text><line x1="118.0" y1="154.2" x2="127.5" y2="154.2" stroke="#1565C0" stroke-width="1.3" stroke-linecap="round"/><polygon points="130.4,154.2 125.5,151.7 125.5,156.7" fill="#1565C0" stroke="none" stroke-width="1"/><text x="68.7" y="101.8" fill="#2E7D32" font-size="16" font-family="Georgia, serif" font-style="italic" font-weight="normal" text-anchor="middle">v</text><line x1="63.9" y1="86.6" x2="73.4" y2="86.6" stroke="#2E7D32" stroke-width="1.3" stroke-linecap="round"/><polygon points="76.4,86.6 71.4,84.1 71.4,89.1" fill="#2E7D32" stroke="none" stroke-width="1"/><text x="159.2" y="87.8" fill="#E65100" font-size="16" font-family="Georgia, serif" font-style="italic" font-weight="normal" text-anchor="middle">u + v</text><line x1="145.4" y1="72.6" x2="172.9" y2="72.6" stroke="#E65100" stroke-width="1.3" stroke-linecap="round"/><polygon points="175.9,72.6 170.9,70.1 170.9,75.1" fill="#E65100" stroke="none" stroke-width="1"/><text x="174.0" y="219.4" fill="#111827" font-size="13" font-family="Georgia, serif" font-style="normal" font-weight="normal" text-anchor="middle">Somme : règle du parallélogramme</text></svg>
+<p>\(\bullet\) Une autre méthode consiste à placer un représentant de \(\overrightarrow{v}\) à l'extrémité de \(\overrightarrow{u}\;\)(Somme : règle  de  la  relation de Chasles)</p>
+
 <h4>6) Produit d'un réel par un vecteur</h4>
 <p>Le produit du réel \(a\neq 0\) par le vecteur \(\overrightarrow{u}\) est un vecteur noté \(a\overrightarrow{u}\).</p>
 <p>\(\bullet\) Si \(a < 0\) alors \(a\overrightarrow{u}\) et \(\overrightarrow{u}\) sont de sens contraires.</p>
 <p>\(\bullet\) Si \(a > 0\) alors \(a\overrightarrow{u}\) et \(\overrightarrow{u}\) sont de même sens.</p>
 <p>\(\bullet \; \lVert a\overrightarrow{u}\rVert=|a|\times\lVert\overrightarrow{u}\rVert\)</p>
-<svg viewBox="0 0 353.59999999999997 190.0" width="100%" xmlns="http://www.w3.org/2000/svg" style="display:block;max-width:420px;margin:6px auto;" role="img"><rect x="0" y="0" width="353.59999999999997" height="190.0" fill="#ffffff" rx="10"/><line x1="19.0" y1="45.7" x2="80.1" y2="30.5" stroke="#1565C0" stroke-width="2.8" stroke-linecap="round"/><polygon points="88.8,28.3 81.0,34.2 79.2,26.8" fill="#1565C0" stroke="none" stroke-width="1"/><circle cx="19.0" cy="45.7" r="2.6" fill="#1565C0"/><line x1="27.7" y1="80.7" x2="158.7" y2="48.0" stroke="#E65100" stroke-width="2.8" stroke-linecap="round"/><polygon points="167.4,45.8 159.6,51.7 157.8,44.3" fill="#E65100" stroke="none" stroke-width="1"/><circle cx="27.7" cy="80.7" r="2.6" fill="#E65100"/><line x1="141.2" y1="89.5" x2="97.5" y2="100.4" stroke="#2E7D32" stroke-width="2.8" stroke-linecap="round"/><polygon points="88.8,102.5 96.6,96.7 98.4,104.0" fill="#2E7D32" stroke="none" stroke-width="1"/><circle cx="141.2" cy="89.5" r="2.6" fill="#2E7D32"/><text x="51.9" y="23.0" fill="#1565C0" font-size="16" font-family="Georgia, serif" font-style="italic" font-weight="normal" text-anchor="middle">u</text><line x1="47.2" y1="7.8" x2="56.7" y2="7.8" stroke="#1565C0" stroke-width="1.3" stroke-linecap="round"/><polygon points="59.7,7.8 54.7,5.3 54.7,10.3" fill="#1565C0" stroke="none" stroke-width="1"/><text x="95.6" y="49.3" fill="#E65100" font-size="16" font-family="Georgia, serif" font-style="italic" font-weight="normal" text-anchor="middle">2u</text><line x1="88.6" y1="34.1" x2="102.6" y2="34.1" stroke="#E65100" stroke-width="1.3" stroke-linecap="round"/><polygon points="105.6,34.1 100.6,31.6 100.6,36.6" fill="#E65100" stroke="none" stroke-width="1"/><text x="113.0" y="82.0" fill="#2E7D32" font-size="16" font-family="Georgia, serif" font-style="italic" font-weight="normal" text-anchor="middle">−0,5u</text><line x1="99.2" y1="66.8" x2="126.7" y2="66.8" stroke="#2E7D32" stroke-width="1.3" stroke-linecap="round"/><polygon points="129.7,66.8 124.7,64.3 124.7,69.3" fill="#2E7D32" stroke="none" stroke-width="1"/><text x="238.0" y="79.6" fill="#6b7280" font-size="13" font-family="Georgia, serif" font-style="normal" font-weight="normal" text-anchor="start">même direction,</text><text x="238.0" y="99.4" fill="#6b7280" font-size="13" font-family="Georgia, serif" font-style="normal" font-weight="normal" text-anchor="start">sens et longueur</text><text x="238.0" y="119.2" fill="#6b7280" font-size="13" font-family="Georgia, serif" font-style="normal" font-weight="normal" text-anchor="start">selon le signe et |a|</text><text x="176.8" y="182.0" fill="#111827" font-size="13" font-family="Georgia, serif" font-style="normal" font-weight="normal" text-anchor="middle">Produit d'un vecteur par un réel</text></svg><br>
+<svg viewBox="0 0 353.59999999999997 190.0" width="100%" xmlns="http://www.w3.org/2000/svg" style="display:block;max-width:420px;margin:6px auto;" role="img"><rect x="0" y="0" width="353.59999999999997" height="190.0" fill="#ffffff" rx="10"/><line x1="19.0" y1="45.7" x2="80.1" y2="30.5" stroke="#1565C0" stroke-width="2.8" stroke-linecap="round"/><polygon points="88.8,28.3 81.0,34.2 79.2,26.8" fill="#1565C0" stroke="none" stroke-width="1"/><circle cx="19.0" cy="45.7" r="2.6" fill="#1565C0"/><line x1="27.7" y1="80.7" x2="158.7" y2="48.0" stroke="#E65100" stroke-width="2.8" stroke-linecap="round"/><polygon points="167.4,45.8 159.6,51.7 157.8,44.3" fill="#E65100" stroke="none" stroke-width="1"/><circle cx="27.7" cy="80.7" r="2.6" fill="#E65100"/><line x1="141.2" y1="89.5" x2="97.5" y2="100.4" stroke="#2E7D32" stroke-width="2.8" stroke-linecap="round"/><polygon points="88.8,102.5 96.6,96.7 98.4,104.0" fill="#2E7D32" stroke="none" stroke-width="1"/><circle cx="141.2" cy="89.5" r="2.6" fill="#2E7D32"/><text x="51.9" y="23.0" fill="#1565C0" font-size="16" font-family="Georgia, serif" font-style="italic" font-weight="normal" text-anchor="middle">u</text><line x1="47.2" y1="7.8" x2="56.7" y2="7.8" stroke="#1565C0" stroke-width="1.3" stroke-linecap="round"/><polygon points="59.7,7.8 54.7,5.3 54.7,10.3" fill="#1565C0" stroke="none" stroke-width="1"/><text x="95.6" y="49.3" fill="#E65100" font-size="16" font-family="Georgia, serif" font-style="italic" font-weight="normal" text-anchor="middle">2u</text><line x1="88.6" y1="34.1" x2="102.6" y2="34.1" stroke="#E65100" stroke-width="1.3" stroke-linecap="round"/><polygon points="105.6,34.1 100.6,31.6 100.6,36.6" fill="#E65100" stroke="none" stroke-width="1"/><text x="113.0" y="82.0" fill="#2E7D32" font-size="16" font-family="Georgia, serif" font-style="italic" font-weight="normal" text-anchor="middle">−0,5u</text><line x1="99.2" y1="66.8" x2="126.7" y2="66.8" stroke="#2E7D32" stroke-width="1.3" stroke-linecap="round"/><polygon points="129.7,66.8 124.7,64.3 124.7,69.3" fill="#2E7D32" stroke="none" stroke-width="1"/><text x="238.0" y="79.6" fill="#6b7280" font-size="13" font-family="Georgia, serif" font-style="normal" font-weight="normal" text-anchor="start">même direction,</text><text x="238.0" y="99.4" fill="#6b7280" font-size="13" font-family="Georgia, serif" font-style="normal" font-weight="normal" text-anchor="start">sens et longueur</text><text x="238.0" y="119.2" fill="#6b7280" font-size="13" font-family="Georgia, serif" font-style="normal" font-weight="normal" text-anchor="start">selon le signe et |a|</text><text x="176.8" y="182.0" fill="#111827" font-size="13" font-family="Georgia, serif" font-style="normal" font-weight="normal" text-anchor="middle">Produit d'un vecteur par un réel</text></svg>
 <h4>7) Propriétés des vecteurs</h4>
-<p>Pour tous vecteurs \(\overrightarrow{u}\), \(\overrightarrow{v}\), \(\overrightarrow{w}\) et tous réels \(a\), \(b\) :</p>
+<p>Pour tous vecteurs \(\overrightarrow{u}\), \(\overrightarrow{v}\), \(\overrightarrow{w}\) et tous réels \(a\) et \(b\) :</p>
 <p>\(\bullet \; \overrightarrow{u}+\overrightarrow{v}=\overrightarrow{v}+\overrightarrow{u}\)</p>
 <p>\(\bullet \; \overrightarrow{u}+(\overrightarrow{v}+\overrightarrow{w})=(\overrightarrow{u}+\overrightarrow{v})+\overrightarrow{w}\)</p>
 <p>\(\bullet \; \overrightarrow{u}+\overrightarrow{0}=\overrightarrow{0}+\overrightarrow{u}=\overrightarrow{u}\)</p>
 <p>\(\bullet \; a(\overrightarrow{u}+\overrightarrow{v})=a\overrightarrow{u}+a\overrightarrow{v}\)</p>
 <p>\(\bullet \; a(b\overrightarrow{u})=(ab)\overrightarrow{u}\)</p>
-<p>\(\bullet \; 1\cdot\overrightarrow{u}=\overrightarrow{u}\)</p><br>
+<p>\(\bullet \; 1\cdot\overrightarrow{u}=\overrightarrow{u}\)</p>
 <h4>8) Position relative</h4>
 <p> \(a)\) Le point \(I\) est le milieu de \([AB]\) si et seulement si l'une des conditions suivantes est vérifiée :</p>
 <p>\(\bullet \; \overrightarrow{AI}=\dfrac{1}{2}\overrightarrow{AB} \qquad \bullet \; \overrightarrow{IA}+\overrightarrow{IB}=\overrightarrow{0} \qquad \bullet \; \overrightarrow{AI}=\overrightarrow{IB}\)</p>
@@ -51,7 +52,7 @@ List<Map<String, String>> getCours_vecteur() {
 <p> \(c)\) Deux vecteurs sont colinéaires si l'un est nul ou s'ils ont la même direction.</p>
 <p>Cela équivaut à l'existence d'un réel \(\alpha\) tel que : \(\overrightarrow{v}=\alpha\overrightarrow{u}\) ou \(\overrightarrow{u}=\alpha\overrightarrow{v}\).</p><br>
 <p> \(d)\) Les points \(A\), \(B\) et \(C\) sont alignés si et seulement si \(\overrightarrow{AB}\) et \(\overrightarrow{AC}\) sont colinéaires.</p><br>
-<p>\(e)\) Les droites \((AB)\) et \((CD)\) sont parallèles si et seulement si \(\overrightarrow{AB}\) et \(\overrightarrow{CD}\) sont colinéaires.</p><br>
+<p>\(e)\) Les droites \((AB)\) et \((CD)\) sont parallèles si et seulement si \(\overrightarrow{AB}\) et \(\overrightarrow{CD}\) sont colinéaires.</p>
 <p><b>Point méthode :</b></p>
 <p>Pour prouver que \(\overrightarrow{IJ}\) et \(\overrightarrow{IK}\) sont colinéaires, on les exprime en fonction de deux vecteurs</p>
 <p>\(\overrightarrow{AB}\) et \(\overrightarrow{AC}\) non colinéaires, puis on compare les deux expressions pour en déduire une relation.</p>""",
@@ -60,13 +61,13 @@ List<Map<String, String>> getCours_vecteur() {
       'titre': """Barycentre de deux points""",
       'contenu': r"""<h4>1) Théorème et définition</h4>
 <p>Soient \(A\) et \(B\) deux points, \(a\) et \(b\) deux réels avec \(a+b\neq 0\); il existe un unique point \(G\) tel que :</p>
-<p>\(a\overrightarrow{GA}+b\overrightarrow{GB}=\overrightarrow{0}\)</p><br>
+<p>\(a\overrightarrow{GA}+b\overrightarrow{GB}=\overrightarrow{0}\)</p>
 <p>\(G\) est appelé barycentre du système \(\{(A,a)\;;\;(B,b)\}\).</p>
-<p>Si \(a=b\), alors \(G\) est appelé isobarycentre des points \(A\) et \(B\).</p><br>
+<p>\(\bullet\) Les couples \((A,a)\) et \((B,b)\) sont appelés points pondérés.</p>
 <p><b>Notation :</b></p>
 <p>\(G=\mathrm{bar}\{(A,a)\;;\;(B,b)\}\)</p><br>
-<p>\(\bullet\) Les couples \((A,a)\) et \((B,b)\) sont appelés points pondérés.</p>
-<p>\(\bullet\) L'isobarycentre de \(A\) et \(B\) est le milieu de \([AB]\).</p><br>
+<p>Si \(a=b\), alors \(G\) est appelé isobarycentre des points \(A\) et \(B\).</p>
+<p>\(\bullet\) L'isobarycentre de \(A\) et \(B\) est le milieu de \([AB]\).</p>
 <p><b>Construction de \(G\) :</b></p>
 <p>\(a\overrightarrow{GA}+b\overrightarrow{GB}=\overrightarrow{0}\) équivaut à \(\overrightarrow{AG}=\dfrac{b}{a+b}\overrightarrow{AB}\)</p>
 <p>Cette égalité permet de construire le point \(G\).</p>
@@ -75,10 +76,10 @@ List<Map<String, String>> getCours_vecteur() {
 <p> \(a)\) Le barycentre de deux points \(A\) et \(B\) appartient à la droite \((AB)\).</p>
 <p><b>b) Homogénéité :</b></p>
 <p>On ne change pas le barycentre d'un système en multipliant tous ses coefficients par un même réel \(k\neq 0\) :</p>
-<p>\(G=\mathrm{bar}\{(A,a)\;;\;(B,b)\}=\mathrm{bar}\{(A,ka)\;;\;(B,kb)\}\)</p><br>
+<p>\(G=\mathrm{bar}\{(A,a)\;;\;(B,b)\}=\mathrm{bar}\{(A,ka)\;;\;(B,kb)\}\)</p>
 <p><b>c) Caractérisation du barycentre de deux points :</b></p>
 <p>\(G=\mathrm{bar}\{(A,a)\;;\;(B,b)\}\) si et seulement si pour tout point \(M\) du plan :</p>
-<p>\(a\overrightarrow{MA}+b\overrightarrow{MB}=(a+b)\overrightarrow{MG}\)</p><br>
+<p>\(a\overrightarrow{MA}+b\overrightarrow{MB}=(a+b)\overrightarrow{MG}\)</p>
 <p><b>NB :</b> Si \(a+b=0\) alors \(a\overrightarrow{MA}+b\overrightarrow{MB}\) est un vecteur constant.</p>""",
     },
     {
@@ -86,11 +87,11 @@ List<Map<String, String>> getCours_vecteur() {
       'contenu': r"""<h4>1) Théorème et définition</h4>
 <p>Soient \(A\), \(B\) et \(C\) trois points, \(a\), \(b\) et \(c\) trois réels avec \(a+b+c\neq 0\) ; il existe un unique point \(G\) tel que :</p>
 <p>il existe un unique point \(G\) tel que :</p>
-<p>\(a\overrightarrow{GA}+b\overrightarrow{GB}+c\overrightarrow{GC}=\overrightarrow{0}\)</p><br>
+<p>\(a\overrightarrow{GA}+b\overrightarrow{GB}+c\overrightarrow{GC}=\overrightarrow{0}\)</p>
 <p>\(G\) est appelé barycentre du système \(\{(A,a)\;;\;(B,b)\;;\;(C,c)\}\).</p>
-<p>Si \(a=b=c\), alors \(G\) est appelé isobarycentre des points \(A\), \(B\) et \(C\).</p><br>
 <p><b>Notation :</b></p>
 <p>\(G=\mathrm{bar}\{(A,a)\;;\;(B,b)\;;\;(C,c)\}\)</p>
+<p>Si \(a=b=c\), alors \(G\) est appelé isobarycentre des points \(A\), \(B\) et \(C\).</p>
 <p>\(\bullet\) L'isobarycentre de \(A\), \(B\) et \(C\) est le centre de gravité du triangle \(ABC\).</p>
 <p><b>Construction de \(G\) :</b></p>
 <p>\(a\overrightarrow{GA}+b\overrightarrow{GB}+c\overrightarrow{GC}=\overrightarrow{0}\) équivaut à</p>
@@ -231,6 +232,55 @@ List<Map<String, String>> getExos_vecteur() {
 <p>\(K'\) est sur \((AB)\) et sur \((CG)\) : \(K'=K\).</p>
 <p>\(\overrightarrow{AK}=\dfrac{3}{5}\overrightarrow{AB}\), d'où \(\boxed{K=\mathrm{bar}\{(A,2);(B,3)\}}\) (le coefficient de \(B\) est le numérateur de \(\dfrac{AK}{AB}\)).</p>
 <p><i>Contrôle :</i> \(AK=\dfrac{3}{5}\times10=6\).</p>""",
+    },
+        {
+      'titre': """Exercice 6""",
+      'contenu':
+          r"""<p>Soit \(ABCD\) un parallélogramme.</p>
+<p>\(1)\) Définir \(A\) comme barycentre des points \(B\), \(C\) et \(D\) affectés de coefficients à préciser.</p>
+<p>\(2)\) Soit \(G\) le barycentre des points pondérés \((A\,;1)\), \((B\,;1)\) et \((D\,;2)\).</p>
+<p>\(a)\) Écrire le vecteur \(\overrightarrow{CG}\) en fonction des vecteurs \(\overrightarrow{CA}\), \(\overrightarrow{CB}\) et \(\overrightarrow{CD}\).</p>
+<p>\(b)\) Écrire plus simplement le vecteur \(\dfrac14\overrightarrow{AB}+\dfrac12\overrightarrow{AD}\).</p>""",
+      'corrige': r"""<h4>Corrigé Exercice 7</h4>
+<p><b>1)</b> \(ABCD\) est un parallélogramme, donc \(\overrightarrow{AC}=\overrightarrow{AB}+\overrightarrow{AD}\), c'est-à-dire :</p>
+<p>\(\overrightarrow{AB}+\overrightarrow{AD}-\overrightarrow{AC}=\overrightarrow{0}\)</p>
+<p>La somme des coefficients vaut \(1+1-1=1\neq0\), donc :</p>
+<p>\(\boxed{A\text{ est le barycentre de }(B\,;1),\;(D\,;1),\;(C\,;-1)}\)</p><br>
+<p><b>2) a)</b> La somme des coefficients vaut \(1+1+2=4\neq0\), donc \(G\) existe.</p>
+<p>Pour tout point \(M\) du plan : \(\overrightarrow{MG}=\dfrac14\overrightarrow{MA}+\dfrac14\overrightarrow{MB}+\dfrac24\overrightarrow{MD}\).</p>
+<p>Avec \(M=C\) :</p>
+<p>\(\boxed{\overrightarrow{CG}=\dfrac14\overrightarrow{CA}+\dfrac14\overrightarrow{CB}+\dfrac12\overrightarrow{CD}}\)</p><br>
+<p><b>b)</b> On applique la même formule avec \(M=A\) :</p>
+<p>\(\overrightarrow{AG}=\dfrac14\overrightarrow{AA}+\dfrac14\overrightarrow{AB}+\dfrac12\overrightarrow{AD}=\dfrac14\overrightarrow{AB}+\dfrac12\overrightarrow{AD}\)</p>
+<p>Donc \(\boxed{\dfrac14\overrightarrow{AB}+\dfrac12\overrightarrow{AD}=\overrightarrow{AG}}\)</p>""",
+    },
+        {
+      'titre': """Exercice 7""",
+      'contenu':
+          r"""<p>Soit \(ABCD\) un parallélogramme. Le point \(I\) est le milieu de \([BC]\), le point \(J\) est le milieu de \([AC]\) et le point \(E\) est défini par : \(\overrightarrow{AE}=\dfrac23\overrightarrow{AC}\).</p>
+<p>\(1)\) Construire les points \(I\), \(J\) et \(E\).</p>
+<p>\(2)\) Montrer que : \(\overrightarrow{DE}=\dfrac13\overrightarrow{DA}+\dfrac23\overrightarrow{DC}\) et \(\overrightarrow{DI}=\dfrac12\overrightarrow{DA}+\overrightarrow{DC}\).</p>
+<p>\(3)\) En déduire que les points \(D\), \(E\) et \(I\) sont alignés.</p>
+<p>\(4)\) Construire les points \(T\) et \(H\) tels que : \(\overrightarrow{AT}=4\overrightarrow{AB}\) et \(\overrightarrow{BH}=3\overrightarrow{BC}\).</p>
+<p>\(5)\) \(a)\) Exprimer les vecteurs \(\overrightarrow{TH}\) et \(\overrightarrow{JB}\) en fonction de \(\overrightarrow{AB}\) et \(\overrightarrow{AC}\).</p>
+<p>\(b)\) En déduire que les droites \((TH)\) et \((BJ)\) sont parallèles.</p>""",
+      'corrige': r"""<h4>Corrigé Exercice 8</h4>
+<p><b>1)</b> \(I\) est le milieu de \([BC]\) et \(J\) le milieu de \([AC]\). Comme \(\overrightarrow{AE}=\dfrac23\overrightarrow{AC}\), \(E\) est le point de \([AC]\) situé aux deux tiers de \(A\) vers \(C\) : on partage \([AC]\) en trois parties égales et on prend la deuxième graduation à partir de \(A\).</p><br>
+<p><b>2)</b> \(\overrightarrow{DE}=\overrightarrow{DA}+\overrightarrow{AE}=\overrightarrow{DA}+\dfrac23\overrightarrow{AC}\)</p>
+<p>Or \(\overrightarrow{AC}=\overrightarrow{AD}+\overrightarrow{DC}=-\overrightarrow{DA}+\overrightarrow{DC}\), donc :</p>
+<p>\(\overrightarrow{DE}=\overrightarrow{DA}+\dfrac23\left(-\overrightarrow{DA}+\overrightarrow{DC}\right)=\boxed{\dfrac13\overrightarrow{DA}+\dfrac23\overrightarrow{DC}}\)</p>
+<p>\(\overrightarrow{DI}=\overrightarrow{DC}+\overrightarrow{CI}=\overrightarrow{DC}+\dfrac12\overrightarrow{CB}\)</p>
+<p>\(ABCD\) est un parallélogramme, donc \(\overrightarrow{CB}=\overrightarrow{DA}\). Ainsi :</p>
+<p>\(\boxed{\overrightarrow{DI}=\dfrac12\overrightarrow{DA}+\overrightarrow{DC}}\)</p><br>
+<p><b>3)</b> \(\overrightarrow{DE}=\dfrac13\overrightarrow{DA}+\dfrac23\overrightarrow{DC}=\dfrac23\left(\dfrac12\overrightarrow{DA}+\overrightarrow{DC}\right)=\dfrac23\overrightarrow{DI}\)</p>
+<p>Les vecteurs \(\overrightarrow{DE}\) et \(\overrightarrow{DI}\) sont colinéaires, donc les points \(D\), \(E\) et \(I\) sont alignés.</p><br>
+<p><b>4)</b> \(T\) est le point de la demi-droite \([AB)\) tel que \(AT=4AB\). \(H\) est le point de la demi-droite \([BC)\) tel que \(BH=3BC\).</p><br>
+<p><b>5) a)</b> \(\overrightarrow{TH}=\overrightarrow{TA}+\overrightarrow{AB}+\overrightarrow{BH}=-4\overrightarrow{AB}+\overrightarrow{AB}+3\overrightarrow{BC}=-3\overrightarrow{AB}+3\overrightarrow{BC}\)</p>
+<p>Or \(\overrightarrow{BC}=\overrightarrow{BA}+\overrightarrow{AC}=-\overrightarrow{AB}+\overrightarrow{AC}\), donc :</p>
+<p>\(\overrightarrow{TH}=-3\overrightarrow{AB}+3\left(-\overrightarrow{AB}+\overrightarrow{AC}\right)=\boxed{-6\overrightarrow{AB}+3\overrightarrow{AC}}\)</p>
+<p>\(\overrightarrow{JB}=\overrightarrow{JA}+\overrightarrow{AB}=-\dfrac12\overrightarrow{AC}+\overrightarrow{AB}=\boxed{\overrightarrow{AB}-\dfrac12\overrightarrow{AC}}\)</p><br>
+<p><b>b)</b> \(\overrightarrow{TH}=-6\overrightarrow{AB}+3\overrightarrow{AC}=-6\left(\overrightarrow{AB}-\dfrac12\overrightarrow{AC}\right)=-6\overrightarrow{JB}\)</p>
+<p>Les vecteurs \(\overrightarrow{TH}\) et \(\overrightarrow{JB}\) sont colinéaires, donc les droites \((TH)\) et \((BJ)\) sont parallèles.</p>""",
     },
   ];
 }

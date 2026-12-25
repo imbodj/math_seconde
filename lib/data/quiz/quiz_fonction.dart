@@ -172,7 +172,7 @@ List<QuizQuestion> getQuizFonction() {
     ),
     QuizQuestion(
       statement:
-          r"""<h4>Si \(f\) est croissante sur \([a\;;\;b]\) et que \(a<c<b\), alors \(f(c)\) vérifie :</h4>""",
+          r"""<h4>Si \(f\) est croissante sur \([a\;;\;b]\) et que \(a\leq c \leq b\), alors \(f(c)\) vérifie :</h4>""",
       correctOptionId: 'id_2',
       options: [
         QuizOption('id_1', r"""<h4>\(f(c)\leq f(a)\)</h4>"""),

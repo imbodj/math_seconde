@@ -25,8 +25,7 @@ List<Map<String, String>> getCours_ordre() {
 <p>\(\bullet \; x\in\left[a-r\;;\;a+r\right]\) (en termes d'intervalle)</p>
 <p>\(\bullet \; a-r\leq x\leq a+r\) (en termes d'encadrement)</p>
 <p><b>Remarques :</b></p>
-<p>\(\bullet\) Dans \(|x-a|\leq r\; \), le centre de l'intervalle est \(a\) et son rayon est \(r\).</p>
-<p>\(\bullet\) Le système d'inéquations associé à l'intervalle \(\; \left[a\;;\;b\right]\;\) est \(\;\begin{cases} x\geq a \\ x\leq b \end{cases}\)</p>""",
+<p>Dans \(|x-a|\leq r\; \), le centre de l'intervalle est \(a\) et son rayon est \(r\).</p>""",
     },
     {
       'titre': """Centre et rayon d'un intervalle""",
@@ -37,6 +36,11 @@ List<Map<String, String>> getCours_ordre() {
 <p>\(\bullet\) Son <b>centre</b> est le milieu de ses extrémités : \(c=\dfrac{a+b}{2}\).</p>
 <p>\(\bullet\) Son <b>rayon</b> est la moitié de sa longueur : \(r=\dfrac{b-a}{2}\).</p>
 <p>On a alors \([a\;;\;b]=[c-r\;;\;c+r]\).</p>
+<p><b>Propriété :</b> soient \(c\) un réel et \(r\) un réel positif. Les trois écritures suivantes sont équivalentes :</p>
+<p>\(\bullet\) \(|x-c|\leq r\)</p>
+<p>\(\bullet\) \(d(x\;;\;c)\leq r\)</p>
+<p>\(\bullet\) \(x\in[c-r\;;\;c+r]\)</p>
+<p>Autrement dit : \(|x-c|\leq r\iff d(x\;;\;c)\leq r\iff x\in[c-r\;;\;c+r]\).</p>
 <h4>2) Inéquation associée</h4>
 <p>\(x\in[a\;;\;b]\iff|x-c|\leq r\)</p>
 <p>\(x\in\left]a\;;\;b\right[\iff|x-c|\lt r\)</p>
@@ -74,7 +78,7 @@ List<Map<String, String>> getCours_ordre() {
 <p>\(\bullet\) L'arrondi d'ordre 1 de \(\sqrt{2}\) est \(1{,}4\).</p>
 <p>\(\bullet\) L'arrondi d'ordre 2 de \(\sqrt{2}\) est \(1{,}41\).</p>
 <p>\(\bullet\) L'arrondi d'ordre 6 de \(\sqrt{2}\) est \(1{,}414214\).</p>
-<p>\(\bullet\) L'arrondi d'ordre 8 de \(\sqrt{2}\) est \(1{,}41421356\).</p><br>
+<p>\(\bullet\) L'arrondi d'ordre 8 de \(\sqrt{2}\) est \(1{,}41421356\).</p>
 <p>On arrondit par défaut à l'ordre \(n\) lorsque la décimale de rang \(n+1\) est 0, 1, 2, 3 ou 4,</p>
 <p>et par excès lorsqu'elle est 5, 6, 7, 8 ou 9.</p>
 <h4>2) Notation scientifique</h4>
@@ -86,7 +90,7 @@ List<Map<String, String>> getCours_ordre() {
 <p>\(\bullet\) L'écriture scientifique de \(z=48120\) est \(4{,}8120\times 10^{4}\).</p>
 <h4>3) Ordre de grandeur</h4>
 <p>Soit \(x\) un réel d'écriture scientifique \(a\times 10^p\) et \(\alpha\) l'arrondi d'ordre 0 de \(a\).</p>
-<p>Alors \(\alpha\times 10^p\) est un ordre de grandeur de \(x\).</p><br>
+<p>Alors \(\alpha\times 10^p\) est un ordre de grandeur de \(x\).</p>
 <p>Dans les exemples ci-dessus :</p>
 <p>\(\bullet \; 2\times 10^{2}\) est l'ordre de grandeur de \(x\).</p>
 <p>\(\bullet \; -6\times 10^{-3}\) est l'ordre de grandeur de \(y\).</p>
@@ -104,7 +108,7 @@ List<Map<String, String>> getCours_ordre() {
 <p>\(|x-x'|\leq\Delta x\)</p>
 <h4>b) Propriétés</h4>
 <p>\(\bullet\) Plus \(\Delta x\) est petit, plus la valeur approchée \(x'\) est précise.</p>
-<p>\(\bullet\) On écrit \(x=x'\pm\Delta x\), ce qui exprime que \(x\in\left[x'-\Delta x\;;\;x'+\Delta x\right]\).</p><br>
+<p>\(\bullet\) On écrit \(x=x'\pm\Delta x\), ce qui exprime que \(x\in\left[x'-\Delta x\;;\;x'+\Delta x\right]\).</p>
 <p>\(\bullet\) Si \(x_1\leq x\leq x_2\) alors \(\dfrac{x_1+x_2}{2}\) est une valeur approchée de \(x\)</p>
 <p>avec une incertitude absolue de \(\dfrac{x_2-x_1}{2}\).</p>
 <h4>c) Définition</h4>
@@ -174,13 +178,30 @@ List<Map<String, String>> getExos_ordre() {
 <p>Système : \(\begin{cases}x\geq-1{,}8\\x\leq10{,}2\end{cases}\)</p><br>
 <p><b>Ligne 5 :</b> \(]-\infty\;;\;3]\) — Non borné. Inéquation : \(x\leq3\)</p><br>
 <p><b>Ligne 6 :</b> Système \(\begin{cases}x\leq8\\x\geq-4\end{cases}\) → Intervalle \([-4\;;\;8]\)</p>
-<p>Centre : \(2\) ; Rayon : \(6\) ; Inéquation : \(|x-2|\leq6\)</p>""",
+<p>Centre : \(2\) ; Rayon : \(6\) ; Inéquation : \(|x-2|\leq6\)</p>
+<p>\(\begin{array}{|c|c|c|c|c|}
+\hline
+\text{Int} & \text{Centre} & \text{Rayon} & \text{Inéq} & \text{Sys} \\
+\hline
+[-5\;;\;-3] & -4 & 1 & |x+4|\leq1 & \begin{cases}x\geq-5\\x\leq-3\end{cases} \\
+\hline
+[4\;;\;7[ & 5{,}5 & 1{,}5 & 4\leq x\lt7 & \begin{cases}x\geq4\\x\lt7\end{cases} \\
+\hline
+]2\;;\;+\infty[ & \text{—} & \text{—} & x\gt2 & x\gt2 \\
+\hline
+[-1{,}8\;;\;10{,}2] & 4{,}2 & 6 & |x-4{,}2|\leq6 & \begin{cases}x\geq-1{,}8\\x\leq10{,}2\end{cases} \\
+\hline
+]-\infty\;;\;3] & \text{—} & \text{—} & x\leq3 & x\leq3 \\
+\hline
+[-4\;;\;8] & 2 & 6 & |x-2|\leq6 & \begin{cases}x\leq8\\x\geq-4\end{cases} \\
+\hline
+\end{array}\)</p>""",
     },
     {
       'titre': """Exercice 3""",
       'contenu':
-          r"""<p>\(a\) est un réel tel que \(-2\leq a\leq3\). Déterminer un encadrement de :</p>
-<p>\(a+3 \quad;\quad (a+3)^2 \quad;\quad a^2 \quad;\quad (-2a+4)^2 \quad;\quad (a-5)^2\)</p>""",
+          r"""<p>\(a\) est un réel tel que \(-2\leq a\leq3\). Déterminer un encadrement de :
+\(a+3 \quad;(a+3)^2 \quad; a^2 \quad; (-2a+4)^2 \quad; (a-5)^2\)</p>""",
       'corrige': r"""<h4>Corrigé Exercice 3</h4>
 <p>On sait que \(-2\leq a\leq3\)</p><br>
 <p><b>Encadrement de \(a+3\) :</b></p>
@@ -201,13 +222,13 @@ List<Map<String, String>> getExos_ordre() {
     {
       'titre': """Exercice 4""",
       'contenu':
-          r"""<p><b>1)</b> Soit \(a\) et \(b\) des réels tels que \(1\leq a\leq2\) et \(4\leq b\leq6\).</p>
-<p>Trouver un encadrement de chacun des nombres suivants :</p>
-<p>\(a+b \quad;\quad a-b \quad;\quad a\times b \quad;\quad (2a-5)b \quad;\quad -3a+5b-4\)</p><br>
-<p><b>2)</b> Soit \(x\) et \(y\) des nombres réels tels que \(1{,}5\lt x<2\) et \(-3{,}2\lt y<-3{,}1\).</p>
-<p><b>a)</b> Trouver un encadrement de :</p>
+          r"""<p><b>1)</b> Soit \(a\) et \(b\) des réels tels que \(1\leq a\leq2 \; \) et \( \; 4\leq b\leq6\).</p>
+<p>Déterminer un encadrement de chacun des nombres suivants :</p>
+<p>\(a+b \quad; a-b \quad; a\times b \quad; (2a-5)b \quad; -3a+5b-4\)</p>
+<p><b>2)</b> Soit \(x\) et \(y\) des nombres réels tels que \(1{,}5\lt x<2 \; \) et \(\; -3{,}2\lt y<-3{,}1\).</p>
+<p><b>a)</b> Déterminer un encadrement de :</p>
 <p>\(x+y \quad;\quad x-y \quad;\quad x\times y \quad;\quad x^2 \quad;\quad y^2\)</p>
-<p><b>b)</b> Trouver \(E(x)\), \(E(y)\) et \(E(y-x)\).</p>""",
+<p><b>b)</b> Déterminer \(E(x)\), \(E(y)\) et \(E(y-x)\).</p>""",
       'corrige': r"""<h4>Corrigé Exercice 4</h4>
 <p><b>1)</b> \(1\leq a\leq2\) et \(4\leq b\leq6\)</p><br>
 <p><b>\(a+b\) :</b> \(\boxed{5\leq a+b\leq8}\)</p>
@@ -248,7 +269,7 @@ List<Map<String, String>> getExos_ordre() {
 <p><b>a)</b> Arrondi d'ordre 3 : \(0{,}120\)</p>
 <p><b>b)</b> Par défaut à \(10^{-2}\) : \(0{,}11\)</p>
 <p><b>c)</b> Par excès à \(10^{-2}\) : \(0{,}12\)</p>
-<p><b>d)</b> Partie entière : \(E(A)=0\)</p><br>
+<p><b>d)</b> Partie entière : \(E(A)=0\)</p>
 <p><b>Cas 3 :</b> \(A=\sqrt{\dfrac{7}{6}}-\sqrt{\dfrac{8}{7}}\approx0{,}01108\)</p>
 <p><b>a)</b> Arrondi d'ordre 3 : \(0{,}011\)</p>
 <p><b>b)</b> Par défaut à \(10^{-2}\) : \(0{,}01\)</p>
@@ -258,11 +279,11 @@ List<Map<String, String>> getExos_ordre() {
     {
       'titre': """Exercice 6""",
       'contenu':
-          r"""<p><b>1)</b> Dans chacun des cas ci-dessous, déterminer un encadrement de \(x+y\), \(x-y\), \(x\times y\).</p>
-<p><b>a)</b> \(2{,}1\lt x\lt 2{,}2\) et \(3{,}3\) est une approximation décimale par défaut de \(y\) à \(0{,}1\) près.</p>
+          r"""<p><b>1)</b> Dans chacun des cas ci-dessous, déterminer un encadrement de \(x+y\), \(x-y\), \(\; x\times y\).</p>
+<p><b>a)</b> \(2{,}1\lt x\lt 2{,}2\) et \(3{,}3\) est une approximation décimale par défaut de \(y\) à \(\; 0{,}1\) près.</p>
 <p><b>b)</b> \(-1{,}4\) est une approximation décimale par excès de \(x\) à \(0{,}1\) près et \(y\in]5\;;\;5{,}1[\).</p>
 <p><b>c)</b> \(|x+4{,}05|\leq0{,}05\) et \(-0{,}85\) est une approximation décimale de \(y\) à \(0{,}05\) près.</p>
-<p><b>d)</b> \(E(x)=2\) et \(2{,}25\) est l'arrondi d'ordre 3 de \(y\).</p><br>
+<p><b>d)</b> \(E(x)=2\) et \(2{,}25\) est l'arrondi d'ordre 3 de \(y\).</p>
 <p><b>2)</b> Soit \(a\) et \(b\) des nombres réels de l'intervalle \(]1\;;\;2]\). Prouver que \(\dfrac{1}{a}+\dfrac{1}{b}\geq1\).</p>""",
       'corrige': r"""<h4>Corrigé Exercice 6</h4>
 <p><b>1a)</b> \(2{,}1\lt x<2{,}2\) ; \(3{,}3\leq y\lt 3{,}4\)</p>
@@ -293,7 +314,7 @@ List<Map<String, String>> getExos_ordre() {
 <p><b>a)</b> une valeur décimale approchée de \(x\),</p>
 <p><b>b)</b> une valeur décimale approchée par défaut de \(x\),</p>
 <p><b>c)</b> une valeur décimale approchée par excès de \(x\).</p>
-<p><b>2)</b> Trouver une inéquation avec valeur absolue dont l'ensemble des solutions est :</p>
+<p><b>2)</b> Trouver une inéquation avec valeur absolue dont l'ensemble des solutions est</p>
 <p><b>a)</b> \([4\;;\;6]\)</p>
 <p><b>b)</b> \(]-\infty\;;\;-4]\cup[3\;;\;+\infty[\)</p>""",
       'corrige': r"""<h4>Corrigé Exercice 7</h4>
@@ -323,29 +344,45 @@ List<Map<String, String>> getExos_ordre() {
 <p>Donc \(0\leq(x-2)^2\leq9\) et \(0\leq3(x-2)^2\leq27\)</p>
 <p>\(\boxed{-5\leq D\leq22}\) (plus précis)</p>""",
     },
-    {
+        {
       'titre': """Exercice 9""",
-      'contenu': r"""<p><b>I.</b> Soit \(A=\dfrac{-2x+6}{x-5}\), \(x\neq5\).</p>
-<p><b>1)</b> Vérifier que \(A=-2-\dfrac{4}{x-5}\).</p>
-<p><b>2)</b> Sachant que \(0\leq x\leq2\) :</p>
-<p><b>a)</b> donner un encadrement de \(-2x+6\), puis de \(x-5\). En déduire un encadrement de \(A\).</p>
-<p><b>b)</b> donner un encadrement de \(x-5\), puis de \(-\dfrac{4}{x-5}\). En déduire un encadrement de \(A\).</p><br>
-<p><b>II.</b> Soit \(B=\dfrac{2x+3}{x+4}\), \(x\neq-4\).</p>
-<p>Montrer que pour tout \(x\in[0\;;\;1]\), on a \(B\in[0\;;\;1]\).</p>""",
+      'contenu':
+          r"""<p>On donne les encadrements suivants : \(-3\leq x\leq1\) et \(-2\leq y\leq5\).</p>
+<p>Déterminer l'encadrement de chacune des expressions suivantes : \(xy\), \(x^2\), \(y^2\), \(x^2-y^2\), \(x-2y\).</p>""",
       'corrige': r"""<h4>Corrigé Exercice 9</h4>
-<p><b>I.1)</b> \(-2-\dfrac{4}{x-5}=\dfrac{-2(x-5)-4}{x-5}=\dfrac{-2x+6}{x-5}=A\)</p>
-<p><b>I.2a)</b> \(0\leq x\leq2\)</p>
-<p>Encadrement de \(-2x+6\) : \(2\leq-2x+6\leq6\)</p>
-<p>Encadrement de \(x-5\) : \(-5\leq x-5\leq-3\)</p>
-<p>Numérateur \(\geq0\) et dénominateur \(<0\) donc :</p>
-<p>\(\boxed{-2\leq A\leq-\dfrac{2}{5}}\)</p><br>
-<p><b>I.2b)</b> \(-5\leq x-5\leq-3\) donc \(\dfrac{1}{-3}\leq\dfrac{1}{x-5}\leq\dfrac{1}{-5}\)</p>
-<p>En multipliant par \(-4\) : \(-\dfrac{4}{3}\leq\dfrac{-4}{x-5}\leq-\dfrac{4}{5}\)</p>
-<p>Encadrement de \(A=-2+\dfrac{-4}{x-5}\) :</p>
-<p>\(\boxed{-\dfrac{10}{3}\leq A\leq-\dfrac{14}{5}}\)</p>
-<p><b>II.</b> Pour \(x\in[0\;;\;1]\) : \(x+4\in[4\;;\;5]>0\) et \(2x+3\in[3\;;\;5]>0\) donc \(B>0\) ✓</p>
-<p>\(B\leq1\iff2x+3\leq x+4\iff x\leq1\) </p>
-<p>Donc \(\boxed{B\in[0\;;\;1]}\) pour tout \(x\in[0\;;\;1]\) ✓</p>""",
+<p><b>1) Encadrement de \(xy\)</b></p>
+<p>Les réels \(x\) et \(y\) changent de signe. On les sépare en intervalles de signe constant :</p>
+<p>\(x\in[-3\;;\;0]\) ou \(x\in[0\;;\;1]\) et \(y\in[-2\;;\;0]\) ou \(y\in[0\;;\;5]\).</p>
+<p>On étudie les quatre cas. On rappelle que si \(0\leq a\leq b\) et \(0\leq c\leq d\), alors \(0\leq ac\leq bd\).</p>
+<p>\(\bullet\) <b>Cas 1 :</b> \(-3\leq x\leq0\) et \(-2\leq y\leq0\).</p>
+<p>Alors \(0\leq-x\leq3\) et \(0\leq-y\leq2\), donc \(0\leq(-x)(-y)\leq3\times2\), soit \(0\leq xy\leq6\).</p>
+<p>\(\bullet\) <b>Cas 2 :</b> \(-3\leq x\leq0\) et \(0\leq y\leq5\).</p>
+<p>Alors \(0\leq-x\leq3\) et \(0\leq y\leq5\), donc \(0\leq(-x)\,y\leq15\), soit \(-15\leq xy\leq0\).</p>
+<p>\(\bullet\) <b>Cas 3 :</b> \(0\leq x\leq1\) et \(-2\leq y\leq0\).</p>
+<p>Alors \(0\leq x\leq1\) et \(0\leq-y\leq2\), donc \(0\leq x(-y)\leq2\), soit \(-2\leq xy\leq0\).</p>
+<p>\(\bullet\) <b>Cas 4 :</b> \(0\leq x\leq1\) et \(0\leq y\leq5\).</p>
+<p>Alors \(0\leq xy\leq1\times5\), soit \(0\leq xy\leq5\).</p>
+<p>On rassemble les quatre cas : le plus petit minorant est \(-15\) (cas 2) et le plus grand majorant est \(6\) (cas 1).</p>
+<p>\(\boxed{-15\leq xy\leq6}\)</p>
+<p><b>2) Encadrement de \(x^2\)</b></p>
+<p>\(-3\leq x\leq1\) : \(x\) peut être nul (donc \(x^2\geq0\)), et la valeur absolue de \(x\) est au plus \(3\) (donc \(x^2\leq9\)).</p>
+<p>\(\boxed{0\leq x^2\leq9}\)</p><br>
+<p><b>3) Encadrement de \(y^2\)</b></p>
+<p>On sépare \([-2\;;\;5]\) en deux intervalles de signe constant et on utilise  : si \(0\leq a\leq b\), alors \(a^2\leq b^2\).</p>
+<p>\(\bullet\) <b>Cas 1 :</b> \(-2\leq y\leq0\).</p>
+<p>Alors \(0\leq-y\leq2\), donc \(0\leq(-y)^2\leq2^2\), soit \(0\leq y^2\leq4\).</p>
+<p>\(\bullet\) <b>Cas 2 :</b> \(0\leq y\leq5\).</p>
+<p>Alors \(0^2\leq y^2\leq5^2\), soit \(0\leq y^2\leq25\).</p>
+<p>On rassemble les deux cas : le plus petit minorant est \(0\) et le plus grand majorant est \(25\).</p>
+<p>\(\boxed{0\leq y^2\leq25}\)</p><br>
+<p>On a \(0\leq x^2\leq9\). De \(0\leq y^2\leq25\), on tire \(-25\leq-y^2\leq0\).</p>
+<p>On additionne membre à membre : \(0-25\leq x^2-y^2\leq9+0\).</p>
+<p>\(\boxed{-25\leq x^2-y^2\leq9}\)</p><br>
+<p><b>5) Encadrement de \(x-2y\)</b></p>
+<p>De \(-2\leq y\leq5\), on tire \(-10\leq2y\leq10\)... plus précisément \(-4\leq2y\leq10\), donc \(-10\leq-2y\leq4\).</p>
+<p>On additionne à \(-3\leq x\leq1\) : \(-3-10\leq x-2y\leq1+4\).</p>
+<p>\(\boxed{-13\leq x-2y\leq5}\)</p>""",
     },
+   
   ];
 }

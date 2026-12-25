@@ -6,33 +6,33 @@ List<Map<String, String>> getCours_reperage() {
       'titre': """Repérage sur une droite""",
       'contenu': r"""<h4>1) Définition</h4>
 <p>Orienter une droite \((D)\) c'est choisir sur cette droite un sens de parcours.</p>
-<p>\((D)\) est alors appelée un axe.</p><br>
+<p>\((D)\) est alors appelée un axe.</p>
 <h4>2) a) Mesure algébrique</h4>
 <p>Soient deux points \(A\) et \(B\) d'un axe \((D)\). On appelle mesure algébrique</p>
-<p>du vecteur \(\overrightarrow{AB}\) le nombre réel noté \(\overline{AB}\) défini par :</p><br>
+<p>du vecteur \(\overrightarrow{AB}\) le nombre réel noté \(\overline{AB}\) défini par :</p>
 <p>\(\bullet \; \overline{AB}=AB\) si on va de \(A\) vers \(B\) suivant le sens de l'axe.</p>
-<p>\(\bullet \; \overline{AB}=-AB\) si on va de \(A\) vers \(B\) en sens contraire de l'axe.</p><br>
+<p>\(\bullet \; \overline{AB}=-AB\) si on va de \(A\) vers \(B\) en sens contraire de l'axe.</p>
 <h4>2) b) Propriétés</h4>
 <p>\(\bullet \; \overline{BA}=-\overline{AB} \qquad \bullet \; \overline{AB}=0 \iff A=B\)</p>
-<p>\(\bullet \; \overline{AB}+\overline{BC}=\overline{AC} \qquad \bullet \; \overrightarrow{AC}=\alpha\overrightarrow{AB} \iff \overline{AC}=\alpha\overline{AB}\)</p><br>
+<p>\(\bullet \; \overline{AB}+\overline{BC}=\overline{AC} \qquad \bullet \; \overrightarrow{AC}=\alpha\overrightarrow{AB} \iff \overline{AC}=\alpha\overline{AB}\)</p>
 <h4>3) Abscisse d'un point</h4>
 <p>Un repère d'une droite \((D)\) est la donnée de deux points distincts \(O\) et \(I\) de \((D)\).</p>
-<p>\(O\) est l'origine et \(I\) le point unité. Ce repère est noté \((O\;;\;I)\) ou \((O\;;\;\overrightarrow{i})\) avec \(\overrightarrow{OI}=\overrightarrow{i}\).</p><br>
-<p>Toute droite munie d'un repère est automatiquement un axe.</p><br>
+<p>\(O\) est l'origine et \(I\) le point unité. Ce repère est noté \((O\;;\;I)\) ou \((O\;;\;\overrightarrow{i})\) avec \(\overrightarrow{OI}=\overrightarrow{i}\).</p>
+<p>Toute droite munie d'un repère est automatiquement un axe.</p>
 <p>Pour tout point \(M\) de \((D)\), la mesure algébrique de \(\overrightarrow{OM}\) se note \(x_M\).</p>
 <p>On dit que \(M\) a pour abscisse \(x_M\) dans le repère \((O\;;\;I)\).</p>
-<p>On note : \(\overrightarrow{OM}=x_M\overrightarrow{i}=x_M\overrightarrow{OI}\)</p><br>
+<p>On note : \(\overrightarrow{OM}=x_M\overrightarrow{i}=x_M\overrightarrow{OI}\)</p>
 <p>Si \(A\) et \(B\) ont pour abscisses respectives \(x_A\) et \(x_B\) alors :</p>
-<p>\(\overline{AB}=x_B-x_A\)</p><br>
+<p>\(\overline{AB}=x_B-x_A\)</p>
 <p>Le milieu \(I\) du segment \([AB]\) a pour abscisse : \(\dfrac{x_A+x_B}{2}\)</p>
-<svg viewBox="0 0 407.2 182.4" width="100%" xmlns="http://www.w3.org/2000/svg" style="display:block;max-width:420px;margin:6px auto;" role="img"><rect x="0" y="0" width="407.2" height="182.4" fill="#ffffff" rx="10"/><line x1="34.4" y1="84.8" x2="371.0" y2="84.8" stroke="#111827" stroke-width="2.2" stroke-linecap="round"/><polygon points="380.0,84.8 371.0,88.6 371.0,81.0" fill="#111827" stroke="none" stroke-width="1"/><line x1="56.0" y1="80.8" x2="56.0" y2="88.8" stroke="#111827" stroke-width="1.4" stroke-linecap="round"/><text x="56.0" y="104.8" fill="#6b7280" font-size="12" font-family="Georgia, serif" font-style="normal" font-weight="normal" text-anchor="middle">-3</text><line x1="92.0" y1="80.8" x2="92.0" y2="88.8" stroke="#111827" stroke-width="1.4" stroke-linecap="round"/><text x="92.0" y="104.8" fill="#6b7280" font-size="12" font-family="Georgia, serif" font-style="normal" font-weight="normal" text-anchor="middle">-2</text><line x1="128.0" y1="80.8" x2="128.0" y2="88.8" stroke="#111827" stroke-width="1.4" stroke-linecap="round"/><text x="128.0" y="104.8" fill="#6b7280" font-size="12" font-family="Georgia, serif" font-style="normal" font-weight="normal" text-anchor="middle">-1</text><line x1="164.0" y1="80.8" x2="164.0" y2="88.8" stroke="#111827" stroke-width="1.4" stroke-linecap="round"/><text x="164.0" y="104.8" fill="#6b7280" font-size="12" font-family="Georgia, serif" font-style="normal" font-weight="normal" text-anchor="middle">0</text><line x1="200.0" y1="80.8" x2="200.0" y2="88.8" stroke="#111827" stroke-width="1.4" stroke-linecap="round"/><text x="200.0" y="104.8" fill="#6b7280" font-size="12" font-family="Georgia, serif" font-style="normal" font-weight="normal" text-anchor="middle">1</text><line x1="236.0" y1="80.8" x2="236.0" y2="88.8" stroke="#111827" stroke-width="1.4" stroke-linecap="round"/><text x="236.0" y="104.8" fill="#6b7280" font-size="12" font-family="Georgia, serif" font-style="normal" font-weight="normal" text-anchor="middle">2</text><line x1="272.0" y1="80.8" x2="272.0" y2="88.8" stroke="#111827" stroke-width="1.4" stroke-linecap="round"/><text x="272.0" y="104.8" fill="#6b7280" font-size="12" font-family="Georgia, serif" font-style="normal" font-weight="normal" text-anchor="middle">3</text><line x1="308.0" y1="80.8" x2="308.0" y2="88.8" stroke="#111827" stroke-width="1.4" stroke-linecap="round"/><text x="308.0" y="104.8" fill="#6b7280" font-size="12" font-family="Georgia, serif" font-style="normal" font-weight="normal" text-anchor="middle">4</text><line x1="344.0" y1="80.8" x2="344.0" y2="88.8" stroke="#111827" stroke-width="1.4" stroke-linecap="round"/><text x="344.0" y="104.8" fill="#6b7280" font-size="12" font-family="Georgia, serif" font-style="normal" font-weight="normal" text-anchor="middle">5</text><circle cx="164.0" cy="84.8" r="4" fill="#111827"/><text x="164.0" y="75.8" fill="#111827" font-size="17" font-family="Georgia, serif" font-style="italic" font-weight="normal" text-anchor="middle">O</text><circle cx="200.0" cy="84.8" r="4" fill="#111827"/><text x="200.0" y="75.8" fill="#111827" font-size="17" font-family="Georgia, serif" font-style="italic" font-weight="normal" text-anchor="middle">I</text><circle cx="92.0" cy="84.8" r="4.5" fill="#E65100"/><text x="92.0" y="75.8" fill="#E65100" font-size="17" font-family="Georgia, serif" font-style="italic" font-weight="normal" text-anchor="middle">A</text><circle cx="272.0" cy="84.8" r="4.5" fill="#E65100"/><text x="272.0" y="75.8" fill="#E65100" font-size="17" font-family="Georgia, serif" font-style="italic" font-weight="normal" text-anchor="middle">B</text><line x1="92.0" y1="126.2" x2="263.0" y2="126.2" stroke="#E65100" stroke-width="2" stroke-linecap="round"/><polygon points="272.0,126.2 263.0,130.0 263.0,122.4" fill="#E65100" stroke="none" stroke-width="1"/><text x="182.0" y="118.2" fill="#E65100" font-size="13" font-family="Georgia, serif" font-style="italic" font-weight="normal" text-anchor="middle">AB = 5</text><text x="27.2" y="108.2" fill="#6b7280" font-size="0.01" font-family="Georgia, serif" font-style="italic" font-weight="normal" text-anchor="middle">unité</text><text x="203.6" y="174.4" fill="#111827" font-size="13" font-family="Georgia, serif" font-style="normal" font-weight="normal" text-anchor="middle">Axe (O ; I) : AB = xB − xA = 5</text></svg><br>
+<svg viewBox="0 0 407.2 182.4" width="100%" xmlns="http://www.w3.org/2000/svg" style="display:block;max-width:420px;margin:6px auto;" role="img"><rect x="0" y="0" width="407.2" height="182.4" fill="#ffffff" rx="10"/><line x1="34.4" y1="84.8" x2="371.0" y2="84.8" stroke="#111827" stroke-width="2.2" stroke-linecap="round"/><polygon points="380.0,84.8 371.0,88.6 371.0,81.0" fill="#111827" stroke="none" stroke-width="1"/><line x1="56.0" y1="80.8" x2="56.0" y2="88.8" stroke="#111827" stroke-width="1.4" stroke-linecap="round"/><text x="56.0" y="104.8" fill="#6b7280" font-size="12" font-family="Georgia, serif" font-style="normal" font-weight="normal" text-anchor="middle">-3</text><line x1="92.0" y1="80.8" x2="92.0" y2="88.8" stroke="#111827" stroke-width="1.4" stroke-linecap="round"/><text x="92.0" y="104.8" fill="#6b7280" font-size="12" font-family="Georgia, serif" font-style="normal" font-weight="normal" text-anchor="middle">-2</text><line x1="128.0" y1="80.8" x2="128.0" y2="88.8" stroke="#111827" stroke-width="1.4" stroke-linecap="round"/><text x="128.0" y="104.8" fill="#6b7280" font-size="12" font-family="Georgia, serif" font-style="normal" font-weight="normal" text-anchor="middle">-1</text><line x1="164.0" y1="80.8" x2="164.0" y2="88.8" stroke="#111827" stroke-width="1.4" stroke-linecap="round"/><text x="164.0" y="104.8" fill="#6b7280" font-size="12" font-family="Georgia, serif" font-style="normal" font-weight="normal" text-anchor="middle">0</text><line x1="200.0" y1="80.8" x2="200.0" y2="88.8" stroke="#111827" stroke-width="1.4" stroke-linecap="round"/><text x="200.0" y="104.8" fill="#6b7280" font-size="12" font-family="Georgia, serif" font-style="normal" font-weight="normal" text-anchor="middle">1</text><line x1="236.0" y1="80.8" x2="236.0" y2="88.8" stroke="#111827" stroke-width="1.4" stroke-linecap="round"/><text x="236.0" y="104.8" fill="#6b7280" font-size="12" font-family="Georgia, serif" font-style="normal" font-weight="normal" text-anchor="middle">2</text><line x1="272.0" y1="80.8" x2="272.0" y2="88.8" stroke="#111827" stroke-width="1.4" stroke-linecap="round"/><text x="272.0" y="104.8" fill="#6b7280" font-size="12" font-family="Georgia, serif" font-style="normal" font-weight="normal" text-anchor="middle">3</text><line x1="308.0" y1="80.8" x2="308.0" y2="88.8" stroke="#111827" stroke-width="1.4" stroke-linecap="round"/><text x="308.0" y="104.8" fill="#6b7280" font-size="12" font-family="Georgia, serif" font-style="normal" font-weight="normal" text-anchor="middle">4</text><line x1="344.0" y1="80.8" x2="344.0" y2="88.8" stroke="#111827" stroke-width="1.4" stroke-linecap="round"/><text x="344.0" y="104.8" fill="#6b7280" font-size="12" font-family="Georgia, serif" font-style="normal" font-weight="normal" text-anchor="middle">5</text><circle cx="164.0" cy="84.8" r="4" fill="#111827"/><text x="164.0" y="75.8" fill="#111827" font-size="17" font-family="Georgia, serif" font-style="italic" font-weight="normal" text-anchor="middle">O</text><circle cx="200.0" cy="84.8" r="4" fill="#111827"/><text x="200.0" y="75.8" fill="#111827" font-size="17" font-family="Georgia, serif" font-style="italic" font-weight="normal" text-anchor="middle">I</text><circle cx="92.0" cy="84.8" r="4.5" fill="#E65100"/><text x="92.0" y="75.8" fill="#E65100" font-size="17" font-family="Georgia, serif" font-style="italic" font-weight="normal" text-anchor="middle">A</text><circle cx="272.0" cy="84.8" r="4.5" fill="#E65100"/><text x="272.0" y="75.8" fill="#E65100" font-size="17" font-family="Georgia, serif" font-style="italic" font-weight="normal" text-anchor="middle">B</text><line x1="92.0" y1="126.2" x2="263.0" y2="126.2" stroke="#E65100" stroke-width="2" stroke-linecap="round"/><polygon points="272.0,126.2 263.0,130.0 263.0,122.4" fill="#E65100" stroke="none" stroke-width="1"/><text x="182.0" y="118.2" fill="#E65100" font-size="13" font-family="Georgia, serif" font-style="italic" font-weight="normal" text-anchor="middle">AB = 5</text><text x="27.2" y="108.2" fill="#6b7280" font-size="0.01" font-family="Georgia, serif" font-style="italic" font-weight="normal" text-anchor="middle">unité</text><text x="203.6" y="174.4" fill="#111827" font-size="13" font-family="Georgia, serif" font-style="normal" font-weight="normal" text-anchor="middle">Axe (O ; I) : AB = xB − xA = 5</text></svg>
 <h4>4) Théorème de Thalès</h4>
 <p>Soient trois points \(A\), \(B\) et \(C\) d'un axe \((D)\) se projetant respectivement en \(A'\), \(B'\) et \(C'\)</p>
-<p>sur un axe \((D')\) parallèlement à une droite \(\Delta\). Alors :</p><br>
-<p>\(\dfrac{\overline{AB}}{\overline{AC}}=\dfrac{\overline{A'B'}}{\overline{A'C'}}\)</p><br>
+<p>sur un axe \((D')\) parallèlement à une droite \(\Delta\). Alors :</p>
+<p>\(\dfrac{\overline{AB}}{\overline{AC}}=\dfrac{\overline{A'B'}}{\overline{A'C'}}\)</p>
 <p>Réciproquement, si deux points \(A\) et \(B\) d'un axe \((D)\) se projettent en \(A'\) et \(B'\)</p>
-<p>sur un axe \((D')\) parallèlement à \(\Delta\), et si :</p><br>
-<p>\(\dfrac{\overline{AB}}{\overline{AC}}=\dfrac{\overline{A'B'}}{\overline{A'C'}}\)</p><br>
+<p>sur un axe \((D')\) parallèlement à \(\Delta\), et si :</p>
+<p>\(\dfrac{\overline{AB}}{\overline{AC}}=\dfrac{\overline{A'B'}}{\overline{A'C'}}\)</p>
 <p>alors les droites \((AA')\), \((BB')\) et \((CC')\) sont parallèles.</p>""",
     },
     {
@@ -40,8 +40,8 @@ List<Map<String, String>> getCours_reperage() {
       'contenu':
           r"""<p>\(\bullet\) On appelle base du plan tout couple \((\overrightarrow{i}\;;\;\overrightarrow{j})\) de vecteurs non colinéaires.</p>
 <p>Dans cette base, tout vecteur \(\overrightarrow{u}\) s'écrit de manière unique sous la forme :</p>
-<p>\(\overrightarrow{u}=x\overrightarrow{i}+y\overrightarrow{j}\)</p><br>
-<p>\(\bullet\) Le couple \((x\;;\;y)\) est appelé couple de coordonnées de \(\overrightarrow{u}\) dans la base \((\overrightarrow{i}\;;\;\overrightarrow{j})\).</p><br>
+<p>\(\overrightarrow{u}=x\overrightarrow{i}+y\overrightarrow{j}\)</p>
+<p>\(\bullet\) Le couple \((x\;;\;y)\) est appelé couple de coordonnées de \(\overrightarrow{u}\) dans la base \((\overrightarrow{i}\;;\;\overrightarrow{j})\).</p>
 <p>Notation : \(\overrightarrow{u}(x\;;\;y)\) ou \(\overrightarrow{u}\begin{pmatrix}x\\y\end{pmatrix}\)</p><br>
 <p>\(\bullet\) Dans la base \((\overrightarrow{i}\;;\;\overrightarrow{j})\) on a : \(\overrightarrow{i}(1\;;\;0)\) et \(\overrightarrow{j}(0\;;\;1)\)</p>
 <svg viewBox="0 0 295.2 244.8" width="100%" xmlns="http://www.w3.org/2000/svg" style="display:block;max-width:420px;margin:6px auto;" role="img"><rect x="0" y="0" width="295.2" height="244.8" fill="#ffffff" rx="10"/><line x1="90.4" y1="204.8" x2="90.4" y2="20.0" stroke="#e5e7eb" stroke-width="1" stroke-linecap="round"/><line x1="134.4" y1="204.8" x2="134.4" y2="20.0" stroke="#e5e7eb" stroke-width="1" stroke-linecap="round"/><line x1="178.4" y1="204.8" x2="178.4" y2="20.0" stroke="#e5e7eb" stroke-width="1" stroke-linecap="round"/><line x1="222.4" y1="204.8" x2="222.4" y2="20.0" stroke="#e5e7eb" stroke-width="1" stroke-linecap="round"/><line x1="20.0" y1="134.4" x2="275.2" y2="134.4" stroke="#e5e7eb" stroke-width="1" stroke-linecap="round"/><line x1="20.0" y1="90.4" x2="275.2" y2="90.4" stroke="#e5e7eb" stroke-width="1" stroke-linecap="round"/><line x1="20.0" y1="46.4" x2="275.2" y2="46.4" stroke="#e5e7eb" stroke-width="1" stroke-linecap="round"/><line x1="20.0" y1="178.4" x2="267.2" y2="178.4" stroke="#111827" stroke-width="1.6" stroke-linecap="round"/><polygon points="275.2,178.4 267.2,181.8 267.2,175.0" fill="#111827" stroke="none" stroke-width="1"/><line x1="46.4" y1="204.8" x2="46.4" y2="28.0" stroke="#111827" stroke-width="1.6" stroke-linecap="round"/><polygon points="46.4,20.0 49.8,28.0 43.0,28.0" fill="#111827" stroke="none" stroke-width="1"/><line x1="90.4" y1="175.4" x2="90.4" y2="181.4" stroke="#111827" stroke-width="1.2" stroke-linecap="round"/><text x="90.4" y="194.4" fill="#6b7280" font-size="12" font-family="Georgia, serif" font-style="normal" font-weight="normal" text-anchor="middle">1</text><line x1="134.4" y1="175.4" x2="134.4" y2="181.4" stroke="#111827" stroke-width="1.2" stroke-linecap="round"/><text x="134.4" y="194.4" fill="#6b7280" font-size="12" font-family="Georgia, serif" font-style="normal" font-weight="normal" text-anchor="middle">2</text><line x1="178.4" y1="175.4" x2="178.4" y2="181.4" stroke="#111827" stroke-width="1.2" stroke-linecap="round"/><text x="178.4" y="194.4" fill="#6b7280" font-size="12" font-family="Georgia, serif" font-style="normal" font-weight="normal" text-anchor="middle">3</text><line x1="222.4" y1="175.4" x2="222.4" y2="181.4" stroke="#111827" stroke-width="1.2" stroke-linecap="round"/><text x="222.4" y="194.4" fill="#6b7280" font-size="12" font-family="Georgia, serif" font-style="normal" font-weight="normal" text-anchor="middle">4</text><line x1="43.4" y1="134.4" x2="49.4" y2="134.4" stroke="#111827" stroke-width="1.2" stroke-linecap="round"/><text x="39.4" y="138.4" fill="#6b7280" font-size="12" font-family="Georgia, serif" font-style="normal" font-weight="normal" text-anchor="end">1</text><line x1="43.4" y1="90.4" x2="49.4" y2="90.4" stroke="#111827" stroke-width="1.2" stroke-linecap="round"/><text x="39.4" y="94.4" fill="#6b7280" font-size="12" font-family="Georgia, serif" font-style="normal" font-weight="normal" text-anchor="end">2</text><line x1="43.4" y1="46.4" x2="49.4" y2="46.4" stroke="#111827" stroke-width="1.2" stroke-linecap="round"/><text x="39.4" y="50.4" fill="#6b7280" font-size="12" font-family="Georgia, serif" font-style="normal" font-weight="normal" text-anchor="end">3</text><text x="38.4" y="193.4" fill="#111827" font-size="14" font-family="Georgia, serif" font-style="italic" font-weight="normal" text-anchor="middle">O</text><text x="271.2" y="170.4" fill="#6b7280" font-size="14" font-family="Georgia, serif" font-style="italic" font-weight="normal" text-anchor="end"></text><text x="56.4" y="30.0" fill="#6b7280" font-size="14" font-family="Georgia, serif" font-style="italic" font-weight="normal" text-anchor="start"></text><line x1="46.4" y1="178.4" x2="81.4" y2="178.4" stroke="#1565C0" stroke-width="3" stroke-linecap="round"/><polygon points="90.4,178.4 81.4,182.2 81.4,174.6" fill="#1565C0" stroke="none" stroke-width="1"/><line x1="46.4" y1="178.4" x2="46.4" y2="143.4" stroke="#2E7D32" stroke-width="3" stroke-linecap="round"/><polygon points="46.4,134.4 50.2,143.4 42.6,143.4" fill="#2E7D32" stroke="none" stroke-width="1"/><line x1="178.4" y1="178.4" x2="178.4" y2="90.4" stroke="#6b7280" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="5 4"/><line x1="46.4" y1="90.4" x2="178.4" y2="90.4" stroke="#6b7280" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="5 4"/><line x1="46.4" y1="178.4" x2="170.9" y2="95.4" stroke="#E65100" stroke-width="3" stroke-linecap="round"/><polygon points="178.4,90.4 173.0,98.5 168.8,92.2" fill="#E65100" stroke="none" stroke-width="1"/><text x="68.4" y="199.4" fill="#1565C0" font-size="16" font-family="Georgia, serif" font-style="italic" font-weight="normal" text-anchor="middle">i</text><line x1="63.7" y1="184.2" x2="73.2" y2="184.2" stroke="#1565C0" stroke-width="1.3" stroke-linecap="round"/><polygon points="76.2,184.2 71.2,181.7 71.2,186.7" fill="#1565C0" stroke="none" stroke-width="1"/><text x="32.4" y="160.4" fill="#2E7D32" font-size="16" font-family="Georgia, serif" font-style="italic" font-weight="normal" text-anchor="middle">j</text><line x1="27.6" y1="145.2" x2="37.1" y2="145.2" stroke="#2E7D32" stroke-width="1.3" stroke-linecap="round"/><polygon points="40.1,145.2 35.1,142.7 35.1,147.7" fill="#2E7D32" stroke="none" stroke-width="1"/><text x="102.4" y="122.4" fill="#E65100" font-size="16" font-family="Georgia, serif" font-style="italic" font-weight="normal" text-anchor="middle">u</text><line x1="97.7" y1="107.2" x2="107.2" y2="107.2" stroke="#E65100" stroke-width="1.3" stroke-linecap="round"/><polygon points="110.2,107.2 105.2,104.7 105.2,109.7" fill="#E65100" stroke="none" stroke-width="1"/><text x="147.6" y="236.8" fill="#111827" font-size="13" font-family="Georgia, serif" font-style="normal" font-weight="normal" text-anchor="middle">Base (i ; j) : u = 3i + 2j</text></svg><br>
@@ -155,20 +155,35 @@ List<Map<String, String>> getCours_reperage() {
           r"""<p>Le plan est muni d'un repère \((O\;;\;\overrightarrow{i},\overrightarrow{j})\).</p>
 <h4>a) Définitions</h4>
 <p>\(\ast\) Un vecteur directeur d'une droite \(\mathscr{D}\) est un vecteur \(\overrightarrow{u}\) non nul dont la direction est celle de \(\mathscr{D}\).</p>
-<p>Soit un point \(A\) et un vecteur \(\overrightarrow{u}\) non nul. La droite passant par \(A\) et de vecteur directeur \(\overrightarrow{u}\)</p>
-<p>est l'ensemble des points \(M\) tels que \(\overrightarrow{AM}\) et \(\overrightarrow{u}\) soient colinéaires. On la note \(\mathscr{D}(A\;;\;\overrightarrow{u})\).</p>
+<p>Soit un point \(A\) et un vecteur \(\overrightarrow{u}\) non nul. La droite passant par \(A\) et de vecteur directeur \(\overrightarrow{u}\)
+est l'ensemble des points \(M\) tels que \(\overrightarrow{AM}\) et \(\overrightarrow{u}\) soient colinéaires. On la note \(\mathscr{D}(A\;;\;\overrightarrow{u})\).</p>
 <h4>Remarque</h4>
-<p>La droite \((AB)\) passe par \(A\) et \(B\) et a pour vecteur directeur \(\overrightarrow{AB}\).</p><br>
+<p>La droite \((AB)\) passe par \(A\) et \(B\) et a pour vecteur directeur \(\overrightarrow{AB}\).</p>
 <h4>b) Représentation paramétrique d'une droite</h4>
 <p>Soit \(\mathscr{D}\) la droite passant par \(A(x_0\;;\;y_0)\) et de vecteur directeur \(\overrightarrow{u}(a\;;\;b)\).</p>
-<p>Une représentation paramétrique de \(\mathscr{D}\) est :</p><br>
-<p>\(\begin{cases} x=x_0+at \\ y=y_0+bt \end{cases} \quad (t\in\mathbb{R})\)</p><br>
+<p>Une représentation paramétrique de \(\mathscr{D}\) est :</p>
+<p>\(\begin{cases} x=x_0+at \\ y=y_0+bt \end{cases} \quad (t\in\mathbb{R})\)</p>
+<p><b>Exemple :</b> la droite \(\mathscr{D}\) passe par \(A(2\;;\;-1)\) et a pour vecteur directeur \(\overrightarrow{u}(3\;;\;4)\).</p>
+<p>Ici \(x_0=2\), \(y_0=-1\), \(a=3\) et \(b=4\). Une représentation paramétrique de \(\mathscr{D}\) est :</p>
+<p>\(\begin{cases} x=2+3t \\ y=-1+4t \end{cases} \quad (t\in\mathbb{R})\)</p>
+<p>\(\bullet\) Pour \(t=0\), on retrouve le point \(A(2\;;\;-1)\).</p>
+<p>\(\bullet\) Pour \(t=1\), on obtient \(x=2+3=5\) et \(y=-1+4=3\) : le point \((5\;;\;3)\) est sur \(\mathscr{D}\).</p>
+<p>\(\bullet\) Le point \(B(8\;;\;7)\) est-il sur \(\mathscr{D}\) ? On résout \(8=2+3t\), ce qui donne \(t=2\). Avec \(t=2\), \(y=-1+4\times2=7\) ✓. Donc \(B\in\mathscr{D}\).</p>
+<p>\(\bullet\) Le point \(C(5\;;\;2)\) est-il sur \(\mathscr{D}\) ? \(5=2+3t\) donne \(t=1\), mais alors \(y=-1+4=3\neq2\). Donc \(C\notin\mathscr{D}\).</p>
 <h4>c) Équations cartésiennes d'une droite</h4>
 <p>Soit \(\mathscr{D}\) la droite passant par \(A(x_0\;;\;y_0)\) et de vecteur directeur \(\overrightarrow{u}(\alpha\;;\;\beta)\).</p>
-<p>Un point \(M\) appartient à \(\mathscr{D}\) si et seulement si :</p><br>
+<p>Un point \(M\) appartient à \(\mathscr{D}\) si et seulement si :</p>
 <p>\(\det(\overrightarrow{AM},\overrightarrow{u})=\begin{vmatrix}x-x_0 & \alpha\\y-y_0 & \beta\end{vmatrix}=0 \iff \beta(x-x_0)-\alpha(y-y_0)=0\)</p><br>
 <p>Après simplification, cette relation est de la forme \(ax+by+c=0\), équation cartésienne de \(\mathscr{D}\).</p>
 <p>Réciproquement, toute équation \(ax+by+c=0\) est celle d'une droite de vecteur directeur \(\begin{pmatrix}-b\\a\end{pmatrix}\).</p>
+<p><b>Exemple :</b> la droite \(\mathscr{D}\) passe par \(A(2\;;\;-1)\) et a pour vecteur directeur \(\overrightarrow{u}(3\;;\;4)\). Déterminer une équation cartésienne de \(\mathscr{D}\).</p>
+<p>Soit \(M(x\;;\;y)\) un point du plan. On a \(\overrightarrow{AM}(x-2\;;\;y+1)\).</p>
+<p>\(M\in\mathscr{D}\iff\det(\overrightarrow{AM},\overrightarrow{u})=0\iff\begin{vmatrix}x-2 & 3\\y+1 & 4\end{vmatrix}=0\)</p>
+<p>\(\iff4(x-2)-3(y+1)=0\iff4x-8-3y-3=0\)</p>
+<p>Une équation cartésienne de \(\mathscr{D}\) est donc : \(\boxed{4x-3y-11=0}\)</p>
+<p><i>Vérification :</i> le point \(A(2\;;\;-1)\) est sur \(\mathscr{D}\) : \(4\times2-3\times(-1)-11=8+3-11=0\) ✓</p>
+<p><b>Réciproquement :</b> dans l'équation \(4x-3y-11=0\), on a \(a=4\) et \(b=-3\). Un vecteur directeur est \(\begin{pmatrix}-b\\a\end{pmatrix}=\begin{pmatrix}3\\4\end{pmatrix}\), on retrouve bien \(\overrightarrow{u}\).</p>
+<p>Autre exemple : la droite d'équation \(2x+y-5=0\) a pour vecteur directeur \(\begin{pmatrix}-1\\2\end{pmatrix}\), car \(a=2\) et \(b=1\).</p>
 <p>\(\ast\) Si \(\mathscr{D}\) est parallèle à l'axe des ordonnées, son équation est de la forme \(x=k\).</p>
 <p>\(\ast\) Si \(\mathscr{D}\) est parallèle à l'axe des abscisses, son équation est de la forme \(y=k\).</p>
 <p>\(\ast\) Sinon, son équation peut se mettre sous la forme \(y=mx+p\).</p>
@@ -334,6 +349,153 @@ List<Map<String, String>> getExos_reperage() {
 <p>\(x^2-4x-12=0\) ; \(\Delta=16+48=64\), donc \(x=\dfrac{4\pm8}{2}\), soit \(x=6\) ou \(x=-2\).</p>
 <p>\(\boxed{(6;0)\text{ et }(-2;0)}\)</p>
 <p><i>Vérification :</i> \(36-24-12=0\) ✓ ; \(4+8-12=0\) ✓.</p>""",
+    },
+    
+    {
+      'titre': """Exercice 7""",
+      'contenu':
+          r"""<p>Le plan est muni d'un repère \((O,\overrightarrow{\imath},\overrightarrow{\jmath})\). On considère la droite \((D)\) de système d'équations paramétriques :</p>
+<p>\(\begin{cases}x=-1+4k\\y=2-2k\end{cases}\;;\;k\in\mathbb{R}\)</p>
+<p>Déterminer une équation cartésienne de la droite \((D)\).</p>""",
+      'corrige': r"""<h4>Corrigé Exercice 7</h4>
+<p>Un vecteur directeur de \((D)\) est \(\overrightarrow{u}(4\,;-2)\), et \((D)\) passe par \(A(-1\,;2)\) (pour \(k=0\)).</p>
+<p>De \(x=-1+4k\), on tire \(k=\dfrac{x+1}{4}\). Donc \(y=2-2\times\dfrac{x+1}{4}=2-\dfrac{x+1}{2}\), soit \(2y=4-x-1\).</p>
+<p>\(\boxed{x+2y-3=0}\)</p>
+<p><i>Vérification :</i> pour \(k=1\), on obtient \((3\,;0)\) et \(3+0-3=0\) ✓</p>""",
+    },
+    {
+      'titre': """Exercice 8""",
+      'contenu':
+          r"""<p>Le plan est muni d'un repère \((O,\overrightarrow{\imath},\overrightarrow{\jmath})\). On considère les droites \((D)\) et \((\Delta)\) telles que :</p>
+<p>\((D):\begin{cases}x=k+2\\y=3k+4\end{cases}\;;\;k\in\mathbb{R}\qquad\) et \(\qquad(\Delta):\begin{cases}x=k+1\\y=k-5\end{cases}\;;\;k\in\mathbb{R}\).</p>
+<p>\(1)\) Déterminer les équations cartésiennes des droites \((D)\) et \((\Delta)\).</p>
+<p>\(2)\) Montrer que les droites \((D)\) et \((\Delta)\) sont sécantes en un point \(I\). Déterminer les coordonnées de \(I\).</p>
+<p>\(3)\) Le point \(A(1\,;-5)\) appartient-il à la droite \((D)\) ?</p>""",
+      'corrige': r"""<h4>Corrigé Exercice 8</h4>
+<p><b>1)</b> Pour \((D)\) : \(k=x-2\), donc \(y=3(x-2)+4=3x-2\).</p>
+<p>\(\boxed{(D):\;3x-y-2=0}\)</p>
+<p>Pour \((\Delta)\) : \(k=x-1\), donc \(y=(x-1)-5=x-6\).</p>
+<p>\(\boxed{(\Delta):\;x-y-6=0}\)</p><br>
+<p><b>2)</b> Vecteurs directeurs : \(\overrightarrow{u}(1\,;3)\) pour \((D)\) et \(\overrightarrow{v}(1\,;1)\) pour \((\Delta)\).</p>
+<p>\(1\times1-3\times1=-2\neq0\) : ils ne sont pas colinéaires, donc les droites sont sécantes.</p>
+<p>Coordonnées de \(I\) : \(3x-2=x-6\iff2x=-4\iff x=-2\), puis \(y=-2-6=-8\).</p>
+<p>\(\boxed{I(-2\,;-8)}\)</p>
+<p><i>Vérification :</i> \(3(-2)-(-8)-2=0\) ✓ et \(-2-(-8)-6=0\) ✓</p><br>
+<p><b>3)</b> \(3\times1-(-5)-2=3+5-2=6\neq0\).</p>
+<p>Le point \(A\) n'appartient pas à \((D)\). (Il appartient en revanche à \((\Delta)\) : \(1-(-5)-6=0\).)</p>""",
+    },
+    {
+      'titre': """Exercice 9""",
+      'contenu':
+          r"""<p>Soit \((O,\overrightarrow{\imath},\overrightarrow{\jmath})\) un repère orthonormal du plan. On considère les points \(A(-1\,;6)\), \(B(-4\,;-3)\) et \(C(5\,;-4)\).</p>
+<p>\(1)\) Placer les points \(A\), \(B\) et \(C\).</p>
+<p>\(2)\) Déterminer les coordonnées du point \(G\), barycentre de \(\{(A\,;1),(B\,;2),(C\,;5)\}\), et le placer.</p>
+<p>\(3)\) Soit \(M(1\,;3)\). Expliquer pourquoi \(M\) ne peut pas être le barycentre de \(A\) et \(C\).</p>""",
+      'corrige': r"""<h4>Corrigé Exercice 9</h4>
+<p><b>1)</b> Voir la figure ci-dessous.</p>
+<p><b>2)</b> La somme des coefficients vaut \(1+2+5=8\neq0\), donc \(G\) existe.</p>
+<p>\(x_G=\dfrac{1\times(-1)+2\times(-4)+5\times5}{8}=\dfrac{-1-8+25}{8}=\dfrac{16}{8}=2\)</p>
+<p>\(y_G=\dfrac{1\times6+2\times(-3)+5\times(-4)}{8}=\dfrac{6-6-20}{8}=-\dfrac52\)</p>
+<p>\(\boxed{G\left(2\,;-\dfrac52\right)}\)</p>
+<svg viewBox="0 0 430 430" width="100%" xmlns="http://www.w3.org/2000/svg" style="display:block;max-width:430px;margin:6px auto;" role="img"><rect width="430" height="430" fill="#ffffff" rx="10"/>
+<defs><marker id="h9ra" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 z" fill="#111827"/></marker><marker id="h9rb" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 z" fill="#C62828"/></marker></defs>
+<line x1="20" y1="20" x2="20" y2="410" stroke="#9ca3af" stroke-width="0.8" stroke-dasharray="1.5 3.5"/>
+<line x1="50" y1="20" x2="50" y2="410" stroke="#9ca3af" stroke-width="0.8" stroke-dasharray="1.5 3.5"/>
+<line x1="80" y1="20" x2="80" y2="410" stroke="#9ca3af" stroke-width="0.8" stroke-dasharray="1.5 3.5"/>
+<line x1="110" y1="20" x2="110" y2="410" stroke="#9ca3af" stroke-width="0.8" stroke-dasharray="1.5 3.5"/>
+<line x1="140" y1="20" x2="140" y2="410" stroke="#9ca3af" stroke-width="0.8" stroke-dasharray="1.5 3.5"/>
+<line x1="170" y1="20" x2="170" y2="410" stroke="#9ca3af" stroke-width="0.8" stroke-dasharray="1.5 3.5"/>
+<line x1="200" y1="20" x2="200" y2="410" stroke="#9ca3af" stroke-width="0.8" stroke-dasharray="1.5 3.5"/>
+<line x1="230" y1="20" x2="230" y2="410" stroke="#9ca3af" stroke-width="0.8" stroke-dasharray="1.5 3.5"/>
+<line x1="260" y1="20" x2="260" y2="410" stroke="#9ca3af" stroke-width="0.8" stroke-dasharray="1.5 3.5"/>
+<line x1="290" y1="20" x2="290" y2="410" stroke="#9ca3af" stroke-width="0.8" stroke-dasharray="1.5 3.5"/>
+<line x1="320" y1="20" x2="320" y2="410" stroke="#9ca3af" stroke-width="0.8" stroke-dasharray="1.5 3.5"/>
+<line x1="350" y1="20" x2="350" y2="410" stroke="#9ca3af" stroke-width="0.8" stroke-dasharray="1.5 3.5"/>
+<line x1="380" y1="20" x2="380" y2="410" stroke="#9ca3af" stroke-width="0.8" stroke-dasharray="1.5 3.5"/>
+<line x1="410" y1="20" x2="410" y2="410" stroke="#9ca3af" stroke-width="0.8" stroke-dasharray="1.5 3.5"/>
+<line x1="20" y1="410" x2="410" y2="410" stroke="#9ca3af" stroke-width="0.8" stroke-dasharray="1.5 3.5"/>
+<line x1="20" y1="380" x2="410" y2="380" stroke="#9ca3af" stroke-width="0.8" stroke-dasharray="1.5 3.5"/>
+<line x1="20" y1="350" x2="410" y2="350" stroke="#9ca3af" stroke-width="0.8" stroke-dasharray="1.5 3.5"/>
+<line x1="20" y1="320" x2="410" y2="320" stroke="#9ca3af" stroke-width="0.8" stroke-dasharray="1.5 3.5"/>
+<line x1="20" y1="290" x2="410" y2="290" stroke="#9ca3af" stroke-width="0.8" stroke-dasharray="1.5 3.5"/>
+<line x1="20" y1="260" x2="410" y2="260" stroke="#9ca3af" stroke-width="0.8" stroke-dasharray="1.5 3.5"/>
+<line x1="20" y1="230" x2="410" y2="230" stroke="#9ca3af" stroke-width="0.8" stroke-dasharray="1.5 3.5"/>
+<line x1="20" y1="200" x2="410" y2="200" stroke="#9ca3af" stroke-width="0.8" stroke-dasharray="1.5 3.5"/>
+<line x1="20" y1="170" x2="410" y2="170" stroke="#9ca3af" stroke-width="0.8" stroke-dasharray="1.5 3.5"/>
+<line x1="20" y1="140" x2="410" y2="140" stroke="#9ca3af" stroke-width="0.8" stroke-dasharray="1.5 3.5"/>
+<line x1="20" y1="110" x2="410" y2="110" stroke="#9ca3af" stroke-width="0.8" stroke-dasharray="1.5 3.5"/>
+<line x1="20" y1="80" x2="410" y2="80" stroke="#9ca3af" stroke-width="0.8" stroke-dasharray="1.5 3.5"/>
+<line x1="20" y1="50" x2="410" y2="50" stroke="#9ca3af" stroke-width="0.8" stroke-dasharray="1.5 3.5"/>
+<line x1="20" y1="20" x2="410" y2="20" stroke="#9ca3af" stroke-width="0.8" stroke-dasharray="1.5 3.5"/>
+<line x1="20" y1="260" x2="410" y2="260" stroke="#111827" stroke-width="1.6" marker-end="url(#h9ra)"/>
+<line x1="200" y1="410" x2="200" y2="20" stroke="#111827" stroke-width="1.6" marker-end="url(#h9ra)"/>
+<text x="406" y="252" font-family="Georgia, serif" font-style="italic" font-size="14" fill="#111827" text-anchor="end">x</text><text x="208" y="30" font-family="Georgia, serif" font-style="italic" font-size="14" fill="#111827">y</text>
+<line x1="200" y1="260" x2="230" y2="260" stroke="#C62828" stroke-width="3" marker-end="url(#h9rb)"/><line x1="200" y1="260" x2="200" y2="230" stroke="#C62828" stroke-width="3" marker-end="url(#h9rb)"/>
+<text x="215.0" y="275" font-family="Georgia, serif" font-style="italic" font-size="14" fill="#C62828" text-anchor="middle">ı</text><path d="M211.5 261.5 h7 m-2.5 -2 l2.5 2 l-2.5 2" fill="none" stroke="#C62828" stroke-width="1.1"/>
+<text x="191" y="250.0" font-family="Georgia, serif" font-style="italic" font-size="14" fill="#C62828" text-anchor="end">ȷ</text><path d="M183.5 235.0 h7 m-2.5 -2 l2.5 2 l-2.5 2" fill="none" stroke="#C62828" stroke-width="1.1"/>
+<text x="195" y="275" font-family="Georgia, serif" font-size="12" fill="#111827" text-anchor="end">0</text>
+<text x="20" y="275" font-family="Georgia, serif" font-size="11" fill="#6b7280" text-anchor="middle">−6</text>
+<text x="50" y="275" font-family="Georgia, serif" font-size="11" fill="#6b7280" text-anchor="middle">−5</text>
+<text x="80" y="275" font-family="Georgia, serif" font-size="11" fill="#6b7280" text-anchor="middle">−4</text>
+<text x="110" y="275" font-family="Georgia, serif" font-size="11" fill="#6b7280" text-anchor="middle">−3</text>
+<text x="140" y="275" font-family="Georgia, serif" font-size="11" fill="#6b7280" text-anchor="middle">−2</text>
+<text x="170" y="275" font-family="Georgia, serif" font-size="11" fill="#6b7280" text-anchor="middle">−1</text>
+<text x="230" y="275" font-family="Georgia, serif" font-size="11" fill="#6b7280" text-anchor="middle">1</text>
+<text x="260" y="275" font-family="Georgia, serif" font-size="11" fill="#6b7280" text-anchor="middle">2</text>
+<text x="290" y="275" font-family="Georgia, serif" font-size="11" fill="#6b7280" text-anchor="middle">3</text>
+<text x="320" y="275" font-family="Georgia, serif" font-size="11" fill="#6b7280" text-anchor="middle">4</text>
+<text x="350" y="275" font-family="Georgia, serif" font-size="11" fill="#6b7280" text-anchor="middle">5</text>
+<text x="380" y="275" font-family="Georgia, serif" font-size="11" fill="#6b7280" text-anchor="middle">6</text>
+<text x="410" y="275" font-family="Georgia, serif" font-size="11" fill="#6b7280" text-anchor="middle">7</text>
+<text x="195" y="414" font-family="Georgia, serif" font-size="11" fill="#6b7280" text-anchor="end">−5</text>
+<text x="195" y="384" font-family="Georgia, serif" font-size="11" fill="#6b7280" text-anchor="end">−4</text>
+<text x="195" y="354" font-family="Georgia, serif" font-size="11" fill="#6b7280" text-anchor="end">−3</text>
+<text x="195" y="324" font-family="Georgia, serif" font-size="11" fill="#6b7280" text-anchor="end">−2</text>
+<text x="195" y="294" font-family="Georgia, serif" font-size="11" fill="#6b7280" text-anchor="end">−1</text>
+<text x="195" y="234" font-family="Georgia, serif" font-size="11" fill="#6b7280" text-anchor="end">1</text>
+<text x="195" y="204" font-family="Georgia, serif" font-size="11" fill="#6b7280" text-anchor="end">2</text>
+<text x="195" y="174" font-family="Georgia, serif" font-size="11" fill="#6b7280" text-anchor="end">3</text>
+<text x="195" y="144" font-family="Georgia, serif" font-size="11" fill="#6b7280" text-anchor="end">4</text>
+<text x="195" y="114" font-family="Georgia, serif" font-size="11" fill="#6b7280" text-anchor="end">5</text>
+<text x="195" y="84" font-family="Georgia, serif" font-size="11" fill="#6b7280" text-anchor="end">6</text>
+<text x="195" y="54" font-family="Georgia, serif" font-size="11" fill="#6b7280" text-anchor="end">7</text>
+<text x="195" y="24" font-family="Georgia, serif" font-size="11" fill="#6b7280" text-anchor="end">8</text>
+
+<polygon points="170,80 80,350 350,380" fill="rgba(21,101,192,0.06)" stroke="#1565C0" stroke-width="1.6"/><circle cx="170" cy="80" r="3.6" fill="#111827"/><text x="156" y="74" font-family="Georgia, serif" font-style="italic" font-size="16" fill="#111827">A</text><circle cx="80" cy="350" r="3.6" fill="#111827"/><text x="66" y="364" font-family="Georgia, serif" font-style="italic" font-size="16" fill="#111827">B</text><circle cx="350" cy="380" r="3.6" fill="#111827"/><text x="358" y="394" font-family="Georgia, serif" font-style="italic" font-size="16" fill="#111827">C</text><circle cx="260" cy="335.0" r="4" fill="#E65100"/><text x="268" y="331.0" font-family="Georgia, serif" font-style="italic" font-size="16" fill="#111827" style="fill:#E65100">G</text></svg>
+<p><b>3)</b> Le barycentre de \(A\) et \(C\) appartient à la droite \((AC)\). Cherchons une équation de \((AC)\) : \(\overrightarrow{AC}(6\,;-10)\), donc \(5x+3y+c=0\), et avec \(A(-1\,;6)\) : \(-5+18+c=0\), soit \(c=-13\).</p>
+<p>\((AC):\;5x+3y-13=0\)</p>
+<p>Pour \(M(1\,;3)\) : \(5+9-13=1\neq0\). Donc \(M\) n'appartient pas à \((AC)\) : \(M\) ne peut pas être le barycentre de \(A\) et \(C\).</p>""",
+    },
+    {
+      'titre': """Exercice 10""",
+      'contenu':
+          r"""<p>On considère un triangle \(ABC\) et le repère \((A,\overrightarrow{AB},\overrightarrow{AC})\) du plan. Soient \(P\) le milieu de \([BC]\), \(R\) le symétrique de \(A\) par rapport à \(B\), et \(Q\) le point d'intersection des droites \((AC)\) et \((PR)\)</p>
+<p>\(1)\) Faire une figure.</p>
+<p>\(2)\) Déterminer les coordonnées des points \(A\), \(B\), \(C\), \(R\) et \(P\).</p>
+<p>\(3)\) \(a)\) Déterminer une équation cartésienne de la droite \((PR)\).</p>
+<p>\(b)\) Déterminer les coordonnées de \(Q\).</p>""",
+      'corrige': r"""<h4>Corrigé Exercice 10</h4>
+<p><b>1)</b> Figure :</p>
+<svg viewBox="0 0 560 230" width="100%" xmlns="http://www.w3.org/2000/svg" style="display:block;max-width:520px;margin:6px auto;" role="img"><rect width="560" height="230" fill="#ffffff" rx="10"/>
+<line x1="60" y1="190" x2="500" y2="190" stroke="#1565C0" stroke-width="1.8" />
+<line x1="60" y1="190" x2="130" y2="40" stroke="#1565C0" stroke-width="1.8" />
+<line x1="280" y1="190" x2="130" y2="40" stroke="#1565C0" stroke-width="1.8" />
+<line x1="500" y1="190" x2="106.7" y2="90.0" stroke="#E65100" stroke-width="1.8" stroke-dasharray="6 4"/>
+<circle cx="60" cy="190" r="3.6" fill="#111827"/><text x="44" y="196" font-family="Georgia, serif" font-style="italic" font-size="16" fill="#111827" text-anchor="end">A</text>
+<circle cx="280" cy="190" r="3.6" fill="#111827"/><text x="280" y="210" font-family="Georgia, serif" font-style="italic" font-size="16" fill="#111827" text-anchor="middle">B</text>
+<circle cx="130" cy="40" r="3.6" fill="#111827"/><text x="118" y="36" font-family="Georgia, serif" font-style="italic" font-size="16" fill="#111827" text-anchor="end">C</text>
+<circle cx="500" cy="190" r="3.6" fill="#E65100"/><text x="500" y="210" font-family="Georgia, serif" font-style="italic" font-size="16" fill="#111827" text-anchor="middle">R</text>
+<circle cx="205.0" cy="115.0" r="3.6" fill="#E65100"/><text x="215.0" y="107.0" font-family="Georgia, serif" font-style="italic" font-size="16" fill="#111827" text-anchor="start">P</text>
+<circle cx="106.7" cy="90.0" r="3.6" fill="#E65100"/><text x="92.7" y="96.0" font-family="Georgia, serif" font-style="italic" font-size="16" fill="#111827" text-anchor="end">Q</text>
+</svg>
+<p><b>2)</b> Dans le repère \((A,\overrightarrow{AB},\overrightarrow{AC})\) : \(A(0\,;0)\), \(B(1\,;0)\), \(C(0\,;1)\).</p>
+<p>\(B\) est le milieu de \([AR]\), donc \(R(2\,;0)\). \(P\) est le milieu de \([BC]\), donc \(P\left(\dfrac12\,;\dfrac12\right)\).</p><br>
+<p><b>3) a)</b> \(\overrightarrow{RP}\left(-\dfrac32\,;\dfrac12\right)\) est colinéaire à \(\overrightarrow{w}(3\,;-1)\). Une équation de \((PR)\) est donc de la forme \(x+3y+c=0\).</p>
+<p>Avec \(R(2\,;0)\) : \(2+c=0\), donc \(c=-2\).</p>
+<p>\(\boxed{(PR):\;x+3y-2=0}\)</p>
+<p><i>Vérification :</i> pour \(P\), \(\dfrac12+\dfrac32-2=0\) ✓</p>
+<p><b>b)</b> \(Q\) est sur \((AC)\), d'équation \(x=0\). En remplaçant dans l'équation de \((PR)\) : \(3y-2=0\), soit \(y=\dfrac23\).</p>
+<p>\(\boxed{Q\left(0\,;\dfrac23\right)}\)</p>""",
     },
   ];
 }

@@ -3,8 +3,10 @@
 List<Map<String, String>> getCours_calcul() {
   return [
     {
-      'titre': """Règles de calcul dans IR""",
-      'contenu': r"""<p>Soient quatre réels   \(a\), \(b\), \(c\) et \(d\).</p>
+      'titre': """Règles de calcul et logique""",
+      'contenu': r"""
+      <h4>Règles de calcul dans IR</h4>
+      <p>Soient quatre réels   \(a\), \(b\), \(c\) et \(d\).</p>
 <p>\(\bullet \; a=b \iff a+c=b+c\)</p>
 <p>\(\bullet \; a=b \;\text{et}\; c\neq0 \iff ac=bc\)</p>
 <p>\(\bullet \; \text{Si}\;\begin{cases}a=b\\c=d\end{cases}\;\; \text{alors}\;\; a+c=b+d\)</p>
@@ -15,11 +17,38 @@ List<Map<String, String>> getCours_calcul() {
 <p>\(\bullet \; \dfrac{a}{b}+\dfrac{c}{b}=\dfrac{a+c}{b}\)</p>
 <p>\(\bullet \; \dfrac{a}{b}+\dfrac{c}{d}=\dfrac{ad+bc}{bd}\)</p>
 <p>\(\bullet \;\dfrac{a}{b}\times\dfrac{c}{d}=\dfrac{ac}{bd}\)</p>
-
 <p>\(\bullet \; \dfrac{\dfrac{a}{b}}{\dfrac{c}{d}}=\dfrac{a}{b}\times\dfrac{d}{c}\)</p>
 <p>\(\bullet \; \dfrac{1}{\dfrac{a}{b}}=\dfrac{b}{a}\)</p>
 <p>\(\bullet \; \dfrac{a}{\dfrac{c}{d}}=\dfrac{ad}{c}\)</p>
 <p>\(\bullet \;\dfrac{\dfrac{a}{b}}{c}=\dfrac{a}{bc}\)</p>
+<h4>Vocabulaire et notation</h4>
+<p>Prenons deux affirmations  \(A\) et \(B\):</p>
+<p><b>Implication :</b> si \(A\) est vraie, alors \(B\) est vraie. On dit que \(A\) <b>entraîne</b> \(B\), et on écrit :
+\(A\Rightarrow B\)</p>
+<p>Dans l'autre sens aussi : si \(B\) est vraie, alors \(A\) est vraie. On a donc aussi \(B\Rightarrow A\).</p>
+<p><b>Équivalence :</b> quand on a à la fois \(A\Rightarrow B\) et \(B\Rightarrow A\), on dit que \(A\) et \(B\) sont <b>équivalentes</b>. On lit : « \(A\) si et seulement si \(B\) », et on écrit :</p>
+<p>\(A\iff B\)</p>
+<h4>Contraposée</h4>
+<p>La <b>contraposée</b> de l'implication \(A\Rightarrow B\) est l'implication :</p>
+<p>\(\text{non }B\Rightarrow\text{non }A\)</p>
+<p>(« non \(B\) » signifie que \(B\) est fausse.)</p>
+<p><b>Propriété :</b> une implication et sa contraposée sont équivalentes : l'une est vraie si et seulement si l'autre est vraie.</p>
+<p>Pour démontrer \(A\Rightarrow B\), on peut donc démontrer sa contraposée \(\text{non }B\Rightarrow\text{non }A\). C'est utile quand il est plus facile de partir de « non \(B\) ».</p>
+<p><b>Exemple :</b> montrer que si \(n^2\) est pair, alors \(n\) est pair (\(n\) entier).</p>
+<p>La contraposée est : « si \(n\) est impair, alors \(n^2\) est impair ».</p>
+<p>Si \(n\) est impair, \(n=2k+1\) avec \(k\) entier. Alors \(n^2=4k^2+4k+1=2(2k^2+2k)+1\), qui est impair.</p>
+<p>La contraposée est vraie, donc l'implication de départ est vraie.</p>
+<p><b>Attention :</b> la contraposée n'est pas la réciproque. La réciproque de \(A\Rightarrow B\) est \(B\Rightarrow A\), et elle peut être fausse. Par exemple : « si \(a=2\), alors \(a^2=4\) » est vraie, sa contraposée « si \(a^2\neq4\), alors \(a\neq2\) » est vraie, mais sa réciproque « si \(a^2=4\), alors \(a=2\) » est fausse (\(a=-2\)).</p>
+<h4>Raisonnement par l'absurde</h4>
+<p>Pour démontrer qu'une affirmation \(P\) est vraie par l'absurde :</p>
+<p><b>1)</b> on suppose que \(P\) est fausse (c'est-à-dire que « non \(P\) » est vraie) ;</p>
+<p><b>2)</b> on fait des calculs ou des déductions jusqu'à obtenir une <b>contradiction</b> (quelque chose d'impossible) ;</p>
+<p><b>3)</b> on conclut que l'hypothèse de départ était fausse, donc que \(P\) est vraie.</p>
+<p><b>Exemple :</b> montrer que \(\dfrac13\) n'est pas un nombre décimal.</p>
+<p>Supposons au contraire que \(\dfrac13\) soit décimal : \(\dfrac13=\dfrac{a}{10^n}\) avec \(a\) entier et \(n\) entier naturel.</p>
+<p>Alors \(10^n=3a\), donc \(10^n\) est un multiple de \(3\).</p>
+<p>Or \(10^n=1000\ldots0\) a pour somme des chiffres \(1\), qui n'est pas un multiple de \(3\) : \(10^n\) n'est pas divisible par \(3\).</p>
+<p>C'est une contradiction. Donc \(\dfrac13\) n'est pas un nombre décimal.</p>
 """,
     },
     {
@@ -56,6 +85,9 @@ List<Map<String, String>> getCours_calcul() {
       'contenu': r"""<h4> Définition</h4>
 <p>Soit un réel \(x\). La valeur absolue de \(x\), notée \(|x|\), est le réel positif défini par :</p>
 <p>\(|x|=\begin{cases}x &\text{si } x\geq0\\-x &\text{si } x\leq0\end{cases}\)</p>
+<p><b>Exemples  :</b></p>
+<p>\(|3-2\sqrt{2}|=3-2\sqrt{2}\)</p>
+<p>\(|2\sqrt{2}-2\sqrt{3}|=-(2\sqrt{2}-2\sqrt{3})=2\sqrt{3}-2\sqrt{2}\)</p>
 <h4> Propriétés</h4>
 <p>\(\bullet \; |x|\geq0\)</p>
 <p>\(\bullet \; |-x|=|x|\)</p>
@@ -63,6 +95,7 @@ List<Map<String, String>> getCours_calcul() {
 <p>\(\bullet \; |x^n|=|x|^n\)</p>
 <p>\(\bullet \; |x^2|=|x|^2=x^2\)</p>
 <p>\(\bullet \; \left|\dfrac{x}{y}\right|=\dfrac{|x|}{|y|}\;\;(y\neq0)\)</p>
+<p>\(\bullet \;  |x+y|\leq |x|+|y|\; \)  (Inégalité triangulaire)</p>
 <h4> Égalité</h4>
 <p>Soit un réel positif \(r\).</p>
 <p>\(\bullet \; |x|=r \iff x=r \;\text{ou}\; x=-r\)</p>
@@ -151,7 +184,23 @@ List<Map<String, String>> getCours_calcul() {
 </svg>
 
 <p>En particulier, la valeur absolue d'un réel \(x\) est la distance entre l'origine \(0\) et le réel \(x\) :</p>
-<p>\(|x|=d(0,x)=OM\)</p>""",
+<p>\(|x|=d(0,x)=OM\)</p>
+<h4>3. Propriétés</h4>
+<p>Pour tous réels \(a\), \(b\) et \(c\), on a :</p>
+<p>\(\bullet\) \(d(a\;;\;b)\geq0\) ;</p>
+<p>\(\bullet\) \(d(a\;;\;b)=0\iff a=b\) ;</p>
+<p>\(\bullet\) \(d(a\;;\;b)=d(b\;;\;a)\) ;</p>
+<p>\(\bullet\) \(d(a\;;\;c)\leq d(a\;;\;b)+d(b\;;\;c)\) (inégalité triangulaire).</p>
+<h4>Exercice résolu</h4>
+<p>Résoudre dans \(\mathbb{R}\) l'inéquation \(|x-3|\leq4\).</p>
+<p><b>Méthode :</b> \(|x-a|\leq r\iff d(x\;;\;a)\leq r\).</p>
+<p>On cherche les réels \(x\) dont la distance à \(a\) est inférieure ou égale à \(r\) :</p>
+<svg viewBox="0 0 380 100" width="100%" xmlns="http://www.w3.org/2000/svg" style="display:block;max-width:420px;margin:6px auto;" role="img"><rect width="380" height="100" fill="#ffffff" rx="10"/><defs><marker id="nae" markerUnits="userSpaceOnUse" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#111827"/></marker><marker id="nas" markerUnits="userSpaceOnUse" markerWidth="8" markerHeight="8" refX="1" refY="4" orient="auto-start-reverse"><path d="M0,0 L8,4 L0,8 z" fill="#111827"/></marker></defs><line x1="20" y1="62" x2="360" y2="62" stroke="#111827" stroke-width="1.4"/><line x1="95" y1="62" x2="285" y2="62" stroke="#B71C1C" stroke-width="3.4"/><path d="M103 51 H95 V73 H103" fill="none" stroke="#B71C1C" stroke-width="2.2"/><path d="M277 51 H285 V73 H277" fill="none" stroke="#B71C1C" stroke-width="2.2"/><line x1="190" y1="56" x2="190" y2="68" stroke="#111827" stroke-width="1.5"/><text x="95" y="88" font-family="Georgia, serif" font-style="italic" font-size="15" text-anchor="middle" fill="#B71C1C">a − r</text><text x="190" y="88" font-family="Georgia, serif" font-style="italic" font-size="15" text-anchor="middle" fill="#111827">a</text><text x="285" y="88" font-family="Georgia, serif" font-style="italic" font-size="15" text-anchor="middle" fill="#B71C1C">a + r</text><line x1="95" y1="32" x2="188" y2="32" stroke="#111827" stroke-width="1.3" marker-start="url(#nas)" marker-end="url(#nae)"/><text x="141.5" y="26" font-family="Georgia, serif" font-style="italic" font-size="15" text-anchor="middle" fill="#111827">r</text><line x1="192" y1="32" x2="285" y2="32" stroke="#111827" stroke-width="1.3" marker-start="url(#nas)" marker-end="url(#nae)"/><text x="238.5" y="26" font-family="Georgia, serif" font-style="italic" font-size="15" text-anchor="middle" fill="#111827">r</text></svg>
+<p>\(S=[a-r\;;\;a+r]\)</p>
+<p><b>Application :</b> \(|x-3|\leq4\iff d(x\;;\;3)\leq4\)</p>
+<svg viewBox="0 0 454 108" width="100%" xmlns="http://www.w3.org/2000/svg" style="display:block;max-width:480px;margin:6px auto;" role="img"><rect width="454" height="108" fill="#ffffff" rx="10"/><defs><marker id="nbe" markerUnits="userSpaceOnUse" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#111827"/></marker><marker id="nbs" markerUnits="userSpaceOnUse" markerWidth="8" markerHeight="8" refX="1" refY="4" orient="auto-start-reverse"><path d="M0,0 L8,4 L0,8 z" fill="#111827"/></marker></defs><line x1="26.4" y1="66" x2="434.4" y2="66" stroke="#111827" stroke-width="1.4"/><line x1="108" y1="66" x2="380" y2="66" stroke="#B71C1C" stroke-width="3.4"/><line x1="40" y1="61" x2="40" y2="71" stroke="#111827" stroke-width="1.2"/><line x1="74" y1="61" x2="74" y2="71" stroke="#111827" stroke-width="1.2"/><line x1="108" y1="61" x2="108" y2="71" stroke="#111827" stroke-width="1.2"/><line x1="142" y1="61" x2="142" y2="71" stroke="#111827" stroke-width="1.2"/><line x1="176" y1="61" x2="176" y2="71" stroke="#111827" stroke-width="1.2"/><line x1="210" y1="61" x2="210" y2="71" stroke="#111827" stroke-width="1.2"/><line x1="244" y1="61" x2="244" y2="71" stroke="#111827" stroke-width="1.2"/><line x1="278" y1="61" x2="278" y2="71" stroke="#111827" stroke-width="1.2"/><line x1="312" y1="61" x2="312" y2="71" stroke="#111827" stroke-width="1.2"/><line x1="346" y1="61" x2="346" y2="71" stroke="#111827" stroke-width="1.2"/><line x1="380" y1="61" x2="380" y2="71" stroke="#111827" stroke-width="1.2"/><line x1="414" y1="61" x2="414" y2="71" stroke="#111827" stroke-width="1.2"/><text x="40" y="90" font-family="Georgia, serif" font-size="13" text-anchor="middle" fill="#111827">−3</text><text x="74" y="90" font-family="Georgia, serif" font-size="13" text-anchor="middle" fill="#111827">−2</text><text x="142" y="90" font-family="Georgia, serif" font-size="13" text-anchor="middle" fill="#111827">0</text><text x="176" y="90" font-family="Georgia, serif" font-size="13" text-anchor="middle" fill="#111827">1</text><text x="210" y="90" font-family="Georgia, serif" font-size="13" text-anchor="middle" fill="#111827">2</text><text x="278" y="90" font-family="Georgia, serif" font-size="13" text-anchor="middle" fill="#111827">4</text><text x="312" y="90" font-family="Georgia, serif" font-size="13" text-anchor="middle" fill="#111827">5</text><text x="346" y="90" font-family="Georgia, serif" font-size="13" text-anchor="middle" fill="#111827">6</text><text x="414" y="90" font-family="Georgia, serif" font-size="13" text-anchor="middle" fill="#111827">8</text><text x="108" y="90" font-family="Georgia, serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#B71C1C">−1</text><text x="244" y="90" font-family="Georgia, serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#B71C1C">3</text><text x="380" y="90" font-family="Georgia, serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#B71C1C">7</text><path d="M116 55 H108 V77 H116" fill="none" stroke="#B71C1C" stroke-width="2.2"/><path d="M372 55 H380 V77 H372" fill="none" stroke="#B71C1C" stroke-width="2.2"/><line x1="108" y1="34" x2="242" y2="34" stroke="#111827" stroke-width="1.3" marker-start="url(#nbs)" marker-end="url(#nbe)"/><text x="175.0" y="28" font-family="Georgia, serif" font-style="italic" font-size="15" text-anchor="middle" fill="#111827">4</text><line x1="246" y1="34" x2="380" y2="34" stroke="#111827" stroke-width="1.3" marker-start="url(#nbs)" marker-end="url(#nbe)"/><text x="313.0" y="28" font-family="Georgia, serif" font-style="italic" font-size="15" text-anchor="middle" fill="#111827">4</text></svg>
+<p>\(-1\leq x\leq7\)</p>
+<p>\(\boxed{S=[-1\;;\;7]}\)</p>""",
     },
     {
       'titre': """Racines carrées""",
@@ -172,7 +221,6 @@ List<Map<String, String>> getCours_calcul() {
 <p>Soit \(a\) un réel positif.</p>
 <p>  L'équation \( \;x^2 = a \;\) admet deux solutions:</p>
 <p> \(x=\sqrt{a}\;\;  \text{et} \;\; x=-\sqrt{a}\)</p>
-
 """,
     },
     {
@@ -187,9 +235,16 @@ List<Map<String, String>> getCours_calcul() {
 <p>\(\bullet\) Deuxième équation : \(x+1=-2x+1 \implies 3x=0 \implies x=0\)</p>
 <p>On a \(0<\frac{1}{2}\) : solution rejetée.</p>
 <p> Conclusion : \(S=\{2\}\)</p>
-
+<h4>Inéquations du type \(|ax+b|\leq c\) avec \(c>0\)</h4>
+<p>Soit \(c\) un réel strictement positif. Pour tout réel \(X\) :</p>
+<p>\(|X|\leq c\iff -c\leq X\leq c\)</p>
+<p>On applique cette équivalence avec \(X=ax+b\).</p>
+<p>Exemple </p>
+<p>Résoudre dans \(\mathbb{R}\) : \(|2x-1|\leq5\)</p>
+<p>\(|2x-1|\leq5\iff-5\leq2x-1\leq5\)</p>
+<p>\(\iff-4\leq2x\leq6\iff-2\leq x\leq3\)</p>
+<p>\(S=[-2\;;\;3]\)</p>
 <h4> Inéquations du type \(|ax+b|< c\)</h4>
-
 <p>\(\bullet\) Si \(c<0\) alors l'inéquation n'a pas de solution : \(S=\emptyset\).</p>
 <p>\(\bullet\) Si \(c=0\) alors \(|ax+b|<0\) est impossible : \(S=\emptyset\).</p>
 <p>\(\bullet\) Si \(c>0\) alors : \(|ax+b| < c \iff  -c < ax+b < c \)</p>
@@ -290,12 +345,12 @@ List<Map<String, String>> getExos_calcul() {
     {
       'titre': """Exercice 3""",
       'contenu':
-          r"""<p><b>1) </b> On donne \(x=0,0007\); \(\quad\)\(y=2.10^2 \); \(\quad\)\(z=6.10^3 \)  </p> <br>
+          r"""<p><b>1) </b> On donne \(x=0,0007\); \(\quad\)\(y=2.10^2 \); \(\quad\)\(z=6.10^3 \)  </p> 
 <p>Sachant que: </p>  
-<p>\( A= (x^2 y)^3 z^{-2}\)</p><br> 
+<p>\( A= (x^2 y)^3 z^{-2}\)</p>
 <p>\(B=\dfrac{(x^2 y^{-2}z^{-1})^{-6} }{(x^{-2} y^{-3})^{-2}}\)</p>
-<p>Ecrire \(A\) et \(B\) sous la forme d'un produit de puissances de nombres premiers.</p><br>
-<p> <b>2) </b>Simplifier les expressions ci-dessous.</p> <br>
+<p>Ecrire \(A\) et \(B\) sous la forme d'un produit de puissances de nombres premiers.</p>
+<p> <b>2) </b>Simplifier les expressions ci-dessous.</p> 
 <p>   \(A=\sqrt{\dfrac{8^{10}+4^{10}}{8^{4}+4^{11}}}\) </p> <br>
 <p> \(B=\dfrac{(8^{n+1}+8^{n})^2}{(4^{n}-4^{n+1})^3}\) </p>""",
       'corrige': r"""<h4>Corrigé Exercice 3</h4>
@@ -346,7 +401,7 @@ List<Map<String, String>> getExos_calcul() {
     },
     {
       'titre': """Exercice 5""",
-      'contenu': r"""<p> Comparer: </p> 
+      'contenu': r"""<p> Comparer les réels suivants: </p> 
       <p> \( a)) \; \sqrt{5}-1\; \text{et } \;\sqrt{6-2\sqrt{5}}\) </p><br>
       <p> \( b) \; \dfrac{1-\sqrt{3}}{\sqrt{2}}\;  \text{et } \;\sqrt{2-\sqrt{3}}\) </p><br>
           <p> \( c) \; 4-10\sqrt{7}\;  \text{et} \; 4-8\sqrt{11}\)</p><br>
@@ -396,7 +451,7 @@ List<Map<String, String>> getExos_calcul() {
 <p>  \( d)\; 2|x+2|-|1-x|=0\)</p><br>
 <p>2)  Résoudre dans IR les inéquations suivantes puis interpréter  les solutions obtenues.</p>
 <p> \( a) \; |x-6|<2\) </p>
-<p>  \( b)  \; |x+5|<1\) </p>
+<p>  \( b)  \; |x+5|\leq 1\) </p>
 <p>  \( c) \; |x-3|>\sqrt{2}\) </p>
   <p>  \(d)  \; |2x-1|<\frac{3}{4}\)</p>
 <p>  \( e)  \; |-3x+1|\geq\frac{1}{2}\)</p>""",
@@ -420,8 +475,8 @@ List<Map<String, String>> getExos_calcul() {
 <p>\(\boxed{S=\{-5\;;\;-1\}}\)</p><br>
 <p><b>2a)</b> \(|x-6|\lt 2\iff-2\lt x-6\lt 2\iff4\lt x<8\)</p>
 <p>\(\boxed{S=\left]4\;;\;8\right[}\) — réels dont la distance à 6 est inférieure à 2</p><br>
-<p><b>2b)</b> \(|x+5|\lt 1\iff-1\lt x+5\lt 1\iff-6\lt x\lt -4\)</p>
-<p>\(\boxed{S=\left]-6\;;\;-4\right[}\) — réels dont la distance à \(-5\) est inférieure à 1</p><br>
+<p><b>2b)</b> \(|x+5|\leq 1\iff-1\leq x+5\leq 1\iff-6\leq x\leq -4\)</p>
+<p>\(\boxed{S=\left[-6\;;\;-4\right]}\) — réels dont la distance à \(-5\) est inférieure ou égale  à 1</p><br>
 <p><b>2c)</b> \(|x-3|>\sqrt{2}\iff x-3\lt-\sqrt{2}\) ou \(x-3>\sqrt{2}\)</p>
 <p>\(\boxed{S=\left]-\infty\;;\;3-\sqrt{2}\right[\cup\left]3+\sqrt{2}\;;\;+\infty\right[}\)</p><br>
 <p><b>2d)</b> \(|2x-1| \lt \frac{3}{4} \iff -\frac{3}{4} \lt 2x-1 \lt \frac{3}{4} \iff \frac{1}{4} \lt 2x \lt \frac{7}{4} \iff \frac{1}{8} \lt x \lt \frac{7}{8}\)</p>
@@ -433,9 +488,9 @@ List<Map<String, String>> getExos_calcul() {
     {
       'titre': """Exercice 8""",
       'contenu': r"""<p> On donne :</p>
-     <p> \(A=\sqrt{7-2\sqrt{6}} \quad \text {et} \quad  B=\sqrt{7+2\sqrt{6}}\) . </p> 
+     <p> \(A=\sqrt{7-2\sqrt{6}} \quad \text {et} \quad  B=\sqrt{7+2\sqrt{6}}\)  </p> 
       <p>  1) Calculer \(A\times B\). </p> 
-<p> \( 2)\; \text {On pose} \; X=A+B\; \text {et} \;Y=A-B\).</p>
+<p> \( 2)\; \text {On pose} \; X=A+B\; \text {et} \;Y=A-B\)</p>
 <p>Vérifier  que \(X>0\)  et \(Y<0\).</p>
 <p>3) Calculer  \(X^2\) et  \(Y^2\). En déduire   \(X\) et \(Y\).</p>
 <p>4) Donner alors une expression plus simple de \(A\)  et   \(B\).</p>""",
@@ -500,6 +555,29 @@ List<Map<String, String>> getExos_calcul() {
 <p>\(u+v=2x\) et \(uv=x^2-(1+x^2)=-1\)</p>
 <p>\(u^3+v^3=(u+v)^3-3uv(u+v)=(2x)^3-3\times(-1)\times2x=8x^3+6x\)</p>
 <p>\(\boxed{E=8x^3+6x=2x(4x^2+3)}\) ✓</p>""",
+    },
+    
+        {
+      'titre': """Exercice 11""",
+      'contenu': r"""<p>Soit le nombre réel \(A=\sqrt{10+4\sqrt{6}}+\sqrt{10-4\sqrt{6}}\).</p>
+<p>1) Calculer la distance du réel \(\sqrt{2}-\sqrt{3}\) au réel \(\sqrt{2}+\sqrt{3}\), puis exprimer le résultat sous la forme \(k\sqrt{c}\) où \(k\) et \(c\) sont des entiers relatifs.</p>
+<p>2) Développer et réduire les expressions suivantes : \(2\left(\sqrt{2}+\sqrt{3}\right)^2\) et \(2\left(\sqrt{2}-\sqrt{3}\right)^2\).</p>
+<p>3) a) En déduire une expression simplifiée des réels \(\sqrt{10+4\sqrt{6}}\) et \(\sqrt{10-4\sqrt{6}}\).</p>
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;b) En déduire une expression simplifiée de \(A\) sous la forme \(a\sqrt{b}\) où \(a\) est un entier relatif et \(b\) un entier naturel.</p>""",
+      'corrige': r"""<h4>Corrigé Exercice 11</h4>
+<p><b>1)</b> La distance de deux réels \(x\) et \(y\) est \(|x-y|\).</p>
+<p>\(d=\left|\left(\sqrt{2}-\sqrt{3}\right)-\left(\sqrt{2}+\sqrt{3}\right)\right|=\left|-2\sqrt{3}\right|=2\sqrt{3}\)</p>
+<p>\(\boxed{d=2\sqrt{3}}\) avec \(k=2\) et \(c=3\).</p><br>
+<p><b>2)</b> \(2\left(\sqrt{2}+\sqrt{3}\right)^2=2\left(2+2\sqrt{6}+3\right)=2\left(5+2\sqrt{6}\right)=\boxed{10+4\sqrt{6}}\)</p>
+<p>\(2\left(\sqrt{2}-\sqrt{3}\right)^2=2\left(2-2\sqrt{6}+3\right)=2\left(5-2\sqrt{6}\right)=\boxed{10-4\sqrt{6}}\)</p><br>
+<p><b>3) a)</b> D'après la question 2 :</p>
+<p>\(\sqrt{10+4\sqrt{6}}=\sqrt{2\left(\sqrt{2}+\sqrt{3}\right)^2}=\sqrt{2}\left|\sqrt{2}+\sqrt{3}\right|=\sqrt{2}\left(\sqrt{2}+\sqrt{3}\right)=2+\sqrt{6}\)</p>
+<p>\(\sqrt{10-4\sqrt{6}}=\sqrt{2\left(\sqrt{2}-\sqrt{3}\right)^2}=\sqrt{2}\left|\sqrt{2}-\sqrt{3}\right|\)</p>
+<p>Comme \(\sqrt{2}\lt\sqrt{3}\), on a \(\left|\sqrt{2}-\sqrt{3}\right|=\sqrt{3}-\sqrt{2}\), donc</p>
+<p>\(\sqrt{10-4\sqrt{6}}=\sqrt{2}\left(\sqrt{3}-\sqrt{2}\right)=\sqrt{6}-2\)</p>
+<p>\(\boxed{\sqrt{10+4\sqrt{6}}=2+\sqrt{6}\quad\text{et}\quad\sqrt{10-4\sqrt{6}}=\sqrt{6}-2}\)</p><br>
+<p><b>b)</b> \(A=\left(2+\sqrt{6}\right)+\left(\sqrt{6}-2\right)=2\sqrt{6}\)</p>
+<p>\(\boxed{A=2\sqrt{6}}\) avec \(a=2\) et \(b=6\).</p>""",
     },
   ];
 }
